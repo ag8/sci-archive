@@ -1,0 +1,305 @@
+{
+ "title": "SPHEREx survey images (May 2025 to October 2026) caught near-infrared afterglows of 3 of 53 gamma-ray bursts and X-ray transients within 10 days, as a model expects (2.7); exploratory fits find 3 more",
+ "abstract": "NASA's SPHEREx telescope maps the whole sky in near-infrared (NIR) light, 0.75 to 5 micrometres (µm). An afterglow is the fading light after a gamma-ray burst (GRB) or an Einstein Probe (EP) X-ray transient. We asked how often routine images catch an afterglow by chance. We used 281 GRB and EP events (May 2025 to November 2026) located to within 10 arcseconds. SPHEREx imaged 53 of them within 10 days. Our main rule compares the light in a small circle (aperture) with other images. Tests at 12,742 control places and times give 0.011 expected false detections. Three afterglows pass: GRB 260120B, GRB 250808A and EP251023a. Three fail, but image-shape fits that model nearby stars (PSF fits) and image subtraction find them: GRB 251024A, GRB 250716A and GRB 250919A. We tuned these fits on these fields; they need a blind test. A model built on published optical afterglow brightness expects 2.7 aperture detections (68% range 1 to 4). We see 3, as expected. The other 47 events give upper limits (median best: magnitude 18.4, about 5 days after the burst). For GRB 260120B, a 115 s SPHEREx exposure was open during the burst; the gamma rays lasted about 8 s. Averaged over the exposure, the 2.48 µm light was 36 to 56 times the SVOM satellite's best-fit gamma-ray spectrum extended to that wavelength. At the slope limit that gives the most NIR light, the factor is 4 to 7. The early optical light was public; the NIR data and this comparison are new. For GRB 251024A, we extended the 2.7 µm flux at 7.3 hours to 0.6 to 0.8 µm with an assumed slope. That is 6 to 19 times one ground point at 0.5 to 1 hour. The X-rays rose 2.4 ± 0.8 times from 1.4 to 7.3 hours. This colour change assumes no X-ray dip in a 0.14 to 1.35 hour data gap and needs confirmation. GRB 260302A had only a 5-degree position, from Fermi. The SPHEREx and TESS satellites were exposing during and after it. We fixed and hashed the rule before measuring any SPHEREx flux pixel of the burst exposures. Before that, we had read only their file headers, TESS data and public TESS candidates, and counted onboard transient flags in one exposure (chance level). The search found no afterglow. It covered sky with a 17% chance of holding the burst. Its SPHEREx stage found 60 to 70% of fake afterglows brighter than magnitude 16.4 at 1.5 µm 100 s after the burst. The full rule finds fewer. We found no earlier report of SPHEREx data on these events by others (searched to 2 December 2026); we posted summaries from 21 November.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "510106"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.HE"
+  }
+ ],
+ "keywords": [
+  "SPHEREx",
+  "gamma-ray burst afterglows",
+  "Einstein Probe",
+  "fast X-ray transients",
+  "near-infrared photometry",
+  "chance detection",
+  "calibrated false-alarm rate",
+  "forced photometry",
+  "PSF fitting",
+  "early infrared flash",
+  "GRB 260120B",
+  "GRB 251024A",
+  "EP251023a",
+  "GRB 250808A",
+  "GRB 260302A",
+  "upper limits",
+  "TESS",
+  "frozen-rule search"
+ ],
+ "display": [
+  {
+   "path": "files/fig1_six_afterglows.png",
+   "caption": "Six afterglows in the SPHEREx survey. Each panel shows the flux above the reference level against the time after the trigger. We measure the reference level at the same position in images taken well before or long after the trigger. Blue points are from the 0.75 to 2.4 micrometre detectors. Orange points are from the 2.4 to 5 micrometre detectors. The two detector groups see the same sky at the same time. Filled points have a significance z of 3 or more. Open triangles are 3-sigma upper limits. The values come from the PSF fit with nearby stars modelled. The top three events pass the calibrated aperture rule. The bottom three do not pass it; PSF fits and difference imaging detect them. For GRB 260120B, the first exposure was open during the burst."
+  },
+  {
+   "path": "files/fig2_grb260120b_flash.png",
+   "caption": "GRB 260120B. Panel a: light at about 0.77 micrometres against time after the trigger. Blue bars show the SPHEREx exposures and their measured flux, a weighted average over the exposure. Black and grey points are ground and Swift measurements from GCN circulars. The orange bar and arrow show a lower limit on the peak: at least 4.1 millijansky before 68 s. This limit is true if the flux was zero before the trigger and did not rise again after 68 s. It allows for how SPHEREx weights time inside an exposure. All fluxes are corrected for Galactic extinction. Panel b: SPHEREx spectra in the first two exposures; beta is the spectral slope. The orange dashed line is the SVOM gamma-ray spectrum extrapolated to these wavelengths and averaged uniformly over the first exposure. The open orange circle uses the SPHEREx time weighting instead. Both are averages over the 115 s exposure; the gamma rays lasted about 8 s. For the best-fit slope of that spectrum, the measured flux at 2.48 micrometres is 36 to 56 times higher. At the soft limit of the slope uncertainty, it is 4 to 7 times higher."
+  },
+  {
+   "path": "files/fig3_calibration_and_grb260302a.png",
+   "caption": "Panel a: the calibration of the aperture rule. The lines show the expected number of false detections against the threshold, for three control classes and for all controls together. We count them over the 54 events with a SPHEREx image after the burst; 53 of them have usable data. A fourth class, event positions moved to other times, gives zero at all thresholds of 3 or more, so it is not on the plot. At the chosen threshold of 4.8, the value for all controls is 0.011. The strip below shows the statistic of the 53 events. Orange dots are the six afterglows. Three are above 4.8. Panel b: the search for an afterglow of GRB 260302A. We added test afterglows to the images. The lines show the fraction that the frozen search found at the SPHEREx threshold. The horizontal axis is their flux at 1.5 micrometres, 100 s after the burst. This is the SPHEREx stage only; the full rule also needs TESS or a higher threshold, so it finds fewer. Half are found at 1.0 to 1.3 millijansky. Above that, the recovered fraction stays between 0.5 and 0.86 (about 0.6 to 0.7 on average, from 38 to 48 injections) and never reaches 0.9. The search covered sky that holds 17% of the probability of the burst's Fermi GBM position and found no afterglow."
+  }
+ ],
+ "citations": [
+  {
+   "target": "doi:10.1051/0004-6361/202661547",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Published optical and X-ray study of EP251023a (Jiang et al. 2026). Source of the plateau index and redshift context; our new part is the NIR data."
+  },
+  {
+   "target": "doi:10.1038/nature03520",
+   "reason": "Ground-based infrared flash during GRB 041219A (Blake et al. 2005), the precedent for an early NIR flash."
+  },
+  {
+   "target": "doi:10.1088/0004-637X/774/2/132",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Optical afterglow brightness distribution at 1000 s (Wang et al. 2013), the anchor of our yield model."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/201015458",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Dark-burst fraction (Greiner et al. 2011), used for a model assumption."
+  },
+  {
+   "target": "doi:10.1086/311269",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Afterglow closure relations (Sari, Piran and Narayan 1998), used to read spectral and decay indices."
+  },
+  {
+   "target": "doi:10.1142/S2251171716500070",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Up-the-ramp slope estimation (Zemcov et al. 2016), used for the time response of a SPHEREx exposure."
+  },
+  {
+   "target": "doi:10.48550/arXiv.1412.4872",
+   "reason": "SPHEREx mission description (Dore et al. 2014)."
+  },
+  {
+   "target": "doi:10.3847/2041-8213/ae4aa9",
+   "reason": "SPHEREx study of Galactic infrared transients (Karambelkar et al. 2026), earlier SPHEREx transient work."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2611.38160",
+   "reason": "WISE Transients Project (De et al. 2026), a related infrared transient survey; not about afterglows."
+  },
+  {
+   "target": "https://irsa.ipac.caltech.edu/Missions/spherex.html",
+   "relations": [
+    "uses"
+   ],
+   "reason": "SPHEREx level-2 images and exposure tables at IRSA, the data used."
+  },
+  {
+   "target": "https://www.swift.ac.uk/xrt_curves/01406589/",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Swift-XRT light curve of GRB 251024A (UKSSDC)."
+  },
+  {
+   "target": "https://www.swift.ac.uk/xrt_curves/01442454/",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Swift-XRT light curve of GRB 260120B (UKSSDC)."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/43483",
+   "relations": [
+    "uses"
+   ],
+   "reason": "SVOM/C-GFT early optical detection and position of GRB 260120B."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/43484",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Swift-XRT enhanced position of GRB 260120B."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/43487",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Swift/UVOT photometry of GRB 260120B."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/43506",
+   "relations": [
+    "uses"
+   ],
+   "reason": "SVOM/GRM prompt spectrum of GRB 260120B (photon index -1.16 +0.16/-0.18, Epeak 307 keV), extrapolated to the NIR."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/43489",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Fermi GBM prompt spectrum of GRB 260120B (photon index -0.19 +/- 0.01, Epeak 214 keV)."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/41305",
+   "relations": [
+    "uses"
+   ],
+   "reason": "VLT/X-shooter counterpart position of GRB 250808A."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/41300",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Swift-XRT flux and photon index of GRB 250808A."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/42387",
+   "relations": [
+    "uses"
+   ],
+   "reason": "GOTO counterpart position of EP251023a."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/42388",
+   "relations": [
+    "uses"
+   ],
+   "reason": "EP-WXT trigger 01709247295 of EP251023a: trigger time and position."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/42398",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Redshift of EP251023a."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/42428",
+   "relations": [
+    "uses"
+   ],
+   "reason": "LCOGT optical point of GRB 251024A, calibrated to USNO-B1; the anomaly rests on it."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/42430",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Swift-XRT enhanced position of GRB 251024A."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/41103",
+   "relations": [
+    "uses"
+   ],
+   "reason": "GOTO discovery and photometry of the optical counterpart of GRB 250716A, and the photometric redshift of a coincident faint galaxy, the probable host."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/41108",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Swift-XRT enhanced position and spectrum of GRB 250716A."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/41883",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Redshift of GRB 250919A."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/41885",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Swift-XRT enhanced position and spectrum of GRB 250919A."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/43895",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Fermi GBM localization of GRB 260302A."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/43899",
+   "reason": "EP260302a, a different event from GRB 260302A."
+  },
+  {
+   "target": "https://www.wis-tns.org/object/2025abju",
+   "relations": [
+    "uses"
+   ],
+   "reason": "TNS entry of AT 2025abju (EP251023a)."
+  },
+  {
+   "target": "https://www.wis-tns.org/object/2025rhc",
+   "relations": [
+    "uses"
+   ],
+   "reason": "TNS entry and position of AT 2025rhc (GRB 250716A)."
+  },
+  {
+   "target": "https://www.wis-tns.org/object/2025xzd",
+   "relations": [
+    "uses"
+   ],
+   "reason": "TNS entry and position of AT 2025xzd (GRB 250919A)."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/41106",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Lesedi optical photometry of GRB 250716A (r' 18.67 AB at 25.96 h)."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/41877",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Las Cumbres discovery of the optical counterpart of GRB 250919A (EP250919a)."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/41894",
+   "relations": [
+    "uses"
+   ],
+   "reason": "SVOM/VT optical photometry of GRB 250919A at 14.2 h."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/41906",
+   "relations": [
+    "uses"
+   ],
+   "reason": "LCO optical photometry of GRB 250919A at 32.5 h."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/41961",
+   "relations": [
+    "uses"
+   ],
+   "reason": "LCO optical photometry of GRB 250919A at 107 h and its optical decay index."
+  }
+ ]
+}
