@@ -1,0 +1,116 @@
+{
+ "title": "Signed before Gaia DR4: for each of 6 Gaia DR3 stars at Magellanic Cloud novae, the chance of a DR4 measurement 14 to 1.5 days before eruption is 0.30 to 0.91 (scan law, DR3 detection rate, judgement)",
+ "abstract": "This is a pre-registration: we wrote these predictions before the data are released. Gaia Data Release 4 (DR4) opens at about 11:00 UTC on 2 December 2026. We used no data from the release itself; a model of Gaia's observation times used a public pre-release sample (below). A nova is an explosion on a white dwarf, a small dense star in a close binary. Our own analysis of SPHEREx infrared images found an early brightening (a \"precursor\") before the nova AT 2026hnf. This analysis is not yet published in a journal, a preprint or a Sciscape bundle. The brightening started 9.6 to 12.8 days before discovery and reached about 1.2 magnitudes (mag) above normal at 1.3 micrometres. DR4 gives the separate Gaia measurements (\"epochs\") of all stars from July 2014 to January 2020. So DR4 can show if other novae had a precursor. We assume the same precursor size in Gaia's visible G band; no public optical data cover this precursor. We used the predicted Gaia observation times (the \"scanning law\"), published eruption dates and Gaia Data Release 3 (DR3) values. This model was partly fitted to ESA's public pre-release DR4 positions of 12 other stars (June 2026). This applies to its times after mid-2017 and to its flags for possibly lost observations. Our campaign predictions need only the DR4 tables. For each of 6 DR3 stars at Magellanic Cloud novae, a DR4 epoch 14 to 1.5 days before eruption has probability 0.30 to 0.91. These values assume that Gaia loses whole observations of faint stars, as DR3 data suggest. At most 2 of 118 matched comparison stars show a false precursor (subjective probability 0.80). The star before AT 2026hnf stays at least 3 times as variable as its comparison stars (probability 0.90). We think that the DR3 mean of the nova LMCN 2016-04a includes its eruption. We give a subjective probability of 0.75 that its normal DR4 brightness is G 19.9 mag or fainter. A separate section forecasts the outputs of our own analysis pipeline. Its rule will be frozen only on 3 December, after the release, so these forecasts are not campaign predictions. There, 0 or 1 nova gives a usable precursor test (subjective probability 0.82), and a precursor is found with subjective probability 0.14. Each campaign prediction gives its derivation and an exact check against the DR4 tables. Most probabilities include judgement, and the tables say which. A script computes the scores of the campaign predictions from the DR4 files; we tested it only on synthetic data.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "510109"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  }
+ ],
+ "keywords": [
+  "Gaia DR4",
+  "pre-registration",
+  "forecast",
+  "classical novae",
+  "nova precursor",
+  "AT 2026hnf",
+  "Magellanic Clouds",
+  "epoch photometry",
+  "scanning law",
+  "Gaia DR3",
+  "false-alarm rate",
+  "SPHEREx"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+   "reason": "Contribution to this campaign: predictions about Gaia DR4 epoch photometry of nova progenitors, signed before the release, each with an exact check against the DR4 tables."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2605.22802",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of the 37.69131-s white-dwarf spin of YZ Ret after its nova, which sets the spin search window of the pipeline forecasts."
+  },
+  {
+   "target": "https://www.cosmos.esa.int/web/gaia/dr4-prerelease",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ESA's public Gaia DR4 pre-release (June 2026; release tag \"Gaia DR4_RC3\"): epoch astrometry of 12 stars, and the draft DR4 data model linked from the same page, which defines the column names in the checks. The scanning-law attitude after 2017-05-28 and the possibly-lost transit flags were partly derived from the epoch astrometry (README section 14). URL and content as saved by a related project on 20 November 2026; we did not request the URL on 2 December 2026."
+  },
+  {
+   "target": "sci:sha256:7e7510809befbd35539dbfb382c67108e14533279037f5ee7151d17531b9958e",
+   "reason": "Prior art: ZTF data show no precursor alert in the last 30 days before 22 Galactic novae and no common brightening of 10 progenitors in the last year. Discussed in the framing (section 1) and in the P6 prior."
+  },
+  {
+   "target": "https://www.astronomerstelegram.org/?read=14720",
+   "reason": "Mroz et al., ATel 14720 (ADS 2021ATel14720....1M): an 8.4-min period in the archival ZTF light curve of V1674 Her before its 2021 eruption. A precedent for H_spin."
+  },
+  {
+   "target": "doi:10.3847/2041-8213/ac34fd",
+   "reason": "Drake et al. 2021 (arXiv:2110.14058): the 501.42-s oscillation of V1674 Her, detected in optical data before the outburst. A precedent for H_spin."
+  },
+  {
+   "target": "doi:10.3847/2041-8213/ac9ebe",
+   "reason": "Patterson et al. 2022 (arXiv:2207.00181): the 501.486-s white-dwarf spin and the orbital period of V1674 Her. Background for H_spin."
+  },
+  {
+   "target": "doi:10.3847/1538-4357/aeba8a",
+   "reason": "Luna et al. 2026 (arXiv:2610.42132): V1674 Her as a fast magnetic rotator. Background for H_spin."
+  },
+  {
+   "target": "https://arxiv.org/abs/1109.0065",
+   "reason": "Schaefer et al. 2013: T Pyx rose by 1.1 mag from 18 days before its 2011 eruption. A precedent for the precursor; part of the P6 prior."
+  },
+  {
+   "target": "doi:10.1088/0004-6256/138/6/1846",
+   "reason": "Collazzi et al. 2009 (arXiv:0909.4289): 2 of 22 nova eruptions show a significant rise in the years before the eruption. Part of the P6 prior."
+  },
+  {
+   "target": "doi:10.3847/1538-4365/ae915a",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Shafter 2026 (arXiv:2607.23849), LMC nova census: a source of the LMC eruption onsets in inputs/onset_brackets.csv."
+  },
+  {
+   "target": "https://arxiv.org/abs/2611.11664",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Shafter 2026, SMC nova census 1897-2026: a source of the SMC eruption onsets in inputs/onset_brackets.csv."
+  },
+  {
+   "target": "https://ui.adsabs.harvard.edu/abs/2026TNSTR1329....1S",
+   "reason": "TNS report 2026TNSTR1329 (ADS 2026TNSTR1329....1S): ASAS-SN Transient Discovery Report for 2026-03-28: discovery of AT 2026hnf."
+  },
+  {
+   "target": "https://ui.adsabs.harvard.edu/abs/2026TNSCR1348....12",
+   "reason": "TNS report 2026TNSCR1348 (ADS 2026TNSCR1348....12): Transient Classification Report for 2026-03-29 (2SPOT): classification of AT 2026hnf."
+  },
+  {
+   "target": "https://ui.adsabs.harvard.edu/abs/2026TNSCR1378....1M",
+   "reason": "TNS report 2026TNSCR1378 (ADS 2026TNSCR1378....1M): BlackGEM Transient Classification Report for 2026-03-31: classification of AT 2026hnf."
+  }
+ ],
+ "display": [
+  {
+   "path": "files/fig1_sampling.png",
+   "caption": "Top: two model shapes, M1 and M2, for a precursor like that of AT 2026hnf. Each is 1.25 magnitudes (mag) brighter than normal at the eruption start. Up is brighter. The dashed line is the 0.5-mag threshold of the detection rule. Bottom: for 13 novae, the times when the Gaia scanning law predicts that Gaia looked at the star (predicted transits). The axis runs from 20 days before to 5 days after the published eruption start. Gaia records a faint star at only some transits. Open circles are transits that the scanning law marks as possibly lost; these flags come from a gap model built partly from ESA's public DR4 pre-release sample of 12 other stars. The shaded band is the precursor window, 14 to 1.5 days before the eruption start. The black mark is the published eruption start, and the orange bar runs from the earliest possible start to it. The numbers at the right count the predicted transits in the window. The figure contains no DR4 data."
+  },
+  {
+   "path": "files/fig2_reach.png",
+   "caption": "Each bar is the smallest precursor peak that makes one predicted window transit 0.5 mag brighter than normal. Blue bars use shape M1, and orange bars use shape M2. A shorter bar means that Gaia can see a smaller precursor. The calculation has no measurement noise. A nova with \"no reach\" has no predicted transit in the window, or only transits before the precursor starts. The dashed line is the AT 2026hnf peak (1.25 mag)."
+  }
+ ]
+}
