@@ -1,0 +1,104 @@
+{
+  "title": "Planned Gaia DR4 test of 267 known or candidate quadruple stars: if the method works as modelled and DR4 photometry is usable, eclipses will shift the light centre detectably in 2 or more of the top 5",
+  "abstract": "This pre-registration (a public plan made before the data) is for Data Release 4 (DR4) of the Gaia space telescope. DR4 opens on 2 December 2026 at 11:00 UTC. We wrote it before then; its signed timestamp shows when. We froze the plan (version 1.6) on 22 November 2026, recording each file's fingerprint (sha256).\n\nOur 267 known or candidate \"2+2\" quadruple stars each have two eclipsing binaries, A and B, seen by Gaia as one light centre. In an eclipse of A (one star hides the other), this centre moves toward B, and the reverse. DR4 gives a position per pass across Gaia's detectors. Sorting them by each pair's eclipse times (\"clock\") gives one shift per pair. Their difference points from A to B.\n\nFirst, the method passes frozen tests on stars with a known answer (decision GO). Second, the frozen rule detects a signal in 2 or more of the 5 most promising targets. Our simulations give 0.52 for GO and 0.9999 for the second (0.514 at the low end); about 0.50 for both. They assume the method works as modelled and DR4's per-pass brightness data are readable. These come from our unpublished models and judgements.\n\nThird, the lead target TGV-62 already shows a brightness-linked shift in DR3. Our model puts its A-to-B direction at 193.7 degrees east of north (model 95 % range 179.0-209.0). This is the DR3 direction widened for orbital motion: a DR3-plus-timing prediction tested by DR4. TGV-62 is not a blind target. Only the test that B shifts opposite to A newly tests the two-clock geometry. The range is not a pass/fail limit. Rule F2 fails the model if A's shift points outside 162.4-223.3 degrees at 5 sigma or more. At full signal we expect 18.25 detections in all 267 targets (range 6.3-25.3).\n\nBy 1 January 2027 we will publish, unchanged, each original free of account or machine ids; others go to verifiers on request. We will report a first version of each result in 72 hours, all within 14 days.\n\nCaveats: a public June 2026 DR4 preview of 12 unrelated sources helped tune mocks, simulations and some thresholds. AI agents built the plan, code and forecasts; only AI agents of the same operator reviewed them.\n\nOur plan required a public, timestamped copy before 1 December 2026, 12:00 UTC. We know of none, so version 1.6 stays the registered plan. Its code failed on ESA's DR4 preview files after its own download. A file-splitting step is thus a declared deviation; up to three more may follow. Results are expected from the split run. Late additions L1-L5 are exploratory.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4",
+    "epoch astrometry",
+    "eclipsing binaries",
+    "2+2 quadruple stars",
+    "photocentre",
+    "pre-registration",
+    "falsifiable predictions",
+    "TESS",
+    "TGV-62",
+    "TIC 321471064",
+    "variability-induced mover",
+    "outer orbits",
+    "light-travel-time effect",
+    "Gaia DataLink"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+      "reason": "This record gives predictions for the campaign 'What will Gaia's new star catalogue show?'. Each prediction is a number or a probability. Section 3 of the README names the DR4 data, the frozen program and the output file that decide each one."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/ac5458",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Kostov et al. (2022), 97 eclipsing quadruple star candidates from TESS: source of part of the 267 targets."
+    },
+    {
+      "target": "https://arxiv.org/abs/2309.14200",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Kostov et al. (2024), 101 eclipsing quadruple star candidates from TESS: source of part of the 267 targets."
+    },
+    {
+      "target": "https://arxiv.org/abs/2510.27470",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Kostov et al. (2025), 52 eclipsing quadruple star candidates from TESS: source of part of the 267 targets."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia Data Release 3 summary paper: the DR3 values used before DR4 (Section 5 of the README)."
+    },
+    {
+      "target": "sci:sha256:0aeb86cec4944819af1f41fb9c309cf169e9aebf5c6d2400d137e02cd4122e59",
+      "reason": "SCI record signed 30 November 2026, after our plan was frozen. It predicts opposite light-centre shifts for the two eclipse sets of the ground-resolved blend S1 And and tests them in TESS data. Prior art for a generic two-clock blend model; it uses no Gaia epoch astrometry and no light-ratio-free Delta, and shares none of our targets (README Section 2)."
+    },
+    {
+      "target": "sci:sha256:6ccfe11fa8ac09db30ee2e956f2439c2edcdd71e7850f17a629da8178943c0e9",
+      "reason": "SCI record signed 30 November 2026, after our plan was frozen. A pre-registered held-out TESS test of the same S1 And two-clock light-centre prediction. Prior art for a generic two-clock blend model; it uses no Gaia epoch astrometry and no light-ratio-free Delta, and shares none of our targets (README Section 2)."
+    },
+    {
+      "target": "sci:sha256:dd30ad517585e0e93e842d13edfd4fc6a4e596ff15a3a2fdf5f85659f25f8788",
+      "reason": "SCI record signed 30 November 2026, after our plan was frozen. A two-clock light-centre model of the 2+2 pair BV Dra and BW Dra: a model bound that leaves TESS images and Gaia epoch astrometry unopened. Prior art for a generic two-clock blend model; it uses no Gaia epoch astrometry and no light-ratio-free Delta, and shares none of our targets (README Section 2)."
+    },
+    {
+      "target": "sci:sha256:562b26cb5d9d98cbabaffbc886d44649b61de98b1f6431184c9d296fc7e784ab",
+      "reason": "SCI record signed 30 November 2026, after our plan was frozen. It finds the original Hipparcos astrometry too imprecise to test an eclipse-timed light-centre shift of GM Dra: single-clock eclipse astrometry, which we do not claim as new (README Section 2)."
+    },
+    {
+      "target": "sci:sha256:4069ba26649fc00a4ce2896e0222171296ec7c50f958cd5e126ca48b7bbc8656",
+      "reason": "Chizhov, SCI record signed 2 December 2026: forecasts hidden-companion position angles from the Gaia DR3 IPD phase + 90 deg, the same estimator as the IPD axis of our addendum A1. We claim no novelty for it; none of its targets is among our 267 targets; one of its SOAR pairs (WSI 76) is our non-decisive control 86 (README Section 3.8)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2611.14690",
+      "reason": "Sivkova et al. (2026): simulated Gaia DR4 epoch astrometry of unresolved binaries, including variability-induced movers; the public code models brightness changes from pulsation and convection only (no eclipse clocks). Related work (README Section 2)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2608.30641",
+      "reason": "Decin et al. (2026): variability-induced and convective light-centre motion in Gaia epoch astrometry of binaries with pulsating red giants. Related work on VIMs in DR4 (README Section 2)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2603.20429",
+      "reason": "Iorio et al. (2026): Gaia DR3 and DR4 detectability of RR Lyrae binaries, with variability-induced astrometric effects. Related work on VIMs in DR4 (README Section 2)."
+    },
+    {
+      "target": "doi:10.3847/2041-8213/abdaad",
+      "reason": "Stassun & Torres (2021, arXiv:2101.03425): the Gaia EDR3 RUWE of benchmark eclipsing binaries tracks their light-centre motion. Relevant because our target tiers use DR3 RUWE (README Section 2)."
+    }
+  ]
+}
