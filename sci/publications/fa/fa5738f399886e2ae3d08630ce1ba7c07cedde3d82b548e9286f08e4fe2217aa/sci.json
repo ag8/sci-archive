@@ -1,0 +1,201 @@
+{
+ "title": "Blind TESS searches and X-ray pulses show that SWIFT J1857.6-0748 (476.6-s spin) is a probable and IGR J14298-6715 (450.5-s spin) a confirmed intermediate polar, if both accrete onto white dwarfs",
+ "abstract": "An intermediate polar (IP) is a binary in which a magnetic white dwarf pulls gas from a companion. The white dwarf spins in minutes; its light pulses at the spin period. Two blind surveys (no known periods used) searched public images of the Transiting Exoplanet Survey Satellite (TESS). They covered 8,715 eROSITA X-ray sources and known cataclysmic variables and 1,919 other X-ray sources. Each found 44 of the same 89 known IPs with data. We fixed the detection rules before we read target results, with exceptions (README 4.1, 9). A second AI agent (same model) repeated the main results and tried to refute them. (1) SWIFT J1857.6-0748 pulses at 476.6 s in TESS. We fixed an X-ray test, then opened three Einstein Probe observations. Their pulse strength Z_1^2 is 338.6 at the TESS frequency, at most 33.9 at 30,000 random ones. It is a probable IP: no optical spectrum or orbit is known. A later 4.7-h X-ray hint is unconfirmed. Li et al. 2026 (arXiv:2509.25877) used the same X-ray data; its arXiv text does not mention this source (journal version not read). (2) IGR J14298-6715 is listed as a neutron-star or black-hole binary. In TESS it has a 450.47-s spin, a 455.56-s beat and an 11.20-h orbit. Swift X-ray data of 2007 pulse at the TESS spin (about 6 sigma for 6 tested frequencies; statistic chosen after the declared test). In our reading, its published ionised-helium (He II) spectrum completes Mukai's three tests (spectrum, orbit, stable spin) for a confirmed IP. (3) SWIFT J0407.9-7913 is a strong candidate for an eclipsing IP; its 684.97-s pulses stop in eclipse. (4) 1eRASS J165019.4-555334 is a strong IP candidate: 656.53-s spin, 684.57-s beat, 4.45-h orbit. A separate blind search of 160,022 TESS 20-s light curves found it and ZTF18abjwsby. Its false-alarm probability is below about 1.9e-5 per light curve (no null reaches it). (5) 3eRASS J071955.2-290935 is an IP candidate: 1846.5-s spin, 6.94-h orbit. Its false-alarm probability is 1.5e-4 per source; 1.2 such chance lines are expected in 8,310 sources. The labels assume white dwarfs, not neutron stars. Seven weaker candidates (false-alarm probability up to 2.3e-3) are not called IPs: two candidates, four weak ones and ZTF18abjwsby (probable 321.4-s spin). Apart from our progress page, we found no report of these periods by 2 Dec 2026, 06:39 UTC. Our own pre-registration dr4nova (2 Dec 2026, 08:44 UTC) called (1)-(3) IPs and gave their spins. (4) and (5) have no optical spectrum, and (3)-(5) no X-ray spin.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "510109"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  }
+ ],
+ "keywords": [
+  "intermediate polar",
+  "magnetic cataclysmic variable",
+  "white dwarf spin period",
+  "TESS",
+  "Einstein Probe FXT",
+  "X-ray timing",
+  "blind periodic search",
+  "pre-registered test",
+  "intermediate polar candidates",
+  "eclipsing binary",
+  "SWIFT J1857.6-0748",
+  "IGR J14298-6715",
+  "SWIFT J0407.9-7913",
+  "1eRASS J165019.4-555334",
+  "3eRASS J071955.2-290935",
+  "Gaia DR3 4204039612851766144",
+  "Gaia DR3 5849096474744390016",
+  "Gaia DR3 4625832751643853696",
+  "Gaia DR3 5929222628710472832",
+  "Gaia DR3 5606485179602100864"
+ ],
+ "display": [
+  {
+   "path": "files/fig1_j1857_ep_fxt.png",
+   "caption": "SWIFT J1857.6-0748 in August 2025 data from the Follow-up X-ray Telescope (FXT) on the Einstein Probe satellite. (a) X-ray pulse in the three observations that we opened only after we fixed the test. The photons are stacked by pulse phase at the TESS period, and two cycles are shown. Blue is 0.37 to 1.5 keV and orange is 3 to 11.5 keV. The pulse is weaker at high energy. (b) Z_1^2 measures pulse strength: a larger value means a stronger pulse. The blue line is its value at the TESS frequency (338.6), which we fixed before the test. The histogram shows its values at 30,000 random frequencies (maximum 33.9). TESS takes an image every 200 s, so the same signal can also appear at three other frequencies (aliases). Dotted lines show Z_1^2 at these alias frequencies (2.2 to 6.6). Both axes are logarithmic. (c) Z_1^2 at the TESS frequency in each observation. We opened observation 8500000374 before we fixed the test, so it is not part of the decision. Orange marks show the largest value at 30,000 random frequencies."
+  },
+  {
+   "path": "files/fig2_igr_j14298.png",
+   "caption": "IGR J14298-6715. (a) Amplitude spectrum of TESS data taken every 20 s in sectors 99, 101 and 102 (2026), combined by the checking AI agent. Here ω is the spin frequency and Ω the orbital frequency. The spin is at 191.80 cycles per day (450.47 s). The beat between the spin and the 11.20-h orbit (ω−Ω) is at 189.66 cycles per day. The other sideband (ω+Ω, 193.94 cycles per day) is absent. (b) Data from the Swift X-ray Telescope (XRT), 23 and 27 March 2007. The grey line is a likelihood-ratio statistic that corrects for the gaps between short exposures. The blue point is the TESS spin. The orange points show where the X-ray pulse would be if spin and beat were assigned the other two ways. The X-ray pulse prefers the TESS spin. The X-ray data alone peak at 192.02 cycles per day, in the same peak as the TESS spin. A second peak at 177.15 cycles per day is almost as high as the value at the TESS spin. It is a false peak (alias) from the regular data gaps that the orbit of Swift causes. The TESS frequency, fixed in advance, sets the test frequency."
+  },
+  {
+   "path": "files/fig3_swift_j0407.png",
+   "caption": "SWIFT J0407.9-7913 in TESS. (a) Brightness in nine TESS sectors (27-day pointings) with 200-s images, folded on the 11.249-h orbit. Phase 0 is the deep primary eclipse. Light from nearby stars makes the eclipse look shallower, so its depth depends on the photometry method. (b) Semi-amplitude (half the peak-to-peak size) of the 685-s pulse in narrow bins of orbital phase near the eclipse, from the same nine sectors. Grey shows the level that noise alone gives. The pulse falls to the noise level at mid-eclipse, so the pulsed light comes from near the white dwarf. (c) Eclipse times in 19 sectors from 2018 to 2025, minus the times that the ephemeris predicts. The ephemeris is BJD_TDB = 2460219.93378 + 0.46872071 E. BJD_TDB is the Barycentric Julian Date and E is the cycle number. The error bars do not include the extra error that we add for the 30-min and 10-min images."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:15bd7dbd44cbadf433772365cc09cab6a863303f7eb639d7e1d1468b3a3d6358",
+   "relations": [
+    "supports",
+    "challenges"
+   ],
+   "reason": "Our pre-registration dr4nova (2 Dec 2026, 08:44 UTC), an earlier partial disclosure of this work. It lists SWIFT J0407.9-7913, IGR J14298-6715 and SWIFT J1857.6-0748 as intermediate polars identified by this project, with their spin periods (684.97 s, 450.47077 s and 476.6 s). This bundle gives the evidence for these spins. It calls SWIFT J0407.9-7913 a strong IP candidate and SWIFT J1857.6-0748 a probable IP, not intermediate polars."
+  },
+  {
+   "target": "doi:10.1016/j.scib.2025.12.050",
+   "reason": "Li et al. 2026, the Einstein Probe paper on EP250702a. It analyses the same FXT monitoring that contains SWIFT J1857.6-0748. Its arXiv versions (v1-v3, read in full on 2 Dec 2026) do not mention that source; we did not read the journal version."
+  },
+  {
+   "target": "doi:10.1051/0004-6361:20079332",
+   "relations": [
+    "uses",
+    "challenges"
+   ],
+   "reason": "Masetti et al. 2008: optical spectrum of IGR J14298-6715 and its classification as a low-mass X-ray binary at an assumed 10 kpc. We use the spectrum and the luminosities and argue that the source is an intermediate polar."
+  },
+  {
+   "target": "https://arxiv.org/abs/0710.4447",
+   "reason": "Masetti 2008 (ChJAS 8, 124): IGR J14298-6715 named as a low-mass X-ray binary or a cataclysmic variable."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202347908",
+   "relations": [
+    "uses",
+    "challenges"
+   ],
+   "reason": "Fortin et al. 2024 LMXB catalogue: Gaia counterpart and distance of IGR J14298-6715, listed as a candidate LMXB."
+  },
+  {
+   "target": "https://arxiv.org/abs/2607.27960",
+   "relations": [
+    "challenges"
+   ],
+   "reason": "Brink et al. 2026 file IGR J14298-6715 as an LMXB by catalogue cross-match."
+  },
+  {
+   "target": "doi:10.3847/1538-4365/addf41",
+   "reason": "Bruch 2025 (ApJS 279, 48), TESS light curves of cataclysmic variables VI: frequency analysis of the TESS light curves of 121 intermediate polars and candidates from Koji Mukai's pages and the Ritter & Kolb catalogue (method prior art). Its text names none of our five main sources or ZTF18abjwsby."
+  },
+  {
+   "target": "doi:10.3847/1538-4365/ae6b73",
+   "reason": "Huang et al. 2026: blind high-frequency search of TESS 20-s light curves of sectors 84-96; it published 3eRASS J075233.1-441349 as an intermediate polar before our survey found it. Its search included the sector 93 light curve of 1eRASS J165019.4-555334, which it does not list."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202661644",
+   "reason": "Schwope et al. 2026: new cataclysmic variables from eRASS1; three of our weaker candidates are spectroscopically identified CVs there (J0750: IP candidate, P = 3.20 h; J1033: nova-like candidate; J0908: magnetic-CV candidate, P = 3.60 h); these periods differ from our TESS lines."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202348401",
+   "reason": "Kosiba et al. 2024: Swift-XRT counterpart of 3PBC J0408.0-7912 = SWIFT J0407.9-7913, without classification."
+  },
+  {
+   "target": "https://arxiv.org/abs/2607.08727",
+   "reason": "Kepler et al. 2026: TESS periods for 1,362 of the 1,554 known cataclysmic variables they analysed (method prior art). We could not check whether their full table includes ZTF18abjwsby."
+  },
+  {
+   "target": "doi:10.1093/mnras/stag2061",
+   "reason": "Inight et al. 2026, cataclysmic variables from the Dark Energy Spectroscopic Instrument (DESI): lists 3eRASS J034824.3-110521 (J034824.57-110516.7, Gaia DR3 5115681159096347904) as a new CV with a Zwicky Transient Facility (ZTF) period of 1.66905 h; our TESS line of this star is at twice that frequency, an orbital harmonic, so it is not a spin candidate."
+  },
+  {
+   "target": "doi:10.3847/1538-3881/abd806",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Bailer-Jones et al. 2021 geometric distances."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202243940",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Gaia Data Release 3: positions, parallaxes, photometry and H-alpha values."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202039450",
+   "reason": "Mowlavi et al. 2021: Gaia DR2 large-amplitude variables, which include SWIFT J1857.6-0748 and SWIFT J0407.9-7913."
+  },
+  {
+   "target": "https://asd.gsfc.nasa.gov/Koji.Mukai/iphome/iphome.html",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Koji Mukai's intermediate polar pages: catalogue and the 2026 criteria for a confirmed intermediate polar that we use for the status words."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202661499",
+   "reason": "Malhotra et al. 2026 (Gaia-HELIX): lists SWIFT J0407.9-7913 as an H-alpha emitter, label Be?."
+  },
+  {
+   "target": "doi:10.1134/S1063773719120028",
+   "reason": "Karasev et al. 2019: identified the CV in the field of IGR J20596+4303 (ZTF18abjwsby, SWIFT J2059.6+4301A) and suggested from its X-ray luminosity that it is an intermediate polar; no period. ZTF18abjwsby is a weaker candidate in this bundle (probable spin 321.36 s)."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202347165",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Merloni et al. 2024, eROSITA-DE DR1: the public eRASS1 catalogues, source of the 1eRASS names in this bundle (1eRASS J165019.4-555334 and weaker candidates)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2607.27772",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Ramos-Ceja et al. 2026, eROSITA-DE DR2: the public eRASS:3 cumulative catalogues, source of the 3eRASS names in this bundle (3eRASS J071955.2-290935 and weaker candidates)."
+  },
+  {
+   "target": "https://ui.adsabs.harvard.edu/abs/2000IAUC.7432....3V",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Voges et al. 2000 (IAU Circ. 7432), ROSAT All-Sky Survey Faint Source Catalogue: source of the 1RXS name of one weaker candidate."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202243337",
+   "reason": "Culpan et al. 2022: catalogue of hot subluminous star candidates from Gaia EDR3. It lists 1eRASS J165019.4-555334, the only SIMBAD reference for that star; a pulsating hot subdwarf is the main alternative to our IP reading."
+  },
+  {
+   "target": "doi:10.1007/s10509-019-3642-9",
+   "reason": "Marchesini et al. 2019: optical spectra of both counterparts of Swift J2059.6+4301; their CV spectrum (He II/H-beta about 1.5, likely a polar) probably belongs to ZTF18abjwsby, although their A/B labels conflict with those of Karasev et al.; no period."
+  },
+  {
+   "target": "https://asd.gsfc.nasa.gov/Koji.Mukai/iphome/systems/swift2059b.html",
+   "reason": "Koji Mukai's page on Swift J2059.6+4301 B, listed as a possible intermediate polar without a period; probably the same CV as ZTF18abjwsby under the other counterpart position."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202452230",
+   "reason": "Wang & Takata 2025: method prior art. Gaia counterparts of eROSITA, XMM-Newton, Swift and ROSAT sources between the main sequence and the white-dwarf sequence, searched in ZTF and TESS for orbital modulation; none of our sources is in their tables."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202141770",
+   "reason": "Pavlinsky et al. 2022, SRG/ART-XC catalogue: SRGA J040850.8-791418 = SWIFT J0407.9-7913 listed as CV?."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202348950",
+   "reason": "Sazonov et al. 2024, SRG/ART-XC catalogue: SRGA J040850.6-791410 = SWIFT J0407.9-7913 listed as CV?."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202141259",
+   "reason": "Tranin et al. 2022: machine-learning class probabilities (P(CV) = 0.34 for IGR J14298-6715) and its Gaia-distance X-ray luminosity."
+  }
+ ]
+}
