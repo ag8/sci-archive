@@ -1,0 +1,121 @@
+{
+ "title": "Signed before Gaia DR4: our scan-law and clock models predict onboard-log rows of the GRB 141221A afterglow at 2014-12-21 09:58:31.7 UTC (p = 0.75) and at ≥ 59 of 118 transits of 2026 ED138 (p = 0.80)",
+ "abstract": "This is a pre-registration: predictions that we wrote before the data are public. Gaia Data Release 4 (DR4) opens on 2 December 2026 at 11:00 UTC. This text uses no data from the DR4 release. It uses 1,008 transit identifiers from ESA's public DR4 prerelease sample in one control test. The original work also used that sample to check its clock model, its scan-law model and its data-gap flags. ESA's list of DR4 contents and the draft DR4 data model give a new table, onboard_detection_af_xp. Each row is one onboard detection of the Gaia satellite from 2014 to 2020. A row gives the time, the field of view, the CCD row, a rough position and an onboard magnitude G. We use our models of the Gaia scanning law and of the onboard clock. With them, we predict where and when known objects should be in this table. We include the original prediction files from 21 to 27 November 2026 without change, with their SHA-256 hashes and recorded times. Main prediction 1: the table has a row of the afterglow of the gamma-ray burst GRB 141221A in field of view 1. The row time is 2014-12-21 09:58:31.7 UTC, plus or minus 2 s (probability 0.75). Main prediction 2: at least 59 of the 118 predicted transits of the distant body 2026 ED138 have a row within 2 arcsec (probability 0.80). Each such row has an onboard G from 19.1 to 20.3. The rule counts all such rows. With no 2026 ED138, field stars give about 20 such transits by chance, and unmatched rows can raise this to about 30. We also give predictions for a second crossing of the afterglow and for the short alert Gaia18auq. Other predictions are for few-transit sources of 2026 ED138 and for 8 transits of the interstellar comet 2I/Borisov. All probabilities are subjective. We wrote them on 2 December 2026, with reasons. Some rules are also new on that day, and the README labels each of them. Each prediction gives the exact check against the DR4 tables. A one-to-one change of table or column names does not change a prediction. A void rule, also new on 2 December, applies if a table is not available or a column changes its meaning. We state an erratum. The project's labelling code compared TCB times with UTC times. Thus it used a window of -208 to +32 s, not plus or minus 120 s. The frozen windows of the 2026 ED138 rule are a true plus or minus 120 s. One faint transit can be lost, so a miss of one transit is weak evidence. A script calculates each result from the DR4 tables. We tested it only on synthetic data.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "510102"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.IM"
+  }
+ ],
+ "keywords": [
+  "Gaia DR4",
+  "pre-registration",
+  "forecast",
+  "onboard detection log",
+  "onboard_detection_af_xp",
+  "scanning law",
+  "onboard mission time",
+  "GRB 141221A",
+  "gamma-ray burst afterglow",
+  "Gaia18auq",
+  "2026 ED138",
+  "trans-Neptunian object",
+  "2I/Borisov",
+  "interstellar comet",
+  "transit_id",
+  "few-transit sources",
+  "positive control",
+  "Gaia Science Alerts"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+   "reason": "Contribution to this campaign: predictions about the Gaia DR4 onboard detection log, signed before the release, each with an exact check against the DR4 tables."
+  },
+  {
+   "target": "https://arxiv.org/abs/2610.38693",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Discovery of 2026 ED138; its orbit gives the predicted Gaia transits."
+  },
+  {
+   "target": "doi:10.1093/mnras/stw537",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Published light curve of the GRB 141221A afterglow. A separate check within the project used it to estimate the expected brightness."
+  },
+  {
+   "target": "https://arxiv.org/abs/2611.15959",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OGLE colours of 2026 ED138, used to check the conversion from V to Gaia G."
+  },
+  {
+   "target": "https://arxiv.org/abs/2610.40106",
+   "reason": "TESS precoveries of 2026 ED138 by another team. We did not use them directly (some of their positions may be part of the JPL#2 orbit that we used); they show that the orbit is known from other data, so P4 and P5 test the onboard log and the time model."
+  },
+  {
+   "target": "https://arxiv.org/abs/2611.02371",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Archival search for 2026 ED138 by another team (plates back to 1937, VISTA, SkyMapper, ATLAS). Its H_V = 3.11 is one end of the H_V range 3.11-3.19 used for the frozen magnitude offset in ed138_prereg.json; its archival positions are probably part of the JPL#2 orbit arc from 1937."
+  },
+  {
+   "target": "https://arxiv.org/abs/2611.18452",
+   "reason": "Blind search for trans-Neptunian objects in TESS images by another team. It also recovered 2026 ED138, 6.8 years before its discovery. We did not use it directly; some of its positions may be part of the JPL#2 orbit that we used."
+  },
+  {
+   "target": "doi:10.5281/zenodo.24407437",
+   "reason": "Analysis code for the HATPI detection of 2026 ED138 by another team (Hartman et al., Research Note of the AAS, accepted). Another precovery; we did not use it directly, but some of its positions may be part of the JPL#2 orbit that we used."
+  },
+  {
+   "target": "doi:10.5281/zenodo.23740113",
+   "reason": "Note on the VVV precovery of 2026 ED138 in 2010-2011 images (Puerto). It also reports a Gaia DR1-DR3 search along the track, with shifted tracks as a control, that found no excess of sources. This is the closest earlier Gaia work on 2026 ED138. It bears on P5 and is close to our chance control at offset positions. It is a catalogue result with no prediction for the onboard log or for DR4, so it does not pre-empt P4. We did not use its positions directly, but they may be part of the JPL#2 orbit that we used."
+  },
+  {
+   "target": "doi:10.5281/zenodo.23765290",
+   "reason": "Positions of 2026 ED138 on Schmidt plates from 1954 to 1991 (Puerto). Another precovery; we did not use it directly, but some of its positions may be part of the JPL#2 orbit that we used."
+  },
+  {
+   "target": "https://www.wis-tns.org/object/2018apq",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Transient Name Server page of AT 2018apq (Gaia18auq). ZTF detected the same position (ZTF19abdqfdd, 0.09 arcsec away) at r 19.83 on 2019-07-04 and at r 17.99 on 2020-07-22. Gaia did not detect the source again, but it did recur. This supports the CV reading in the reasons for P3b. We did not change the P3b probability."
+  },
+  {
+   "target": "https://arxiv.org/abs/1107.2858",
+   "reason": "Simulation of the detectability of GRB optical afterglows with Gaia. Background for P1 and P2."
+  },
+  {
+   "target": "https://arxiv.org/abs/1502.00454",
+   "reason": "How the Gaia onboard detection software detects stars, galaxies and asteroids. Background for the onboard log."
+  },
+  {
+   "target": "https://arxiv.org/abs/2012.06420",
+   "reason": "How Gaia EDR3 cross-matched onboard detections into sources. Background for P5."
+  }
+ ],
+ "display": [
+  {
+   "path": "files/fig1_predicted_g.png",
+   "caption": "The predicted onboard G magnitude of each target. Blue bars show the predicted ranges. Orange bars show other values. For GRB 141221A FoV1, the orange bar is the range from a separate check within the project. For FoV2, it is our scaling of that range to the FoV2 time, made on 2 December 2026. For Gaia18auq, it shows the values that the alert measured. The light band shows the magnitude window of the frozen rule for 2026 ED138. The dashed line shows the approximate onboard detection limit, G 20.7. This figure contains no DR4 data."
+  },
+  {
+   "path": "files/fig2_ed138.png",
+   "caption": "Top: the number of predicted Gaia transits of 2026 ED138 in each of its 36 visits from 2014 to 2019. A visit is a group of transits within a few days. Blue shows field of view 1, and orange shows field of view 2. Bottom: how to read the count of the frozen rule. PASS is 59 or more of 118 transits with a detection. FAIL is fewer than 30. INTERMEDIATE is 30 to 58. The grey bar shows our estimate of the count from chance matches with stars only, made on 2 December 2026. Unmatched rows in the log can raise this count to about 30. The blue bar shows the count that the project detection model gives, without chance matches. This figure contains no DR4 data."
+  }
+ ]
+}
