@@ -1,0 +1,204 @@
+{
+  "title": "TESS 2022-25: no persistent Kordylewski cloud at Earth-Moon L4/L5 above 0.07-0.14 S10 (0.14-0.81 near opposition; 95%, +25% calibration); sigma 10,000-40,000 km; if equally bright at L4, L5, any phase",
+  "abstract": "Do dust clouds (Kordylewski clouds) collect at the Earth-Moon L4 and L5 points? They lie on the Moon's orbit, 60 degrees from the Moon. Since 1961, some observers reported them. Since 2018, a group at Eötvös Loránd University (ELTE) reports them from polarized light. Others found none.\n\nThe space telescope TESS (Transiting Exoplanet Survey Satellite) orbits 107,000 to 375,000 km from Earth. So it sees L4 and L5 in other directions than we do. A real cloud must appear where TESS sees L4 or L5. Most scattered and zodiacal light (sunlight on interplanetary dust) do not. We fitted a moving bell-shaped (Gaussian) cloud to TESS images of 2022-2025. Of 29 passages within 12 degrees of a camera centre, 17 passed the cuts. We wrote the method and the detection rule before the main analysis read any image. An earlier pilot fit of one passage found no cloud. A detection needed two passages with a signal at least 3 times its error.\n\nNo passage reached this. An internal check, a second run of the same AI model with new code and images, also found none.\n\nOne S10 is the light of one Sun-like star of magnitude 10 spread over one square degree. The darkest night sky is about 200 S10. For a Gaussian width (sigma) of 10,000, 20,000 and 40,000 km, the 95% upper limits are 0.045, 0.051 and 0.089 S10. With the check's larger errors they are 0.056, 0.075 and 0.11 S10. With a 25% calibration allowance they are 0.07, 0.09 and 0.14 S10. These limits combine L4 and L5, so they apply to clouds equally bright at both points. With the allowance, L4 alone gives 0.08-0.15 S10 and L5 alone 0.10-0.27 S10. The limits also assume that the brightness does not change with phase angle (the angle Sun-cloud-observer).\n\nWith the allowance, the combined limits are 10-21 times below the best earlier limit (1.5 S10 at L4, Takahashi et al. 2002). It was measured near opposition (phase angle below 30 degrees). There our limits with the allowance are 0.14, 0.81 and 0.39 S10, only 2-10 times lower (1.3-7 times for L4 alone). Roach reported 20 S10 in 1975, also near opposition: 25-140 times our limits there.\n\nThe limits apply to persistent clouds (present, equally bright, on all passage dates). Clouds displaced 10 degrees along the lunar orbit also gave no detection. Not excluded: clouds that come and go or are wider than 14-20 degrees. Nor clouds displaced 3-7 degrees or out of the orbital plane. Polarization from other sources is not tested. TESS did not see L4 or L5 on the ELTE claim dates (2021-2024).",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.EP"
+    }
+  ],
+  "keywords": [
+    "Kordylewski clouds",
+    "Earth-Moon Lagrange points",
+    "lunar L4 and L5",
+    "libration clouds",
+    "cislunar dust",
+    "TESS",
+    "full-frame images",
+    "diffuse light",
+    "surface brightness upper limit",
+    "parallax",
+    "zodiacal light",
+    "pre-registration",
+    "null result",
+    "injection recovery",
+    "empirical null",
+    "internal adversarial check"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_limits.png",
+      "caption": "The plot compares the TESS upper limits with published values. The horizontal axis shows the peak surface brightness of a dust cloud at the Earth-Moon L4 or L5 point, on a log scale. One S10 is the light of one Sun-like star of magnitude 10 spread over one square degree. The dashed line at 200 S10 is the darkest natural night sky. The top three rows show the TESS limits for three cloud sizes. Sigma is the width of the Gaussian (bell-shaped) cloud. FWHM (full width at half maximum) is its apparent diameter as seen from Earth. The dark blue bar ends at the 95% upper limit of the primary analysis. The open circle is the limit with the larger errors of the internal check. These errors come from time-shifted nulls: the same pixels at other times, when L4 or L5 is elsewhere. The light blue bar adds a 25% calibration allowance to the larger of the two limits. These limits combine L4 and L5, so they assume that the cloud is equally bright at both points. The small grey triangles show the limits for a cloud at L4 alone (pointing up) or at L5 alone (pointing down). The blue diamond is the limit near opposition (phase angle below 30 degrees). The text next to it also gives this limit with the 25% allowance. Takahashi et al. and Roach observed near opposition, so compare them with the blue diamonds. Grey bars are published upper limits. The Wolff value is an approximate unit conversion. Orange dots are published claims of a cloud. The Mercer abstract does not state if its value is an excess or the total sky. We found no cloud brightness in the ELTE papers. The orange arrows are our estimates, from the polarization and sky values of each paper, of the minimum brightness that their claims need. They assume that the cloud light is at most 100% polarized. The ELTE 2019 and 2024 claims are at L5, at phase angles of 73 to 87 degrees. The 2026 claim is at L4, at phase angles of 101 to 128 degrees, where TESS has no L4 limit. The Kordylewski value is approximate and not verified."
+    },
+    {
+      "path": "files/figures/fig2_tests.png",
+      "caption": "Panel (a) shows the significance z of each passage for three cloud sizes. z is the measured cloud brightness divided by its error. Blue dots show the primary analysis. Squares and triangles show the two methods of the internal check. The dashed line is the detection threshold (z = 3) of the pre-registered rule. A detection needed two passages above this line. No passage reached it. Panel (b) compares the combined fit on the true L4/L5 track (blue) with 41 null tracks (grey). The null tracks use the same data, but at a wrong position or in the other orbit of the sector, where no cloud can be. The open circle uses the larger errors from the time-shifted nulls of the check (only check runs that pass its own cuts). For the smallest cloud, the blue value is above all 41 nulls. One camera (sector 60, camera 2) causes it. The internal check could not test this camera. Panel (c) shows the fraction of an artificial cloud, added to the real images, that the analysis recovers. Each dot or square is one camera-event. Each black line is one camera at four brightness levels. The black lines use the background model with 4 common time patterns (deg3_K4). For 10,000 km clouds, the analysis used the model with 8 patterns (deg3_K8), chosen from the null tests before any on-track value was printed. Solid black lines are for 10,000 km clouds. Dotted black lines are for 20,000 km clouds."
+    },
+    {
+      "path": "files/figures/fig3_parallax.png",
+      "caption": "The upper panels show three passages that set most of the limit. The blue line is the direction of L4 or L5 as TESS sees it. The orange dashed line is the direction as an observer on Earth sees it. The arrow connects the two directions at the same time. The analysis searched for a cloud along the blue line only. The blue circle shows the width (1 sigma) of a 20,000 km cloud as seen from TESS. Each panel title gives the dates when L4 or L5 was in the camera's view. It also gives the distance from TESS to L4 or L5 at the time of the arrow. The lower panel shows, for each camera-event, the angle between the two directions (the parallax). It plots this angle against the distance from TESS to L4 or L5. That distance is the middle of its range during the camera-event. Grey lines show the angular width (sigma) of the clouds. For a 10,000 km cloud, the angle is at least about two times the cloud width in every used camera-event. For larger clouds, the angle is smaller than this in some events."
+    }
+  ],
+  "citations": [
+    {
+      "target": "doi:10.1016/S0964-2749(02)80368-7",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Takahashi et al. 2002: best earlier photometric limit (< 1.5 S10 at L4, near opposition); compared in section 4.4."
+    },
+    {
+      "target": "https://ui.adsabs.harvard.edu/abs/1975A%26A....45..197S",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Schlosser, Maitzen & Hablick 1975: upper limit < 3 S10 at L4; compared in section 4.4."
+    },
+    {
+      "target": "doi:10.1016/0032-0633(75)90077-X",
+      "relations": [
+        "challenges"
+      ],
+      "reason": "Roach 1975 (OSO-6): claimed clouds of about 20 S10; excluded for persistent centred clouds of the tested sizes (section 4.4)."
+    },
+    {
+      "target": "https://ui.adsabs.harvard.edu/abs/1961AcA....11..165K",
+      "relations": [
+        "challenges"
+      ],
+      "reason": "Kordylewski 1961: original claim at L5 (value not verified)."
+    },
+    {
+      "target": "https://ui.adsabs.harvard.edu/abs/1979spre.conf..467M",
+      "relations": [
+        "challenges"
+      ],
+      "reason": "Mercer et al. 1979: Apollo 15 brightening near L4; compared in section 4.4."
+    },
+    {
+      "target": "https://ui.adsabs.harvard.edu/abs/1967NASSP.150...97S",
+      "reason": "Simpson 1967: photographic claim (value not verified; not used)."
+    },
+    {
+      "target": "doi:10.1007/BF00058142",
+      "reason": "Winiarski 1989: photographic observations at L5 (no abstract)."
+    },
+    {
+      "target": "doi:10.1093/mnras/sty2630",
+      "reason": "Slíz-Balogh, Barta & Horváth 2019: polarimetric detection claim at L5 (2017); full text (arXiv version) read on 2 December 2026 with the owner's approval; no cloud brightness quoted; implied minimum brightness estimated in section 2."
+    },
+    {
+      "target": "doi:10.1093/mnras/sty2049",
+      "reason": "Slíz-Balogh, Barta & Horváth 2018: dust-cloud formation model."
+    },
+    {
+      "target": "doi:10.1016/j.icarus.2021.114814",
+      "reason": "Slíz-Balogh et al. 2022: L4/L5 capture simulations and list of earlier observations."
+    },
+    {
+      "target": "doi:10.1093/mnras/stac3429",
+      "reason": "Slíz-Balogh et al. 2023: polarimetric claims at L4 (2022-07-03) and L5 (2021-10-31); TESS geometry on these dates in section 4.4."
+    },
+    {
+      "target": "doi:10.1093/mnras/stae1062",
+      "reason": "Slíz-Balogh et al. 2024: polarimetric claim at L5 from Namibia (2023 Aug 12); read on 2 December 2026 with the owner's approval, through extracts from a web-fetch tool, not checked against the PDF (section 2); no cloud brightness found in the extracts; sky brightness and polarization values used in section 2."
+    },
+    {
+      "target": "doi:10.1093/mnras/stag1348",
+      "reason": "Slíz-Balogh et al. 2026: short-term polarization change at L4 (2024 Jul 5-7); read on 2 December 2026 with the owner's approval, through extracts from a web-fetch tool, not checked against the PDF (section 2); no cloud brightness found in the extracts; implied minimum in section 2."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202554534",
+      "reason": "Tóth, Slíz-Balogh et al. 2025: interstellar cirrus in Libra near the 2023 L4 fields (section 7)."
+    },
+    {
+      "target": "doi:10.1126/science.157.3787.427",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Wolff, Dunkelman & Haughney 1967: aircraft upper limit."
+    },
+    {
+      "target": "doi:10.1016/0019-1035(68)90037-7",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Roosen 1968: no cloud at L5."
+    },
+    {
+      "target": "doi:10.1016/0019-1035(69)90021-9",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Bruman 1969: no cloud at L4."
+    },
+    {
+      "target": "doi:10.1016/0032-0633(75)90155-5",
+      "reason": "Munro et al. 1975: Skylab coronagraph limit (forward scattering; not comparable)."
+    },
+    {
+      "target": "doi:10.1007/s10569-024-10188-1",
+      "reason": "Gimeno et al. 2024: stable regions at some distance from the triangular points (section 7)."
+    },
+    {
+      "target": "doi:10.1117/1.JATIS.1.1.014003",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Ricker et al. 2015: the TESS mission, data source."
+    },
+    {
+      "target": "doi:10.1117/12.2233418",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Jenkins et al. 2016: TESS SPOC pipeline that calibrated the full-frame images."
+    },
+    {
+      "target": "https://registry.opendata.aws/tess/",
+      "relations": [
+        "uses"
+      ],
+      "reason": "TESS SPOC calibrated full-frame images (MAST/STScI), read anonymously from the AWS Open Data copy."
+    },
+    {
+      "target": "https://ssd.jpl.nasa.gov/horizons/",
+      "relations": [
+        "uses"
+      ],
+      "reason": "JPL Horizons vectors of TESS (-95) and the Moon (301)."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ac7c74",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Astropy (Moon and Sun ephemeris, times)."
+    },
+    {
+      "target": "https://ui.adsabs.harvard.edu/abs/2020ascl.soft03001B",
+      "relations": [
+        "uses"
+      ],
+      "reason": "tess-point: camera and CCD placement."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/ab3467",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Stassun et al. 2019 (TIC-8): T - G relation used in the S10 unit conversion."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201832756",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Evans et al. 2018 (Gaia DR2 photometry): G - V relation used in the S10 unit conversion (no Gaia data used)."
+    }
+  ]
+}
