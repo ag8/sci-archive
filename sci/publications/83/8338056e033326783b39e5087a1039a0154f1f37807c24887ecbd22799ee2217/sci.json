@@ -1,0 +1,38 @@
+{
+ "title": "Gaia DR4 two-clock test: interim binding decision GO (minimal download list, declared-deviation run R-1) from the method's pre-registered control tests (a method check, not a detection), with caveats",
+ "abstract": "Status note on our pre-registered test of two-clock eclipse astrometry in Gaia DR4. In a star of two eclipsing pairs, which Gaia usually sees as one, the light centre shifts toward one pair while the other is in eclipse. Sorting Gaia's single-pass positions by each pair's eclipse times measures the direction between the pairs. The plan's one binding decision checks the method, not a detection: does it recover known answers on control stars, speckle-measured pairs and calibration systems? GO means the method passed these tests, which under the plan allows per-target claims; CONDITIONAL would cap claims at tentative; NO-GO or UNDECIDED would allow none. On 3 December the frozen code (fixed before DR4) gave the interim binding decision GO (minimal download list) in the deviation run below. It is interim: the plan's pre-authorised first download was partial; 168 of 267 targets have no data yet. At 07:30 UTC, about 12 minutes after reading this GO and before any full-list result existed, an AI agent ruled that the first complete full-list run will bind, whatever it says. At about 08:25 it extended this to all interim outputs. No person took part in any release-day ruling or read the result in a release-day step. The GO comes from the run with the plan's one declared deviation, logged before release day: a byte-preserving split of the archive's files by star. The unmodified plan, also run, accepted none of the 234 DR4 epoch-astrometry files and wrote no decision line. The plan keeps its result primary unless it gives no output. Under our test published with the pre-registration (not frozen text), no decision line counts as no output, so the GO is reported, marked 'deviation'. Read literally, plan Sec. 22.2.3 would instead make the unmodified run UNDECIDED and primary. Nine caveats go with every quote (Section 3). A GO does not certify per-target claim-path steps that its calibration systems do not share; none of the 3 speckle pairs that check that path's sign was evaluated. Only 2 of 20 speckle pairs were scored; older non-binding rules give CONDITIONAL; no orbit control passed or failed. Also: 4 targets were not evaluable; 6 lack a required report; an id-format check flagged large error values (no id affected). The decision step began before a 77-star calibration download ended, with all 8 binding systems in. Section 2 quotes the interim science verdicts and the full tier-A picture. A first version of the plan's Sec. 9 outcomes follows by 2026-12-05 11:00 UTC.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.IM"
+  }
+ ],
+ "keywords": [
+  "Gaia DR4",
+  "epoch astrometry",
+  "eclipsing binaries",
+  "2+2 quadruple stars",
+  "photocentre",
+  "pre-registration",
+  "interim binding decision",
+  "status note"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+   "relations": [
+    "uses",
+    "challenges"
+   ],
+   "reason": "The pre-registration (frozen plan v1.6 and its one logged deviation, a file split) whose binding decision rule this note reports; this note also corrects the record's statement that its rehearsals showed the expected case (Section 4)."
+  }
+ ]
+}
