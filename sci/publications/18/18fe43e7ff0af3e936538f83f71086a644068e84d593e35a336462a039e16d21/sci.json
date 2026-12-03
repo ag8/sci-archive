@@ -1,0 +1,122 @@
+{
+ "title": "Three periods of 1eRASS J075023.4-481033 return and add up in TESS images new to us, so our pre-set rule calls it a probable intermediate polar; X-ray data are too shallow to test this",
+ "abstract": "This is addendum 1 to our signed bundle tess-ip-spins (sci:sha256:fa5738f3...). An intermediate polar (IP) is a binary in which a magnetic white dwarf pulls gas from a companion star and spins in minutes. Three weaker IP candidates of that bundle have optical spectra of cataclysmic variables (Schwope et al. 2026). We retested them in Transiting Exoplanet Survey Satellite (TESS) images from 2019 (1800-s exposures) and 2021 (600 s), new to us. We fixed the test rule (SHA-256 1554a337...) on 2 Dec 2026, before we read any target light curve. A line is a periodic signal; a larger statistic S means a stronger line. A sector is one TESS pointing of about 27 days. (1) 1eRASS J075023.4-481033 (already an IP candidate in Schwope et al.): the 2786-s line f1 and the 3513-s line fp return in the new data. At 600 s they have S 39.4 and 8.3. At 1800 s (S 12.8 and 4.2) both are too fast for the sampling, so they show only that power persists. Line F (3.735 h) has S 147 in the five new sectors. The frequencies add up: f1 - fp - F = -0.0002 +- 0.0022 cycles per day. All three lines are centred on the target, to about 10 arcsec. So the rule calls the star a probable IP, a label and not a confirmation; X-ray data are too shallow to test it. Caveats: f1 - fp = F was already seen in 2023 data, before the rule was fixed. At 600 s, fp is strong only in sector 34. An independent check (a second AI agent, same model) does not reproduce fp at 1800 s. At 600 s the check passes fp's random-frequency test only with the rule's 0.3-day trend removal (p 0.0017; limit 0.0025), not with 0.5 day (0.0027). In the check, f1 and fp scatter between sectors more than their errors allow. F also conflicts with Schwope et al.'s likely 3.20-h orbit. (2) 1eRASS J103302.8-670141: the 420.67-s spin is detected in 2021 (S 19.1) via its alias near 61.39 cycles per day in 600-s images. Its orbit search finds nothing, which says nothing: it found only 1 of 15 known IPs' orbits. (3) 1eRASS J090802.4-382811: long exposures cannot test its 312.66-s spin. A post-hoc re-run (made after the results) finds comparable power at the spin's 555-s reflection in the 200-s data. Power alone cannot pick the spin; the frequency drift between sectors favours the 312.66-s line, as the parent's checker found. A 3.53-h line, very likely Gaia DR3's (2014-2017 data), persists in TESS from 2019 to 2026. Both stars keep their labels. A code bug made the first run find 2 of those 15 orbits, not 1; no target result changed.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "510109"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  }
+ ],
+ "keywords": [
+  "intermediate polar",
+  "magnetic cataclysmic variable",
+  "white dwarf spin period",
+  "orbital sideband",
+  "TESS",
+  "pre-registered test",
+  "positive controls",
+  "eROSITA",
+  "X-ray timing",
+  "addendum",
+  "1eRASS J075023.4-481033",
+  "1eRASS J103302.8-670141",
+  "1eRASS J090802.4-382811",
+  "Gaia DR3 5518266753197554560",
+  "Gaia DR3 5233150228333079424",
+  "Gaia DR3 5621307691554972416"
+ ],
+ "display": [
+  {
+   "path": "files/fig1_j0750_tess.png",
+   "caption": "1eRASS J075023.4-481033 (J0750) in TESS images new to us: this project had not read them before the rule was frozen. (a) One row per test that the rule declared in advance. Blue dots show the stacked statistic S of our frozen run; a larger S is a stronger line. A filled dot means DETECTED. Orange diamonds show the independent checker's value (-log10 p, the same kind of statistic) for the same test. The grey tick is the S needed for a false-alarm probability of 0.001 or less, corrected for the number of tests and frequencies tried. The lines f1 (2786 s) and F (3.735 h) are strong in both pipelines. At 600 s, fp (3513 s) is above the tick in both pipelines. The checker values shown use its variant A photometry (a 3 x 3-pixel core), with slow trends removed by a 0.5-day running median. There, fp at 600 s has p_rand 0.0027: the share of 3,000 random frequencies that give an equal or stronger line. The rule's limit is 0.0025, so there fp fails this random-frequency test. The checker's variant B photometry (a 5 x 5-pixel core) also gives 0.0027 with the 0.5-day trend removal. With the rule's 0.3-day trend removal it gives 0.0017, which passes. So the trend removal, not the photometry, decides the result. In the 2019 data (1800-s exposures), only the frozen run detects fp. There, f1 and fp are faster than the sampling resolves, so these rows show only that power persists. Nothing is seen at 7.50 cycles per day (c/d), the likely 3.20-h orbital period of Schwope et al. 2026. (b) The frozen run's frequency of each line in each sector (one TESS pointing of about 27 days), minus its six-sector mean. Rows are 0.04 c/d apart; error bars are 1 sigma. Grey: sector 61 (2023, 200-s images), read before we froze the rule. In the frozen run the three lines keep their frequencies from 2019 to 2023, and f1 - fp - F is -0.0002 +- 0.0022 c/d. The checker's per-sector fits of f1 and fp scatter more than their errors allow (chi-squared per degree of freedom 3.17 and 2.89; 1 is expected)."
+  },
+  {
+   "path": "files/fig2_j1033_j0908.png",
+   "caption": "(a) The 420.67-s spin of 1eRASS J103302.8-670141 (J1033): its frequency in each TESS sector minus 205.38516 cycles per day (c/d). Blue: 2021, 600-s images new to us (declared test DETECTED, S 19.1). In these images the spin is faster than the sampling resolves, so it is measured through its alias near 61.39 c/d. Grey: 200-s images we had read before. Orange diamonds: the independent checker. The per-sector fits were added after the results (post hoc). The frequency is the same from 2021 to 2025. (b) The blind orbit search of J1033 over 1.5-20 c/d in seven sectors. Stems show the five strongest peaks of the stacked statistic S (larger is stronger). None reaches the declared threshold S = 8. The dotted line is the median, over 48 off-target sky positions, of the largest S in the band. In 1000 copies with shuffled times the largest peak is 7.27. The same search found the orbit of only 1 of 15 known intermediate polars. So by the rule this non-detection says nothing against an intermediate polar. One control used a faulty light curve. Re-run after the results with a correct one, it is still not a recovery. (c) The 6.80-c/d (3.53-h) line of 1eRASS J090802.4-382811 (J0908) in seven sectors, 2019-2026, minus the mean frequency. Blue: data new to us. Shaded: the rule's declared limit for an \"orbital-like\" line, at most 0.010 c/d from the mean in every sector. Only our sector 110 light curve falls outside it. That light curve is not of the target: a stale frame count made our code read the wrong pixels. Read correctly after the results (not drawn), it lies inside, and the declared clause then reads \"orbital-like\". The checker's sector 110 value is inside too."
+  },
+  {
+   "path": "files/fig3_controls.png",
+   "caption": "The 15 known intermediate polars that tested the blind orbit search (positive controls), sorted by Gaia G magnitude (larger is fainter). Each marker is one orbit candidate. Its x value is the distance between its orbital frequency and the published one, in cycles per day (c/d). We use the better of two readings: the line is at the orbital frequency, or at twice the orbital frequency. Filled markers are accepted orbits. They passed all four tests (O1-O4): the strength threshold, the off-target test, the test that the line comes from the star, and the sideband test. The off-target test allows at most 3 of 48 nearby sky positions to show a line at least as strong. The sideband test needs a second line at a declared mix of the spin and orbital frequencies, such as spin minus orbit. Open markers failed at least one test. A full recovery needs an accepted orbit left of the 0.03 c/d line. Blue: the frozen run. Orange: a re-run with an overflow bug fixed, made after the results (post hoc), shown only where the candidates changed. The bug gave very strong lines an infinite statistic, and the code dropped them. Distances below 0.0001 c/d are drawn at 0.0001, near the left edge of the axis. This applies to one marker: the orange open diamond of IGR J17014-4306 at 3.7452 c/d. Half its frequency is 0.000014 c/d from the published orbit, but its sideband failed the random-frequency test. The frozen run counted PBC J0927.8-6945 as a recovery. But its accepted line is a false side peak (sidelobe) that the timing of the observations makes next to a stronger line. The bug dropped that stronger line. It is 0.0306 c/d from the published orbit. Only V1025 Cen is a full recovery, in both runs. HZ Pup's sector 110 light curve was read from the wrong pixels. Re-run after the results with a correct one (not drawn), HZ Pup is still not a recovery."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:fa5738f399886e2ae3d08630ce1ba7c07cedde3d82b548e9286f08e4fe2217aa",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The parent bundle (tess-ip-spins, signed 2 Dec 2026). Its section 5.5 lists the three weaker candidates tested here. Its code and data supply the TESS lines, controls, photometry reader and X-ray statistic. This addendum changes one of its labels (1eRASS J075023.4-481033: weak candidate to probable IP under our rule). It corrects no parent result. It adds the eROSITA-DE, Gaia, HEASARC, VizieR, ESO, SDSS-V and XMM-Newton acknowledgements that the parent omitted (section 10). Einstein Probe (no text found), NuSTAR and other services are not covered. It confirms, by the same drift test, the parent checker's choice of the 312.66-s spin of 1eRASS J090802.4-382811 over its 555-s alias (section 5.3). Section 5.3 dates its two surveys' sector-110 reads to 27 Nov 2026, before the files were replaced. Re-reads for four labelled candidates of the first and 62 target-sectors of the second match its stored light curves, except frames changed later. Its other sector-110 data were not re-read."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202661644",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Schwope et al. 2026: optical spectra that identify all three stars as cataclysmic variables (Mukai's first criterion). They already classify 1eRASS J075023.4-481033 (J0750) as an IP candidate (subtype \"IP\", note \"cand, soft X\"; no spin period given). This addendum's \"probable IP\" builds on that. Their likely orbital periods, 3.20 h for J0750 and 3.60 h for 1eRASS J090802.4-382811, are not seen in TESS. J0750's 3.735-h line conflicts with their 3.20 h, whose source they do not state."
+  },
+  {
+   "target": "https://asd.gsfc.nasa.gov/Koji.Mukai/iphome/iphome.html",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Koji Mukai's intermediate polar pages: the criteria for a confirmed IP and the catalogue behind the 15 positive controls."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202347165",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Merloni et al. 2024, eROSITA-DE DR1: the eRASS1 names and event files used for the X-ray tests."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202243940",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Gaia Data Release 3: positions of the targets and of the neighbouring stars used for localisation, and the short-timescale variability table. Its 6.804-c/d period for J0908 is very likely the 3.53-h line (Gaia gives no error)."
+  },
+  {
+   "target": "doi:10.3847/1538-3881/abd806",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Bailer-Jones et al. 2021 geometric distances in the position table."
+  },
+  {
+   "target": "doi:10.1117/1.JATIS.1.1.014003",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Ricker et al. 2015: the TESS mission, whose full-frame images are the data of this addendum."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/201629272",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Gaia Collaboration (Prusti et al.) 2016, the Gaia mission paper, cited with the DR3 paper for the Gaia data used here."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202244242",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Eyer et al. 2023, Gaia DR3 variability summary: the vari_short_timescale table (VizieR I/358/vst) lists 6.80414 c/d for 1eRASS J090802.4-382811 (Gaia DR3 5621307691554972416) from 2014-2017 data. This is very likely the 3.53-h line re-tested here, so that period was public before this addendum."
+  },
+  {
+   "target": "doi:10.1051/aas:2000169",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Ochsenbein et al. 2000: the VizieR catalogue service of CDS. We used it through its CfA mirror for the Gaia DR3 neighbour lists and the Gaia DR3 short-timescale table."
+  }
+ ]
+}
