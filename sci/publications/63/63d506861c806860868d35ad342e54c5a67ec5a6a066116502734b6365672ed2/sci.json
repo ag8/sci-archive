@@ -1,0 +1,117 @@
+{
+ "title": "First-version record of the pre-registered Gaia DR4 two-clock test of 267 known or candidate quadruple stars: interim outcomes; the full-list run of record was running at the content freeze",
+ "abstract": "First-version record of the outcomes of our pre-registered Gaia DR4 test of 267 known or candidate quadruple stars (pre-registration de487d9a). Every outcome is interim: it comes from the run on the plan's minimal download list (99 of 267 targets), with the declared deviation R-1; the first complete full-list run will supersede it, whatever it says. That run started on 4 December and was running at the content freeze. The interim decision is GO (interim; R-1; caveats (a)-(l)), never a bare GO; it is not itself a detection. Two literal plan readings give UNDECIDED (no claims), never NO-GO: Sec. 22.2.3, under which the frozen-plan run without the split (no decision line) would be primary, and, post hoc, T1 criterion (d) (T1 INSUFFICIENT; reported beside the GO; no reading chosen). The record reports the categories of all 267 targets, H1 and H2, and H3 for the lead target TGV-62 (TIC 321471064; not a blind target; H3 not falsified, model-conditional; one consistency check outside its 95 % interval), the null tests and the status of every secondary analysis and deviation run, most NOT RUN with their cause. One declared sensitivity run, the ESA epoch-error renormalisation, has the status \"B1 NOT EVALUATED: ESA's published text does not state which magnitude (the epoch's own or the source mean) indexes its error-renormalisation tables, and ruling (6)(7) allows no choice beyond ESA's text. The table (field-of-view transit), the form (quadrature), the lookup and the units were settled from ESA's text (COORD (cb)).\" Two post-hoc sensitivity variants, B1-PH-E and B1-PH-M (not the registered B1), were declared; their first attempts failed (runner stop: the runner did not copy the binding run's lists/). \"The runner as pinned also lacked this copy, so no B1 run with it could have completed; the post-hoc attempts found this, and the runner was fixed for them (COORD (ce)).\" At our log read of 2026-12-04T20:00Z both post-hoc second attempts had ended, each with decision GO (interim) as in the binding run; each changed only K25-TGV-244 (TENTATIVE to NO-CLAIM); the binding run's categories stand. Two later file incidents are logged as deviations. Gaia archive columns are left out (CC BY-NC 3.0 IGO) and can be re-joined by query and checksum. AI agents (Claude Code) ran the analysis and made every release-day ruling; the coordinating AI agent ruled under a short message from the lead of 2 December 2026, which it reads as a standing instruction.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.IM"
+  }
+ ],
+ "keywords": [
+  "Gaia DR4",
+  "epoch astrometry",
+  "eclipsing binaries",
+  "2+2 quadruple stars",
+  "photocentre",
+  "pre-registration",
+  "interim binding decision",
+  "first-version record",
+  "interim outcomes",
+  "TGV-62",
+  "TIC 321471064"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The pre-registration (frozen plan v1.6) whose plan text, decision rule, frozen code, deadlines and declared deviation R-1 this record applies; P:n is line n of the frozen plan; in its published redacted copy the same line, apart from its redactions, is at line n+15. S14 gives additions and corrections to its related work, in the wording of its published correction, which this record also cites (COORD (ax) L1)."
+  },
+  {
+   "target": "sci:sha256:699bbb2270be50ca7903e2e3348fc223c2e147bce424bb3de84b2ac2262a0755",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The published correction to de487d9a (related work, what is new, and three false background statements; L2b case A). S14 summarises it and gives the (ax) L1 and L2a items in its wording."
+  },
+  {
+   "target": "sci:sha256:8338056e033326783b39e5087a1039a0154f1f37807c24887ecbd22799ee2217",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The signed status note (publication 8) that made the interim binding decision public; its caveats (a)-(i) go with every quote of the decision, and caveat (f) is quoted verbatim; S4.3 replaces its H1a crosser label (COORD (ao))."
+  },
+  {
+   "target": "sci:sha256:b87a9c0b39a6567262bf1f94097c144799e9940a398fd583edb43a8c5db8f407",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Addendum 1 to the status note (publication 9): caveats (j)-(l), including the balanced T1 criterion (d) statement quoted verbatim; two of its times are corrected in this record's time errata."
+  },
+  {
+   "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The hub licence notice: the Gaia DR3 and Hipparcos columns in the frozen tables of de487d9a stay under ESA's CC BY-NC 3.0 IGO terms outside the CC BY 4.0 grant, with other listed table values whose terms are not established; it supplies acknowledgements for de487d9a, 8338056e and b87a9c0b. This record follows its terms and its later-publications commitment (third-party material referred to by provider, query and checksum)."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202558589",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Zasche (2026), \"Not so typical doubly eclipsing systems\", A&A 707, A183: one of the published lists of 2+2 systems whose membership in the DR4 VIM tables S14 reports (L3 and L3b)."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202243723",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Zasche, Henzl & Mašek (2022), \"Multiply eclipsing candidates from the TESS satellite\", A&A 664, A96: one of the published lists of 2+2 systems whose membership in the DR4 VIM tables S14 reports (L3 and L3b)."
+  },
+  {
+   "target": "https://www.cosmos.esa.int/web/gaia/dr4-known-issues",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ESA's Gaia DR4 known-issues page, quoted as recorded in the project's triage lines (read 2 December 2026), with its source, in the known-issue lines of S3.5 and S5.3 and the known-issue sentences of S12; the quoted text stays ESA's (Acknowledgements, Quotations)."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/201629272",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks for the Gaia data this record uses (Acknowledgements, \"Citations that ESA asks for\"; COORD (cj) (F1))."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202243940",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023, A&A 674, A1), cited as ESA asks for the Gaia DR3 data this record uses (Acknowledgements, \"Citations that ESA asks for\"; COORD (cj) (F1))."
+  },
+  {
+   "target": "https://arxiv.org/abs/2605.01487",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Tokovinin, Mason, Mendez and Costa, \"Speckle Interferometry at SOAR in 2024 and 2025\", AJ 172, 8: the source of the one copied non-Gaia value in this record and its tables, the SOAR measure behind TOK1035's rho0_mas (S13.5, Non-Gaia third-party material)."
+  },
+  {
+   "target": "https://www.cosmos.esa.int/web/gaia/dr4-papers",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ESA's Gaia DR4 papers page, which lists the DR4 summary paper that ESA asks to be cited for DR4 data (title and authors as the record's Acknowledgements give them; COORD (cj) (F1)); the page gives the paper no DOI or arXiv id."
+  }
+ ]
+}
