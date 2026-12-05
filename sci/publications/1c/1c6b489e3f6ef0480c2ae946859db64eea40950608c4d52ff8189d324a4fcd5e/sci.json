@@ -1,0 +1,641 @@
+{
+  "title": "A blind NEOWISE search (2014-2024) finds 4 candidate mid-IR brightenings on FGK dwarfs and sets a 90% limit of 1 per 10 million star-years for 0.8-mag rises; one passes the frozen rule's SPHEREx test",
+  "abstract": "An infrared (IR) onset is a sudden, lasting rise of mid-IR light from a star with no earlier IR excess. AI agents (Claude Code) did all analysis, checks and text; no person reviewed this record. We searched NEOWISE single exposures (2014-2024) for IR onsets on stars with a photospheric AllWISE colour (|W1-W2| < 0.15 mag). The rule was frozen before the blind data were read. 70.9 million eligible stars gave 1,771 flagged brightenings. A Gaia DR3 stage kept 8 FGK dwarfs; position and blend tests left 4 candidates, 2 of which already had a 4.6 micrometre (µm) excess in 2010. For FGK dwarfs within about 1 kpc and onsets inside each star's NEOWISE window like the injected ones (a 4.6 µm rise of about 0.8 mag with hot-dust colours near 1100 K, reached within a year and lasting 2 years or more), the 90% upper limit is 9.86e-8 per star-year (effective exposure 8.11e7 star-years, after the 0.971 efficiency of the later tests). Smaller rises (recovery 0.02 at 0.3 mag), shorter events and cooler dust (recovery not measured below about 1100 K; undetectable below about 420 K) are not covered. The limit is about 100 times above a crude rate from ASAS-SN's one event; it does not yet constrain published rates or predictions. One candidate passes the frozen rule's confirmation test, SPHEREx 2025-26 photometry against comparison stars chosen in advance: Gaia DR3 5792808347020475136, a K dwarf at about 248 pc (Gaia DR3). Its 4.6 µm light rose by 0.44 mag between two visits 163 days apart in 2018 and stayed high to 2024; in 2025-26 its 3-5 µm excess (10.1 sigma; 0.32 mag at 4.4-5.0 µm) exceeds all 41 comparison stars. SPHEREx shows the excess persists; it did not see the onset. Separate AI agents (same model) found no instrumental cause. We call it a circumstellar dust onset (dust colour temperature near 1000 K); nothing shows an impact, and a planet engulfment like ZTF SLRN-2020 is not excluded. VarWISE already lists its variability. Its host type and 8-year plateau do not set it apart: variable extreme warm dust is known around older FGK dwarfs; its age is open. At the status cut-off (2026-12-03T16:31:58Z) the optical dimming test had not been decided, so the count passing the confirmation test (now 1) is not final; for the 2 with an earlier excess a pass would not show an onset. Our progress page posted notes on 3 Dec (12:08, 14:12, 15:43 UTC; post-cut-off 16:44 UTC, changing no frozen result); the 14:12 claims of no earlier report and of a mature host were withdrawn.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.EP"
+    }
+  ],
+  "keywords": [
+    "NEOWISE",
+    "AllWISE",
+    "SPHEREx",
+    "infrared onset",
+    "circumstellar dust",
+    "extreme debris disc",
+    "FGK dwarfs",
+    "rate upper limit",
+    "frozen-rule search",
+    "blind census",
+    "forced photometry",
+    "Gaia DR3 5792808347020475136",
+    "2MASS J14435201-7611457",
+    "Gaia DR3 5857586663029000960",
+    "Gaia DR3 188196709476795008",
+    "Gaia DR3 3041316065141274880",
+    "ASASSN-21qj"
+  ],
+  "display": [
+    {
+      "path": "files/fig1_census.png",
+      "caption": "The blind census. Panel a: the fraction of sources left after each cut of the Gaia stage, then the pass-2 position tests and the automatic vets. Blue: the 1,771 flagged brightenings of eligible stars. Grey: their 17,304 matched random stars from the same sky partitions. The cuts are cumulative; 4 flagged sources and 638 random stars are left. Panel b: the NEOWISE visit medians of the 4 final candidates, in magnitudes brighter than the median before onset. Orange: W2 (4.6 µm). Blue: W1 (3.4 µm). The dotted line marks the onset visit. Distances (1/parallax from Gaia DR3; credit ESA/Gaia/DPAC) are rounded to 10 pc."
+    },
+    {
+      "path": "files/fig2_cand10290.png",
+      "caption": "The candidate that passes the frozen rule's SPHEREx confirmation test, cand:10290 (Gaia DR3 5792808347020475136, 2MASS J14435201-7611457). Panel a: the fractional excess over the star's own light against time. The 2010 AllWISE points are relative to the photospheric model. The NEOWISE visits (2014-2024) are relative to the median before onset. The open symbols are SPHEREx half-year medians at 3.2-3.6 µm and 4.4-5.0 µm, relative to the model. Panel b: the SPHEREx excess in five 0.5-µm intervals (orange) and the same measurement for the 41 comparison stars (grey). Panel c: the combined 3-5 µm excess E of the candidate (orange, S = 10.1) and of its comparison stars (grey). The candidate ranks first of 42."
+    },
+    {
+      "path": "files/fig3_patha.png",
+      "caption": "Confirmation path (a) for the 4 candidates. Each panel shows, for all comparison stars of that candidate (41, 63, 95 and 100), the combined 3-5 µm significance S and the 4.4-5.0 µm excess mag44 of the candidate (orange) and of its comparison stars (grey). The dashed lines are the thresholds S = 5 and mag44 = 0.15 mag; the shaded area passes both. Only cand:10290 passes. For cand:334 and cand:5402 the panel text also gives the 2010 AllWISE W2 excess over the same model: both had an excess before their NEOWISE brightenings."
+    }
+  ],
+  "citations": [
+    {
+      "target": "doi:10.1088/0004-637X/792/1/30",
+      "relations": [
+        "uses"
+      ],
+      "reason": "NEOWISE reactivation mission (Mainzer et al. 2014); its single-exposure catalogue is the search data."
+    },
+    {
+      "target": "doi:10.1088/0004-6256/140/6/1868",
+      "relations": [
+        "uses"
+      ],
+      "reason": "WISE mission (Wright et al. 2010); AllWISE values define the photospheric baseline."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia DR3 (Gaia Collaboration 2023); the FGK-dwarf stage and the proper-motion tests."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/abd805",
+      "relations": [
+        "uses"
+      ],
+      "reason": "CatWISE2020 (Marocco et al. 2021); neighbour vet and comparison-star selection (no table values shipped; re-fetch script; copied notes, logs, code and rule texts still quote single values, among them the W2 magnitudes and separations of the neighbours in the control's cones, for example files/data/notes/irset_prep.md, lines 420 and 545; quoted_values of files/data/file_inventory_v2.csv counts them per file)."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/aafbea",
+      "relations": [
+        "uses"
+      ],
+      "reason": "unWISE catalogue (Schlafly et al. 2019); neighbour vet (no table values shipped; re-fetch script; copied notes, logs, code and rule texts still quote single values, among them the W2 magnitudes and separations of the neighbours in the control's cones, for example files/data/notes/irset_prep.md, lines 420 and 545; quoted_values of files/data/file_inventory_v2.csv counts them per file)."
+    },
+    {
+      "target": "doi:10.1086/498708",
+      "relations": [
+        "uses"
+      ],
+      "reason": "2MASS (Skrutskie et al. 2006); photospheric model for SPHEREx path (a)."
+    },
+    {
+      "target": "doi:10.1088/0067-0049/208/1/9",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Pecaut and Mamajek (2013); the dwarf colour table behind the photospheric model."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ae2be2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The SPHEREx satellite mission (Bock et al. 2026, ApJ 999, 139); SPHEREx DR1 and QR3 images give confirmation path (a)."
+    },
+    {
+      "target": "https://irsa.ipac.caltech.edu/Missions/spherex.html",
+      "relations": [
+        "uses"
+      ],
+      "reason": "SPHEREx level-2 images at IRSA, the data of path (a)."
+    },
+    {
+      "target": "doi:10.1086/164079",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gehrels (1986) Poisson upper limits, used for N90."
+    },
+    {
+      "target": "doi:10.1038/s41586-023-06573-9",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ASASSN-21qj (Kenworthy et al. 2023), the positive control and the reference amplitude."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ace629",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ASASSN-21qj dust evolution (Marshall et al. 2023), the positive control."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2304.03791",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ASAS-SN Sky Patrol V2 (Hart et al. 2023), the pinned route of path (b); retired before use (replaced by Sky Patrol V3 under departure D5)."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/ad6b90",
+      "reason": "Static mid-IR excesses of five million FGK stars (Contardo and Hogg 2024); nearest work on static excess."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/abdc26",
+      "reason": "Six new warm extreme debris discs from AllWISE and a WISE time-domain study of all 17 then-known extreme debris discs, 14 of them variable at 3-5 um (Moor et al. 2021)."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2607.06684",
+      "reason": "JWST and Spitzer spectra of 21 extreme debris discs (Su et al. 2026); documents variable extreme warm dust around FGK dwarfs older than 300 Myr, K dwarfs included."
+    },
+    {
+      "target": "doi:10.1126/science.1255153",
+      "reason": "Impacts around NGC 2547 ID8 (Meng et al. 2014), a known variable extreme debris disc."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2610.10130",
+      "reason": "Recurrent IR modulation of NGC 2547 ID8 (Chen et al. 2026)."
+    },
+    {
+      "target": "doi:10.1038/nature11210",
+      "reason": "Rapid disappearance of the warm disc of TYC 8241 2652 1 (Melis et al. 2012)."
+    },
+    {
+      "target": "doi:10.3847/2041-8213/ae3ddc",
+      "reason": "Gaia-GIC-1, a candidate planetesimal collision (Tzanidakis and Davenport 2026)."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2606.26026",
+      "reason": "Detectability of giant impacts (Tanna et al. 2026); its count of one ASAS-SN impact candidate gives the crude rate (our conversion) that the limit is compared with."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/ae562f",
+      "reason": "VarWISE (Paz et al. 2026), NEOWISE single-exposure variability at IRSA; it lists cand:10290 as a variable, classed as a long-period variable; not an onset search."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2511.22071",
+      "reason": "Mid-IR variable sources from unTimely (Kang et al. 2025); its catalogue could not be checked for our star."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2611.38160",
+      "reason": "WISE Transients Project (De et al. 2026), a related IR transient survey."
+    },
+    {
+      "target": "doi:10.1093/mnras/stad1625",
+      "reason": "All-sky NEOWISE search for outbursts with a rate, for Galactic novae (Zuckerman et al. 2023); one of the two closest methods (README section 10.5)."
+    },
+    {
+      "target": "doi:10.1088/2041-8205/751/1/L17",
+      "reason": "Variability of the IR excess of extreme debris discs, ID8 and HD 23514 (Meng et al. 2012)."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/ab1260",
+      "reason": "Spitzer monitoring of the extreme debris discs of ID8 and P1121 (Su et al. 2019)."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ac4bbb",
+      "reason": "Impact-produced dust clump and 2018 brightening of HD 166191 (Su et al. 2022)."
+    },
+    {
+      "target": "doi:10.1093/mnras/stac2595",
+      "reason": "NEOWISE and Spitzer time-domain study of the extreme debris disc of TYC 4209-1322-1 (Moor et al. 2022)."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ac0dc4",
+      "reason": "Extreme variability of the V488 Per debris disc (Rieke et al. 2021)."
+    },
+    {
+      "target": "doi:10.1088/0004-637X/752/1/58",
+      "reason": "V488 Per and dusty debris discs in the young alpha Persei cluster (Zuckerman et al. 2012)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia mission paper (Gaia Collaboration, Prusti et al. 2016), cited with the DR3 summary as ESA asks; credit ESA/Gaia/DPAC."
+    },
+    {
+      "target": "doi:10.1088/0004-637X/731/1/53",
+      "relations": [
+        "uses"
+      ],
+      "reason": "NEOWISE (Mainzer et al. 2011), a primary reference for NEOWISE and AllWISE data."
+    },
+    {
+      "target": "doi:10.26131/IRSA144",
+      "relations": [
+        "uses"
+      ],
+      "reason": "NEOWISE-R Single Exposure (L1b) Source Table at IRSA, the search data."
+    },
+    {
+      "target": "doi:10.26131/IRSA1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "AllWISE Source Catalog at IRSA, the photospheric baseline."
+    },
+    {
+      "target": "doi:10.26131/IRSA678",
+      "relations": [
+        "uses"
+      ],
+      "reason": "SPHEREx Data Release 1 spectral images at IRSA (collection spherex_dr1), data of path (a)."
+    },
+    {
+      "target": "doi:10.26131/IRSA662",
+      "relations": [
+        "uses"
+      ],
+      "reason": "SPHEREx Quick Release 3 spectral images at IRSA (collection spherex_qr3), data of path (a)."
+    },
+    {
+      "target": "doi:10.1051/aas:2000332",
+      "relations": [
+        "uses"
+      ],
+      "reason": "SIMBAD (Wenger et al. 2000); class vets and the YSO list (no table values shipped; re-fetch script; single quoted values: quoted_values of files/data/file_inventory_v2.csv)."
+    },
+    {
+      "target": "doi:10.1051/aas:2000169",
+      "relations": [
+        "uses"
+      ],
+      "reason": "VizieR (Ochsenbein et al. 2000); catalogue queries of the vets and the vetting sheet (no table values shipped; single quoted values: quoted_values of files/data/file_inventory_v2.csv)."
+    },
+    {
+      "target": "https://ui.adsabs.harvard.edu/abs/2006SASS...25...47W",
+      "relations": [
+        "uses"
+      ],
+      "reason": "AAVSO VSX (Watson et al. 2006); class vet (no table values and no VSX type string of a star shipped; entries are named by OID or name with refetch.py vsx-entries; the frozen sha256 of rule_v5.json to rule_v8.json, kept as the frozen rule's commitment, and the whole-file sha256 of earlier files that files/data/copied_files_manifest.csv (source sha256) and files/data/licence_changes_v2.csv (version-1 sha256) keep as provenance (for rule_v5.json to rule_v8.json the same sha256; for example also that of freeze_v5.py, which held the same texts), let a reader confirm a guess of the two redacted VSX types of ASASSN-21qj and ASASSN-24fw offline, README sections 4 and 14; single quoted values: quoted_values of files/data/file_inventory_v2.csv)."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/abe465",
+      "relations": [
+        "uses"
+      ],
+      "reason": "SPICY YSO catalogue (Kuhn et al. 2021); vetting-sheet query."
+    },
+    {
+      "target": "doi:10.1093/mnras/stz1301",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia DR2 x AllWISE YSO candidates (Marton et al. 2019); vetting-sheet query."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202244101",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia DR3 YSO candidates (Marton et al. 2023); vetting-sheet query."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202245591",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia DR3 variability classification (Rimoldini et al. 2023); the SOLAR_LIKE class of cand:10290 (score 0.66, no rotation period)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202244178",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia DR3 rotational modulation (Distefano et al. 2023; VizieR I/358/vrm); cand:10290 is not in its table."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243688",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia DR3 astrophysical parameters (Creevey et al. 2023); Teff, radius, luminosity and the FLAME age of cand:10290."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ac21cb",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Photometric metallicities and isochrone ages from SkyMapper DR2 and Gaia EDR3 (Huang et al. 2022); age of cand:10290."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202449828",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Tidal tails of open clusters (Kos 2024; VizieR J/A+A/691/A28); lists cand:5402 as a candidate member of NGC 2423."
+    },
+    {
+      "target": "doi:10.1088/0004-637X/788/1/48",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ASAS-SN (Shappee et al. 2014); path-(b) light curves were requested; none is in the record."
+    },
+    {
+      "target": "doi:10.1088/1538-3873/aa80d9",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ASAS-SN Sky Patrol (Kochanek et al. 2017); path-(b) light curves were requested; none is in the record."
+    },
+    {
+      "target": "doi:10.1088/0004-637X/753/1/30",
+      "relations": [
+        "uses"
+      ],
+      "reason": "WISE AGN colour criterion W1-W2 >= 0.8 (Stern et al. 2012); the AGN alternative for cand:10290."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/adf5bb",
+      "reason": "Systematic optical (ZTF) search for dimming events on 63 million FGK main-sequence stars (Tzanidakis et al. 2025); a close method in another band."
+    },
+    {
+      "target": "doi:10.1088/0004-637X/805/1/77",
+      "reason": "Spitzer time-domain study of six extreme debris discs, including BD+20 307 (older than 1 Gyr) and ID8 at 35 Myr (Meng et al. 2015)."
+    },
+    {
+      "target": "doi:10.1093/mnras/stt900",
+      "reason": "Occurrence of bright warm dust around Sun-like stars from WISE (Kennedy and Wyatt 2013): about 1 in 10,000 for the dustiest Gyr-old systems like BD+20 307, and about 1% for stars younger than 120 Myr."
+    },
+    {
+      "target": "doi:10.3847/0004-637X/817/1/51",
+      "reason": "Giant impacts in the terrestrial zones of solar-type stars (Kenyon and Bromley 2016, ApJ 817, 51; arXiv:1512.01273): dust spikes lasting about 0.01-0.1 Myr that recur every 1-10 Myr while planets form, a predicted rate for young stars that the limit does not test (README section 8)."
+    },
+    {
+      "target": "doi:10.3847/0004-637X/831/1/8",
+      "reason": "Rocky planet formation: quick and neat (Kenyon, Najita and Bromley 2016, ApJ 831, 8; arXiv:1608.05410): warm dust around fewer than 2-3% of solar-type stars at about 10 Myr (README section 8)."
+    },
+    {
+      "target": "doi:10.1088/0004-637X/810/2/136",
+      "reason": "Warm debris discs produced by giant impacts (Genda, Kobayashi and Kokubo 2015, ApJ 810, 136; arXiv:1508.00977): predicted infrared excess through a giant-impact stage of about 100 Myr (README section 8)."
+    },
+    {
+      "target": "doi:10.1007/s11214-016-0248-1",
+      "reason": "Giant impacts in extrasolar planetary systems (Wyatt and Jackson 2016, Space Science Reviews; arXiv:1603.04857): how long giant-impact debris can be detected (README section 8)."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/aa6343",
+      "reason": "Occurrence of extreme mid-IR excesses around low-mass field stars (Theissen and West 2017)."
+    },
+    {
+      "target": "doi:10.3847/2041-8213/ae4aa9",
+      "reason": "SPHEREx spectra used to classify Galactic IR transients found in NEOWISE (Karambelkar et al. 2026); earlier SPHEREx follow-up of NEOWISE transients."
+    },
+    {
+      "target": "doi:10.1038/s41586-023-05842-x",
+      "reason": "ZTF SLRN-2020, an infrared transient from a star engulfing a planet (De et al. 2023); an untested alternative for cand:10290."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/adb429",
+      "reason": "JWST view of ZTF SLRN-2020 around a K-type main-sequence star (Lau et al. 2025); prior art and an untested alternative."
+    },
+    {
+      "target": "doi:10.3847/2041-8213/ae13b1",
+      "reason": "Evolution of the ZTF SLRN-2020 star-planet merger (Yarza et al. 2025); dust months before an optical outburst."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2607.21948",
+      "reason": "Fading warm debris disc of HD 15407A from IRAS to JWST (Wang et al. 2026); warm excesses last decades."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/ab7f2a",
+      "relations": [
+        "uses"
+      ],
+      "reason": "CatWISE (Eisenhardt et al. 2020), cited with Marocco et al. 2021 as IRSA asks; neighbour vet (no table values shipped; copied notes, logs, code and rule texts still quote single values, among them the W2 magnitudes and separations of the neighbours in the control's cones, for example files/data/notes/irset_prep.md, lines 420 and 545; quoted_values of files/data/file_inventory_v2.csv counts them per file)."
+    },
+    {
+      "target": "doi:10.26131/IRSA147",
+      "relations": [
+        "uses"
+      ],
+      "reason": "NEOWISE-R Single Exposure (L1b) Images at IRSA; the difference images of the vetting sheet."
+    },
+    {
+      "target": "doi:10.26131/IRSA2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "2MASS All-Sky Point Source Catalog at IRSA; photospheric model of path (a)."
+    },
+    {
+      "target": "doi:10.26131/IRSA551",
+      "relations": [
+        "uses"
+      ],
+      "reason": "CatWISE2020 Catalog at IRSA; neighbour vet and comparison-star selection (no table values shipped; copied notes, logs, code and rule texts still quote single values, among them the W2 magnitudes and separations of the neighbours in the control's cones, for example files/data/notes/irset_prep.md, lines 420 and 545; quoted_values of files/data/file_inventory_v2.csv counts them per file)."
+    },
+    {
+      "target": "doi:10.26131/IRSA525",
+      "relations": [
+        "uses"
+      ],
+      "reason": "unWISE Catalog at IRSA; neighbour vet (no table values shipped; copied notes, logs, code and rule texts still quote single values, among them the W2 magnitudes and separations of the neighbours in the control's cones, for example files/data/notes/irset_prep.md, lines 420 and 545; quoted_values of files/data/file_inventory_v2.csv counts them per file)."
+    },
+    {
+      "target": "doi:10.26131/IRSA544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia DR3 source catalogue at IRSA, the route of the Gaia DR3 queries (no Gaia DR3 column shipped but the source_ids; separations computed from Gaia DR3 positions, and the x and y of the SPHEREx samples computed from Gaia DR3 positions and proper motions, kept under the SCI hub condition H1; single quoted values: quoted_values of files/data/file_inventory_v2.csv)."
+    },
+    {
+      "target": "doi:10.26131/IRSA656",
+      "relations": [
+        "uses"
+      ],
+      "reason": "VarWISE Pure Catalog at IRSA; prior-art look-up of the 4 candidates (no table values shipped; single quoted values: quoted_values of files/data/file_inventory_v2.csv)."
+    },
+    {
+      "target": "doi:10.26131/IRSA657",
+      "relations": [
+        "uses"
+      ],
+      "reason": "VarWISE Extended Catalog at IRSA; prior-art look-up of the 4 candidates (no table values shipped; single quoted values: quoted_values of files/data/file_inventory_v2.csv)."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The SCI hub's licence notice of 3 December 2026, whose restated provider terms (Gaia CC BY-NC 3.0 IGO; VSX non-commercial; SIMBAD ODbL beyond insubstantial parts) README section 14 follows."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2511.15823",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The SPHEREx image and spectrophotometry processing pipeline (Akeson et al. 2026, ApJS 285, 67), which made the level-2 images of path (a)."
+    },
+    {
+      "target": "doi:10.26131/IRSA524",
+      "relations": [
+        "uses"
+      ],
+      "reason": "unWISE images at IRSA; the unWISE HiPS cut-outs (CDS hips2fits) looked at in the manual vetting (not shipped)."
+    },
+    {
+      "target": "doi:10.1088/0004-6256/147/5/108",
+      "relations": [
+        "uses"
+      ],
+      "reason": "unWISE coadds (Lang 2014); images of the manual vetting."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/153/1/38",
+      "relations": [
+        "uses"
+      ],
+      "reason": "unWISE coadds (Meisner, Lang & Schlegel 2017a); images of the manual vetting."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/aa894e",
+      "relations": [
+        "uses"
+      ],
+      "reason": "unWISE coadds (Meisner, Lang & Schlegel 2017b); images of the manual vetting."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/ab089d",
+      "relations": [
+        "uses"
+      ],
+      "reason": "DESI Legacy Imaging Surveys (Dey et al. 2019); DR10 images of the manual vetting."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/aca594",
+      "relations": [
+        "uses"
+      ],
+      "reason": "DECaPS2 (Saydjari et al. 2023); DR2 images of the manual vetting."
+    },
+    {
+      "target": "doi:10.48550/arXiv.1612.05560",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Pan-STARRS1 Surveys (Chambers et al. 2016); PS1 DR1 images of the manual vetting."
+    },
+    {
+      "target": "doi:10.5479/ADS/bib/2017ivoa.spec.0519F",
+      "relations": [
+        "uses"
+      ],
+      "reason": "HiPS, the IVOA standard of the surveys cut out by CDS hips2fits for the manual vetting (Fernique et al. 2017)."
+    },
+    {
+      "target": "https://ui.adsabs.harvard.edu/abs/2013Msngr.154...35M",
+      "relations": [
+        "uses"
+      ],
+      "reason": "VISTA Hemisphere Survey, ESO programme 179.A-2010 (McMahon et al. 2013, The Messenger 154, 35); VHS Ks images of the manual vetting (not shipped)."
+    },
+    {
+      "target": "doi:10.1093/mnras/stae155",
+      "reason": "Newly found extreme debris discs (Moor et al. 2024, MNRAS 528, 4528; arXiv:2402.15438): their incidence begins to decrease only after 300 Myr, and most of the older systems have wide, eccentric companions (README section 10.5)."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ac2603",
+      "reason": "Extreme inner dust around TYC 8830 410 1, a G9V star of about 600 Myr with dipper-like dimming events (Melis et al. 2021; arXiv:2104.06448); README section 10.5."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2507.05367",
+      "reason": "ASASSN-24fw (Zakamska et al. 2025; in press in AJ): an 8.5-month dimming of a main-sequence star older than 2 Gyr, interpreted as a candidate occultation by a disk around a companion, a disk that may be the result of a planetary collision; README sections 4 and 10.5."
+    },
+    {
+      "target": "doi:10.33232/001c.143105",
+      "reason": "ASASSN-24fw (Fores-Toribio et al. 2025, The Open Journal of Astrophysics; arXiv:2507.03080): the 8-month optical dimming event; README section 4."
+    },
+    {
+      "target": "doi:10.1093/mnras/staf2251",
+      "reason": "ASASSN-24fw (Shah et al. 2026, MNRAS; arXiv:2511.02581): the event modelled as dimming by optically thick rings around a sub-stellar companion; README section 4."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202347165",
+      "relations": [
+        "uses"
+      ],
+      "reason": "eRASS1 (Merloni et al. 2024, A&A 682, A34), an X-ray catalogue of the VizieR part of the prior-art search (README section 12, item 6)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201525648",
+      "relations": [
+        "uses"
+      ],
+      "reason": "2RXS (Boller et al. 2016, A&A 588, 103), an X-ray catalogue of the VizieR part of the prior-art search (README section 12, item 6)."
+    },
+    {
+      "target": "doi:10.1086/426387",
+      "relations": [
+        "uses"
+      ],
+      "reason": "GALEX (Martin et al. 2005, ApJ 619, L1), the UV catalogue of the VizieR part of the prior-art search (README section 12, item 6)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202140735",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia photometric science alerts (Hodgkin et al. 2021, A&A 652, A76), searched in the VizieR part of the prior-art search (README section 12, item 6)."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/aca2ab",
+      "relations": [
+        "uses"
+      ],
+      "reason": "unTimely (Meisner et al. 2023; arXiv:2209.14327), the time-domain unWISE catalogue behind the unTimely YSO variables of the prior-art search (README section 12, item 6)."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2406.18303",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Mid-IR large-amplitude variable young stellar objects from unTimely (Li and Wang 2024); README section 12, item 6, says how this paper was matched to the unTimely YSO variables of the prior-art search."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201322068",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Astropy (Astropy Collaboration 2013; arXiv:1307.6212); software of the shipped code (README, Acknowledgements)."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/aabc4f",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Astropy (Astropy Collaboration 2018; arXiv:1801.02634); software of the shipped code (README, Acknowledgements)."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ac7c74",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Astropy (Astropy Collaboration 2022; arXiv:2206.14220); software of the shipped code (README, Acknowledgements)."
+    },
+    {
+      "target": "doi:10.1038/s41586-020-2649-2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "NumPy (Harris et al. 2020, Nature 585, 357); software of the shipped code (README, Acknowledgements)."
+    },
+    {
+      "target": "doi:10.1038/s41592-019-0686-2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "SciPy (Virtanen et al. 2020, Nature Methods 17, 261); software of the shipped code (README, Acknowledgements)."
+    },
+    {
+      "target": "doi:10.1086/427976",
+      "relations": [
+        "uses"
+      ],
+      "reason": "HEALPix (Górski et al. 2005, ApJ 622, 759; arXiv:astro-ph/0409513); healpy computes the centres of the HEALPix partitions of the census (files/code/irset/partition_table.py); software of the shipped code (README, Acknowledgements)."
+    }
+  ]
+}
