@@ -1,0 +1,142 @@
+{
+  "title": "Gaia DR4 two-clock test, addendum 2: TK1 DETECTED for MT91 213 (late), H9 SUPPORTED (c not calibrated), one H8 mass (CzeV1254, 3.07 Msun, with caveats), L1 and L4 pass (exploratory), H7 not evaluated",
+  "abstract": "Addendum 2 to our full-list result record (a45851cd) and its addendum 1 (d93e33c0) of the pre-registered Gaia DR4 two-clock test of 267 known or candidate 2+2 quadruple stars. The binding result does not change: GO (deviation R-1, with caveats), 11 CLAIM and 9 TENTATIVE. On 7 December 2026 the frozen code of the pre-registration (de487d9a) ran further registered secondary tests. TK1, run 47 h after its deadline because the DR4 file arrived late, gives DETECTED for the Be star MT91 213, which orbits the pulsar PSR J2032+4127: dchi2 424, a = 2.41 ± 0.08 mas (statistical), and 180 - i = 53.7 deg lies in the timing range of 47.1 to 55.1 deg. A defect in the frozen Kepler solver lowers the specificity from 304 to 251 without changing the verdict. Reading the signal as the reflex orbit rests on post-hoc checks. TK1b (LS 2883) is DETECTED but marginal under resampling. H9, a check on 34 binaries with known companions, is SUPPORTED, but its size scale c = 0.80 is not calibrated, so sizes stay raw. H8 gives one claimed mass, CzeV1254 at 3.07 solar masses, official in provenance but not firm: its orbit implies an amplitude scale 2.5 times H9's c, it fails a shared-orbit test, exploratory re-runs widen its interval, and an exploratory check finds that it needs a periastron angle about 3 sigma from that of the published timing orbit (an open point). R2 gives no crosser caveat. The late addenda L1 and L4 (exploratory) pass; L4 reconciles only the static fit, not the headline Delta. Stage 09: H4 INCONCLUSIVE; H5a ASTROMETRIC and H5d CONFIRMED_B_in_F, the other H5 tests undecided or inconclusive; H6 UNDECIDED (about 48 h late); H7 NOT_EVALUATED, because DR4 renamed a queried column (a corrected run is frozen as a declared deviation and has not run). Two errata to the pre-registration change no registered decision number. AI agents (Claude Code) did the work; no person reviewed it. No Gaia archive column, per-epoch value or shift vector is shipped (Gaia data: CC BY-NC 3.0 IGO).",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4",
+    "epoch astrometry",
+    "eclipsing binaries",
+    "2+2 quadruple stars",
+    "photocentre",
+    "pre-registration",
+    "dynamical masses",
+    "amplitude calibration",
+    "RR Lyrae",
+    "CzeV1254",
+    "MT91 213",
+    "PSR J2032+4127",
+    "LS 2883",
+    "gamma-ray binaries"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:a45851cd7644d23c421f7d77a2ad25339a36277c64c6546415e1046362127682",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The full-list binding result record that this addendum extends; its decision, categories and caveats stand unchanged. Section 4.4 gives the values behind its H1b verdicts."
+    },
+    {
+      "target": "sci:sha256:d93e33c0c2844b97d5ea7ad644cb22cab0570fdb7b2a40d3ec450ac3827d4e3d",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Addendum 1, whose H8 mass for CzeV1254 was labelled provisional. The official run gives the same numbers, so this record replaces that label with \"official, with caveats\" (official in provenance, not firm); the record d93e33c0 itself is not changed."
+    },
+    {
+      "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+      "relations": [
+        "uses",
+        "challenges"
+      ],
+      "reason": "The pre-registration (frozen plan v1.6, with the late addenda L1-L5) whose H9, H8, R2, TK1/TK1b, H4-H7, L1 and L4 rules and frozen code were run; its Section 8 names the release-day wrappers h9_release.sh and h8_release.sh as operational adaptations, of which modified copies were used here. It does not name the R2 driver used here. This record also corrects, as errata, two sentences of its public v1.6 copy (Section 7): the 'within 2 %' AGIS-emulation sentence (PREREGISTRATION_v1.6.REDACTED.md lines 2198 and 3343; up to +3.2 % with the frozen numbers, +3.3 % after a coefficient fix in the project's DR3 model) and the TK1 design sentence of App. K S6.1 (line 5578; '2/12' becomes 0/12 to 1/12 with a converged Kepler solver). Neither changes a registered decision number."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms, outside the CC BY 4.0 grant of this record. This record follows its terms: it ships identifiers and values computed by the project's frozen code, and no Gaia archive column, per-epoch value or shift vector."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks for the Gaia data this record uses (Acknowledgements)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023, A&A 674, A1), cited as ESA asks for the Gaia DR3 data this record uses (Acknowledgements)."
+    },
+    {
+      "target": "https://www.cosmos.esa.int/web/gaia/dr4-papers",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ESA's Gaia DR4 papers page, which lists the DR4 summary paper that ESA asks to be cited for DR4 data (Acknowledgements); the page gives the paper no DOI or arXiv id."
+    },
+    {
+      "target": "sci:sha256:63d506861c806860868d35ad342e54c5a67ec5a6a066116502734b6365672ed2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The first-version record (interim run), which published the 3 December R2 refits of 8 crossers, the crosser-label analysis and the H1b b and sigma_b values. The 8 R2 output rows are byte-identical in the runs reported here; its reading of 'counted CLAIM' is used here."
+    },
+    {
+      "target": "sci:sha256:8338056e033326783b39e5087a1039a0154f1f37807c24887ecbd22799ee2217",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The interim status note, which gave H1a as 'supported (crosser R2 not reported)'; cited for the label history in Section 4.3."
+    },
+    {
+      "target": "sci:sha256:17f4cb99377b1f5ee8ba6c66480dea1e71a1cac279d41bb0850749c9ee8c75e9",
+      "relations": [
+        "uses"
+      ],
+      "reason": "EBC-9, posted 5 days late in its own record; listed in Section 9."
+    },
+    {
+      "target": "https://arxiv.org/abs/2603.28684",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Salinas et al. 2026 (A&A 711, A102): the 8 RR Lyrae companions tested by H9's RRL component."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202554792",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Zasche et al. 2025 (A&A 702, A234; arXiv:2608.22935): source of the CzeV1254 and J1435-7214 outer timing orbits used by H8; it gives no mass for CzeV1254, and the claimed H8 mass rests on timing-orbit draws whose periastron angle lies about 3 sigma from its published 295.5 deg (Section 4.2); which angle is wrong is open."
+    },
+    {
+      "target": "doi:10.1086/323920",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Mason et al. 2001: the Washington Double Star Catalog, a source of the frozen H9 calibrator predictions (with the USNO INT4 and ORB6 catalogues); no value shipped."
+    },
+    {
+      "target": "https://arxiv.org/abs/2602.03079",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Luo et al. 2026: the gamma-ray (Fermi) pulse-timing orbit of PSR J2032+4127 (period 52.3 yr, e 0.98, a sin i 25.3 AU, inclination 47.1-55.1 deg) that fixes the TK1 model and its a-check, as the pre-registration cites it."
+    },
+    {
+      "target": "doi:10.1093/mnras/sty1775",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Miller-Jones et al. 2018 (arXiv:1804.08402): the VLBI inclination of 154 ± 3 deg of the PSR B1259-63 / LS 2883 orbit, compared with the TK1b inclination as the pre-registration registers."
+    }
+  ]
+}
