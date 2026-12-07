@@ -1,0 +1,99 @@
+{
+  "title": "Pre-registered secondary analysis of cand:10290 (1c6b489e): a rule, frozen before any of its Gaia DR4 epoch photometry was read, is to test it for an afterglow or dip in the 163-day 2018 onset gap",
+  "abstract": "This is a pre-registration; no Gaia DR4 epoch photometry of the star has been read. cand:10290, the K dwarf of the published NEOWISE infrared-onset record 1c6b489e, brightened at 3-5 micrometres between two NEOWISE visits 163 days apart in 2018. The project's scan-law model (an attitude fitted after 2017-05-28) predicts 12 Gaia transits of the star on 5 dates inside that gap. Before any DR4 epoch photometry of the star was read, the project froze a test of it for two kinds of event that start in the gap: a brightening that decays (as predicted for a giant-impact afterglow) and a dip. A claim needs one-sided 5 sigma against a noise model, comparison stars and the star's own time slides, two good dates beyond the star's spot envelope, two separability checks and the right BP-RP colour change; otherwise the outcome is NULL, HINT or a non-claim class. The rule was frozen at 2026-12-05T13:19:57Z (rule sha256 1fead204...). On 200 synthetic spotted stars it gave 200 NULL. At 12% amplitude, afterglows reached a claim in 29 of 30 runs and dips in 20 of 20, and spot-like mimics were rejected by colour (10 of 10); at 6%, only 1 of 60 afterglows and 12 of 40 dips reached a claim. The test has not been run. It needs the census's optical test (path b), which reads the same DR4 data first, and a grant from the project's main session; no file commits the project to run it. The freeze time rests on the project's file times and logs; this record's signing timestamp is the independent bound. A failed DR4 fetch on 3 December got an answer from ESA's DR4 cross-match table for the star but no photometry. AI agents (Claude Code) did all the work. A separate agent found 2 blocking faults before the freeze; the fixes were frozen without an independent re-check, and no person reviewed it. No DR4 datum and no VSX value is shipped; the one Gaia DR3 value is a 0.03 mag sanity bound.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.EP"
+    }
+  ],
+  "keywords": [
+    "pre-registration",
+    "Gaia DR4",
+    "epoch photometry",
+    "scanning law",
+    "infrared onset",
+    "giant impact afterglow",
+    "circumstellar dust",
+    "dimming",
+    "starspots",
+    "synthetic calibration",
+    "cand:10290",
+    "Gaia DR3 5792808347020475136",
+    "TIC 402328069",
+    "2MASS J14435201-7611457"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:1c6b489e3f6ef0480c2ae946859db64eea40950608c4d52ff8189d324a4fcd5e",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The parent record (NEOWISE IR-onset search, version 6). cand:10290, its Gaia DR3, AllWISE and 2MASS identifiers and the onset gap [MJD 58178.48, 58341.67] come from its sections 10.1-10.2. This secondary analysis is outside its frozen census rule and changes nothing in it."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice. Gaia DR3 and VSX values were used to build the rule; this record follows the notice and ships none of them except one single value, the rule's 0.03 mag sanity bound (equal to the star's Gaia DR3 G range). The shipped rule copy and the shipped analysis.py copy are redacted. The scan-law table holds the project's own computed predictions; its Gaia inputs (ESA's commanded scan law and an attitude fitted in part to ESA's DR4 prerelease sample) are not shipped."
+    },
+    {
+      "target": "sci:sha256:15bd7dbd44cbadf433772365cc09cab6a863303f7eb639d7e1d1468b3a3d6358",
+      "reason": "Pre-registration that describes the same scan-law wrapper, including that its attitude after 2017-05-28 was fitted in part to ESA's public Gaia DR4 prerelease epoch astrometry of 12 other stars."
+    },
+    {
+      "target": "https://arxiv.org/abs/2606.26026",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Tanna et al. 2026: detectability of giant-impact afterglows; the range of decay times (1-2000 d) and luminosities of the afterglow templates and limits; it predicts 0-14 giant impacts in the full Gaia DR4 epoch photometry."
+    },
+    {
+      "target": "doi:10.1038/s41586-023-06573-9",
+      "reason": "Kenworthy et al. 2023 (arXiv:2310.08360): a planetary-collision afterglow and transit of the debris for ASASSN-21qj; prior art for the infrared brightening plus optical dimming that this rule tests."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202039587",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Riello et al. 2021: Gaia EDR3 photometry and passbands, used for the blackbody conversions of the colour rule and the limits (passband file not shipped)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016), cited as ESA asks (Acknowledgements)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023), cited as ESA asks for the Gaia DR3 values used to build the rule (Acknowledgements)."
+    },
+    {
+      "target": "https://www.cosmos.esa.int/web/gaia/dr4-papers",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ESA's Gaia DR4 papers page, which lists the DR4 summary paper that ESA asks to be cited for DR4 data; the rule will use DR4 epoch photometry."
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig1_sampling.png",
+      "caption": "Predicted Gaia field-of-view transits of cand:10290 from the project's scan-law model (no Gaia DR4 measurement is shown). (a) All 112 transits, 2014-2019; dark grey: the 163-day NEOWISE onset gap; light grey: the fit span of the frozen rule; crosses: 3 transits in known data gaps; dashed line: from 2017-05-28 on, the model uses a fitted attitude instead of ESA's commanded scan law. (b) The gap: 12 transits in 5 date groups."
+    }
+  ]
+}
