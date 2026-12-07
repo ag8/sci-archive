@@ -1,0 +1,194 @@
+{
+  "title": "If TGV-79's opposite eclipse-clock curvatures (dk = -12.0 +- 0.6 min/yr^2, 24 times the bound) are light-travel time, its 61-mas companion is not the partner pair; with an imaging index of 274 systems",
+  "abstract": "TGV-79 (TIC 408147984) is a candidate 2+2 quadruple star: two eclipsing binaries with periods of 1.073 and 3.804 days. In TESS eclipse timings from 2019 to 2026, the two clocks curve in opposite directions: +6.18 +- 0.25 and -5.83 +- 0.58 min/yr^2. SOAR speckle imaging (Tokovinin et al. 2026, TOK 1035) found a companion 61 mas away. Even with twice the photometric mass and a distance 2 sigma shorter, a partner at 61 mas could cause at most 0.50 min/yr^2, about 24 times less than seen. If the curvature is light-travel time, that star is not the partner pair of either binary; if it is also physically bound (not tested; chance alignment not quantified), TGV-79 has at least five stars. An independent re-timing agrees. Caveats: each clock has four TESS epoch groups, and clock B's curvature leans on one sector; the bound is the textbook acceleration limit. E5 was not a registered test: its rule and bound were written on 21 Nov 2026 after the curvature had been seen; only the resulting label was frozen in our pre-registration de487d9a before Gaia DR4. The binding DR4 run later found no significant shift (S/N 0.76; 95 % limit 21.7 mas); comparing that with a 61-mas A-B pair was not registered; TGV-79 is also a DR4 calibrator whose frozen calibration fit missed its forecast. The record corrects the speckle lane: TGV-96's label holds only on the lane timings and was not blind; TGV-22's 'about 4 sigma' drops to about 1-3 sigma; several Gemini fits are uncertain; TGV-5's TIC was wrong. It indexes the high-resolution imaging of 274 lane systems (264 targets, 10 controls): 473 rows for 109 systems from Majewski et al. 2025, the SOAR series, WDS, INT4 and ExoFOP. These are third-party data, so only identifiers, counts and references are shipped. AI agents (Claude Code) did the work; no person reviewed it. Gaia ids and values computed from Gaia DR3 follow ESA's terms; no Gaia archive column is shipped.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    }
+  ],
+  "keywords": [
+    "2+2 quadruple stars",
+    "eclipsing binaries",
+    "eclipse timing variations",
+    "light-travel-time effect",
+    "speckle interferometry",
+    "multiple stars",
+    "TESS",
+    "Gaia DR4",
+    "TGV-79",
+    "TIC 408147984"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Our pre-registration of the Gaia DR4 two-clock test. Its frozen-file list holds the sha256 of the lane table ab_pairs.csv (522ada74...) with the TGV-79 TERTIARY classification, and its text names TOK1035 (= K22-TGV-79 tertiary); it registers H4, the speckle test that this lane fed, and lists TGV-79 as a T6 diagnostic control."
+    },
+    {
+      "target": "sci:sha256:699bbb2270be50ca7903e2e3348fc223c2e147bce424bb3de84b2ac2262a0755",
+      "reason": "Our published correction to de487d9a; among other things it revises how de487d9a describes the orbits of the 20 H4 speckle calibrators."
+    },
+    {
+      "target": "sci:sha256:a45851cd7644d23c421f7d77a2ad25339a36277c64c6546415e1046362127682",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Our binding DR4 full-list result. The DR4 values quoted here for TGV-79, TGV-80, TGV-152, TGV-149, TGV-165, TGV-14 and TGV-22, the K-family speckle result (TGV-152 and TGV-80 AGREE) and the amplitude scale 0.725 come from its published table and text."
+    },
+    {
+      "target": "sci:sha256:d93e33c0c2844b97d5ea7ad644cb22cab0570fdb7b2a40d3ec450ac3827d4e3d",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Our addendum to the full-list result: exploratory DR4 comparisons with speckle (TGV-152 match, TGV-80, TGV-14's companion a third star, TGV-22), which this record cites instead of repeating."
+    },
+    {
+      "target": "sci:sha256:63d506861c806860868d35ad342e54c5a67ec5a6a066116502734b6365672ed2",
+      "reason": "Our first-version results record: the interim H4 information line (INCONCLUSIVE, k 1 of N 2), the seven c_ref members (including TOK1035, i.e. TGV-79) and the status of the T6 controls (not run)."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice. Gaia data stay under ESA's terms; journal, VizieR, USNO, ExoFOP and Gemini measurements are not shipped. This record ships identifiers, counts, references and values computed by the project only."
+    },
+    {
+      "target": "https://arxiv.org/abs/2605.01487",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Tokovinin et al. 2026, Speckle Interferometry at SOAR in 2024 and 2025 (AJ 172, 8): discovery of the 61-mas companion of TGV-79 (TOK 1035) and other compiled measures."
+    },
+    {
+      "target": "https://arxiv.org/abs/2511.07554",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Majewski et al. 2025: DSSI and HRCam speckle of TESS quadruple candidates (Tables 1-2 compiled); also prior use of the argument that a companion too wide for a system's timing variations is a further body."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/ac00bd",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Tokovinin et al. 2021, Speckle Interferometry at SOAR in 2020 (AJ 162, 41; VizieR J/AJ/162/41): compiled measures."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/ac78e7",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Tokovinin et al. 2022, Speckle Interferometry at SOAR in 2021 (AJ 164, 58; VizieR J/AJ/164/58): compiled measures."
+    },
+    {
+      "target": "https://ui.adsabs.harvard.edu/abs/2023AJ....166..139M",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Mason et al. 2023, 2022 SOAR speckle interferometry of double stars (AJ 166, 139; VizieR J/AJ/166/139): compiled measures."
+    },
+    {
+      "target": "https://arxiv.org/abs/2405.10071",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Tokovinin et al. 2024, Speckle Interferometry at SOAR in 2023 (AJ 168, 28; VizieR J/AJ/168/28): compiled measures."
+    },
+    {
+      "target": "https://exofop.ipac.caltech.edu/tess/",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ExoFOP-TESS imaging log and stellar-companion results (mainly Gemini 'Alopeke/Zorro speckle), compiled with credit to the observers; no values shipped. ExoFOP itself: NExScI 2022, doi:10.26134/EXOFOP5."
+    },
+    {
+      "target": "doi:10.26134/EXOFOP5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "NExScI 2022, the Exoplanet Follow-up Observing Program web service (ExoFOP), cited as in Majewski et al. 2025."
+    },
+    {
+      "target": "https://ui.adsabs.harvard.edu/abs/2022A%26A...664A..96Z",
+      "reason": "Zasche et al. 2022 (A&A 664, A96): already lists TGV-22's 1.4685700-d period (their pair 'A', our pair B)."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/abddb5",
+      "reason": "Powell et al. 2021, TIC 168789840 (TGV-96): published architecture that the E5 classification of TGV-96 agrees with; not a blind test."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/ac5458",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Kostov et al. 2022, 97 eclipsing quadruple candidates in TESS (the K22 TGV list, including TGV-79, TGV-96 and TGV-22)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2309.14200",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Kostov et al. 2024, 101 eclipsing quadruple candidates in TESS (the K24 TGV list, including TGV-149, TGV-152 and TGV-165)."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/abd806",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Bailer-Jones et al. 2021 photogeometric distances, used for photometric masses and the E5 bounds; two values (the TGV-79 distance and its log width) are quoted, no column shipped."
+    },
+    {
+      "target": "doi:10.1117/1.JATIS.1.1.014003",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Ricker et al. 2015, the TESS mission, whose light curves give the eclipse timings."
+    },
+    {
+      "target": "https://arxiv.org/abs/2110.05542",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Kunimoto et al. 2021, QLP light curves used by the verifier's re-timing (sectors 11 and 65 of TGV-79)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016), cited as ESA asks (Acknowledgements)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023), cited as ESA asks for the DR3 ids and values used."
+    },
+    {
+      "target": "https://www.cosmos.esa.int/web/gaia/dr4-papers",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ESA's Gaia DR4 papers page, which lists the DR4 summary paper that ESA asks to be cited for the DR4 values quoted (Acknowledgements)."
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig1_tgv79_oc.png",
+      "caption": "TGV-79 eclipse timings from TESS, 2019-2026. Each panel shows one eclipse clock: O-C (observed minus predicted eclipse time) after removing the fitted straight-line part, so only the curvature remains. Blue: the project's timing lane (sector normal points); orange: the independent verifier's own re-timing of the light curves. Lines are the fitted parabolas. Clock A curves upward (+6.18 min/yr^2) and clock B downward (-5.83 min/yr^2), as expected if the two eclipsing pairs orbit each other. A partner pair 61 mas away could cause at most 0.50 min/yr^2. Only four epoch groups constrain each fit."
+    },
+    {
+      "path": "files/fig2_e5_bounds.png",
+      "caption": "The timing-curvature test E5 for every speckle companion of the lane with TESS timings on both clocks (errors below 5 min/yr^2). Horizontal: the largest difference in curvature that a partner at the speckle separation could cause, with twice the photometric mass and a distance 2 sigma shorter. Vertical: the observed difference |k_B - k_A| with its error. Points above the dashed line show more curvature difference than the companion could cause as the partner pair. Only blue squares more than 3 sigma above the line (both clocks curving significantly in opposite directions) meet the E5 rule: TGV-79 and TGV-96 (lane timings). For most grey points above the line the difference comes from one clock only, which a body bound to that pair or a non-light-travel-time effect can produce, or it is not significant, so those companions are not excluded (AB_CANDIDATE). TGV-22 lies at the line. TGV-80's 36-mas companion (the grey point at a bound of about 0.43, just left of TGV-79) lies far above it, but only one clock curves significantly, so the rule does not apply; the grey point at the same height near a bound of 0.0025 is TGV-80's 0.46-arcsec companion."
+    }
+  ]
+}
