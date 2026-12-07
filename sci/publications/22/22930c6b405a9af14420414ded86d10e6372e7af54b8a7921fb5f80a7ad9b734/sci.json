@@ -1,0 +1,252 @@
+{
+  "title": "Gaia clock-astrometry methods tested on pre-DR4 mocks: exact photocentre identity for point-like clocks; 0 false dark flags in 1,393 independent mocks, but white-dwarf impostors; 42 phenomena ranked",
+  "abstract": "Five method notes from the project behind the pre-registered Gaia DR4 two-clock test (de487d9a), written and checked by AI agents on 21 November 2026, before DR4, and collected on 7 December. No DR4 release data are used and nothing is a detection; the notes rest on algebra, mocks built with ESA's public DR4 prerelease (12 sources) and Gaia DR3 data. (1) For N independent point-like clocks (eclipses, pulsations, flares) the flux-weighted light centre obeys C(t) - C0 = sum of kappa_c D_c exactly. Separations need no light ratios; for three clocks the D vectors give the light fractions only if every star belongs to a clock (third light biases them silently) and the image response is common. Only AI agents re-derived this algebra. (2) For an eclipsing binary with an astrometric outer orbit, D = lambda u with lambda = l/(l - q) gives the companion's light without spectra; the test rule gave 0 false 'dark' flags in 1,393 independent luminous-companion mocks, but white-dwarf binaries can pass as dark. (3) Provisional: on mocks, errors in the photometric flux deficits kappa shrank fitted amplitudes by about 3-10 % in the three systems measured; untested on real data. (4) With clock 1 known exactly, a blind search recovers a second eclipse clock in 12.5-28.5 % of known 2+2 targets at FAP 0.01 at simulated DR4 epochs (the upper end a ceiling); real recovery will be lower. A DR3 rehearsal is null. (5) 42 clock phenomena ranked by mock forecasts; flare-clock astrometry of unresolved M-dwarf binaries is forecast at about 1-3k binaries. The pulsar-timing tests TK1/TK1b ran on DR4 on 7 December, late; their outcome is reported in the project's second full-list addendum, not here; that of the exploratory X7 run of 7 December will be reported separately. Independent AI verifiers corrected several numbers. No person reviewed this record. No Gaia archive values are shipped (Gaia data: CC BY-NC 3.0 IGO).",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4",
+    "epoch astrometry",
+    "variability-induced motion",
+    "eclipsing binaries",
+    "photocentre",
+    "dark companions",
+    "2+2 quadruple stars",
+    "errors-in-variables",
+    "flare stars",
+    "methods",
+    "mock data",
+    "forecasts"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The project's pre-registration; its plan registers the darkness screen (App. J), the blind 2+2 census (App. I), the TK1/TK2 tickets (App. K S6), the H8 c_EIV factor and the exploratory items X3 and X7 whose method basis this record describes."
+    },
+    {
+      "target": "sci:sha256:d93e33c0c2844b97d5ea7ad644cb22cab0570fdb7b2a40d3ec450ac3827d4e3d",
+      "reason": "The project's full-list result addendum; its exploratory amplitude scale (about 0.75-0.80, differing between systems), its pipeline injections (0.96-1.02) and its image-stretch-axis finding are compared with the N-clock response condition and the kappa errors-in-variables shrinkage of item 3."
+    },
+    {
+      "target": "sci:sha256:a45851cd7644d23c421f7d77a2ad25339a36277c64c6546415e1046362127682",
+      "reason": "The project's binding full-list DR4 result of the two-clock test that these methods surround."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms; this record ships only identifiers and values computed by the project or by this record."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016), cited as ESA asks."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023), cited as ESA asks for the DR3 counts used."
+    },
+    {
+      "target": "https://www.cosmos.esa.int/web/gaia/dr4-papers",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ESA's Gaia DR4 papers page, listing the DR4 summary paper ESA asks to be cited (the noise curve of the DR4 prerelease underlies the mocks)."
+    },
+    {
+      "target": "doi:10.3847/0004-6256/151/3/68",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Kepler eclipsing-binary catalogue (Kirk et al. 2016), used as a list of 795 single eclipsing binaries for real-data nulls of the blind search (item 4)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361:20021843",
+      "reason": "Prior art: re-analysis of Hipparcos variability-induced movers (Pourbaix et al. 2003)."
+    },
+    {
+      "target": "doi:10.3847/0067-0049/224/2/19",
+      "reason": "Prior art: variability-induced motion in Kepler data (Makarov & Goldin 2016, ApJS catalogue)."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ab5c1a",
+      "reason": "Prior art: varstrometry of dual and off-nucleus AGN with Gaia (Hwang et al. 2020)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2612.04623",
+      "reason": "Prior art: DPAC's DR4 astrometric binary processing, with orbit and VIM models for variable sources (Arenou et al. 2026); same physics as the darkness test (item 2)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2611.14690",
+      "reason": "Prior art: vimbinary, astrometric modelling of unresolved variable binaries for DR4 (Sivkova et al. 2026)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2608.30641",
+      "reason": "Prior art: vimbinary II, orbit plus pulsation plus convection photocentre models for AGB binaries (Decin et al. 2026)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2504.05401",
+      "reason": "Prior art: splitting a joint light curve of two variable stars with photocentre shifts and a known separation (Stecklum 2025)."
+    },
+    {
+      "target": "doi:10.1093/mnras/stz1636",
+      "reason": "Prior art: astrometric mass-ratio function triage for dark companions (Shahaf et al. 2019, arXiv:1905.08542)."
+    },
+    {
+      "target": "doi:10.1093/mnras/stac3290",
+      "reason": "Prior art: triage of Gaia DR3 astrometric orbits for compact companions (Shahaf et al. 2023, arXiv:2209.00828)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2512.20087",
+      "reason": "Prior art: dark tertiaries of eclipsing binaries from eclipse timing plus Hipparcos/Gaia astrometry (Xiao et al.)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2612.04279",
+      "reason": "Prior art: Gaia DR4 dormant black holes in binaries (Gaia Collaboration 2026)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2312.08529",
+      "reason": "Prior art: systematic search for doubly eclipsing binaries in sparse ZTF light curves of Gaia eclipsing binaries (Vaessen & van Roestel)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202244479",
+      "reason": "Prior art: orbital parallaxes compared with Gaia DR3 and the parallax zero-point (Groenewegen)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202245712",
+      "reason": "Prior art: high-precision orbital parallaxes from VLTI/GRAVITY (Gallenne et al. 2023)."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/acb20c",
+      "reason": "Prior art: localising sources of variability in crowded TESS photometry (Higgins & Bell)."
+    },
+    {
+      "target": "doi:10.1088/0004-637X/800/2/95",
+      "reason": "Prior art: Kepler pixel-level flare attribution in the resolved pair GJ 1245 AB (Lurie et al. 2015)."
+    },
+    {
+      "target": "sci:sha256:699bbb2270be50ca7903e2e3348fc223c2e147bce424bb3de84b2ac2262a0755",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The project's Correction 1 to de487d9a; its overlap table is the main source of the prior art in Section 7."
+    },
+    {
+      "target": "sci:sha256:17f4cb99377b1f5ee8ba6c66480dea1e71a1cac279d41bb0850749c9ee8c75e9",
+      "reason": "The project's EBC-9 record: DPAC VIM solutions for 3,229 and VIMO orbits for 194 DR4 eclipsing binaries, relevant to the VIM positive control (item 1) and the darkness test (item 2)."
+    },
+    {
+      "target": "sci:sha256:4976673013452716dbc7beeb1e4fb8c76031ae1f504ee9e8576b7f904bce3f2c",
+      "reason": "Prior art: frozen photocentre-orbit predictions for two resolved eclipsing binaries, testing flux weighting against dark companions with Hipparcos, with the decisive test left to DR4 (item 2)."
+    },
+    {
+      "target": "sci:sha256:84c3607f6efcb13d72a50cb80a69e91e1ab31c9a4b463b69b024f1dd662ea6f0",
+      "reason": "Prior art: eclipse astrometry to tell which component of an eclipsing binary supplies the light (item 2)."
+    },
+    {
+      "target": "sci:sha256:388b217bc8bf589ac120ca9ada91b496f50c9316aafc8ff4475f8b24a0f6de5c",
+      "reason": "Prior art: a held-out Hipparcos test of a variability-induced-motion flux model (item 1)."
+    },
+    {
+      "target": "sci:sha256:d623adb3878386959748b1f8860c5122dc2be57175d313872670e612f951bd21",
+      "reason": "Prior art: a pre-registered Gaia DR4 test of brightness-tied light-centre motion in unresolved pairs (item 1)."
+    },
+    {
+      "target": "sci:sha256:fb148e6a09fb24bad711ffe709e75ccb4a1902e01d75ea965679f24125fafc74",
+      "reason": "Prior art: TESS-based bound on spot-driven light-centre shifts of 48 M dwarfs against Gaia DR3 excess noise (item 5 starspot negative)."
+    },
+    {
+      "target": "sci:sha256:438ab707330283c41205aa6d8676000be584603cd0b6a11350c08897c8bb17ab",
+      "reason": "Prior art: forecast of a fade-driven light-centre shift in HD 98800, a known-schedule case (item 5)."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/833/1/78",
+      "reason": "Prior art: two simultaneous VIM signals from different sources in the Kepler blend KIC 8462852 (Makarov & Goldin 2016, ApJ 833, 78; arXiv:1609.04032), the nearest precedent for more than one clock (item 1)."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/abddb5",
+      "reason": "Prior art: one TESS difference-image centre of light per eclipse set (Powell et al. 2021, arXiv:2101.03433; item 1)."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ac04ad",
+      "reason": "Prior art: per-eclipse-set TESS light centres of an unresolved 2+2 (Kostov et al. 2021, arXiv:2105.12586; item 1)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202661484",
+      "reason": "Prior art: proposes joint epoch photometry and astrometry for VIMs in Gaia DR4 (Binnenfeld et al. 2026, arXiv:2611.08282; item 1)."
+    },
+    {
+      "target": "doi:10.1093/mnras/stad2759",
+      "reason": "Prior art: eclipse-driven jumps in Gaia photocentre orbits of triply eclipsing triples (Czavalinga et al. 2023, MNRAS 526, 2830; arXiv:2309.01639; item 2)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2611.41608",
+      "reason": "Prior art: joint fit of a Gaia astrometric orbit with eclipse photometry, giving the eclipsing pair's G-band light share (Duan, Xiao & Feng 2026; item 2)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2611.09551",
+      "reason": "Prior art: joint fit of ground-based astrometry, eclipse timing and radial velocities of a triple, excluding astrometry taken in eclipse (Akar & Basturk 2026; item 2)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361:20078031",
+      "reason": "Prior art: astrometric jitter from stellar surface structures (Eriksson & Lindegren 2007; item 5)."
+    },
+    {
+      "target": "doi:10.1016/j.newast.2007.06.009",
+      "reason": "Prior art: astrometric effects of starspots and faculae (Lanza et al. 2008; item 5)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2511.07706",
+      "reason": "Prior art: stellar surface maps from astrometric jitter (Taaki et al. 2025; item 5)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2601.11737",
+      "reason": "Prior art: astrometry to break degeneracies in stellar surface mapping (Taaki et al. 2026; item 5)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2309.15143",
+      "reason": "White-dwarf companion rate used in the lane's compact-companion expectations (Shahaf et al. 2024; item 2)."
+    },
+    {
+      "target": "doi:10.33232/001c.121261",
+      "reason": "Neutron-star candidate rate used in the lane's compact-companion expectations (El-Badry et al. 2024, arXiv:2405.00089; item 2)."
+    },
+    {
+      "target": "doi:10.3847/2041-8213/ad5e63",
+      "reason": "Deficit of massive white dwarfs used in the lane's compact-companion expectations (Hallakoun et al. 2024, arXiv:2311.17145; item 2)."
+    },
+    {
+      "target": "sci:sha256:a6fa2ef84ac69eab732e8e4372d13ccf98a99e78f58380d681f26eaccb331271",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The project's addendum 2 to its full-list result, which reports the TK1/TK1b outcome, the H6 verdict and the stage-09 statuses that this record refers to."
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig_three_clock_geometry.png",
+      "caption": "Left: a three-clock example; each clock's D vector points from the clock to the photocentre C0, and the light fractions (0.40, 0.40, 0.20) are the barycentric coordinates of C0 in the triangle. Right: simulated recovery of the light fractions with an illustrative 0.3 mas error per D component (20,000 draws; not a Gaia noise model)."
+    }
+  ]
+}
