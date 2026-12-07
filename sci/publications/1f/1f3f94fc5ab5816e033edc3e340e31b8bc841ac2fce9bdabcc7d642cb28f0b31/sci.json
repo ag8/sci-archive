@@ -1,0 +1,147 @@
+{
+  "title": "ZTF positions of Gaia DR3 eclipsing binaries move toward their DR3 neighbour in eclipse: 448 of the 469 significant shifts among 642 stars lie on the neighbour's side",
+  "abstract": "AI agents (Claude Code) regressed single-epoch ZTF PSF positions of Gaia DR3 eclipsing binaries on each star's eclipse light curve. For 642 binaries with a DR3 neighbour 0.4-3 arcsec away, 448 of the 469 significant shifts lie on the neighbour's side, and the stacked projection on the predicted direction is S = 91.8 (-1.9 across it). 1,223 matched isolated binaries (S = -0.44) and 239 constant stars with borrowed eclipse clocks (S = -1.00) show no preferred direction. Both primary tests were fixed in a plan locally time-stamped before any astrometric fit of a population star (never deposited, so pre-specified, not pre-registered) and lie beyond all 20,000 null draws (p < 1e-4 for the pair); a planned control found a sub-mas fixed-direction bias in the isolated binaries, attributed to refraction but not proven; read strictly, the plan would then call the headline not interpretable. An independent re-implementation on 90 stars reproduces the effect. The shift is 0.88 +- 0.02 (statistical; good to about 20%) of the full-blend light-centre lever arm at 0.4-0.8 arcsec and falls to near zero beyond 2 arcsec, where ZTF deblends the pair; the g and r responses differ for an unknown reason. Second, 29.6% of 550 isolated eclipsing binaries with Gaia RUWE > 1.4 and multi-peak image windows show significant eclipse-locked shifts; an independent rebuild finds 23-28 percentage points more than matched controls (a post hoc comparison), with shift axes that follow the DR3 image-parameter axis for the larger shifts. No companion is confirmed externally, and the registered Gaia DR4 test of 69 candidates has not been evaluated yet. This calibrates a known effect (variability-induced motion) in a ground survey; it says nothing quantitative about Gaia. Per-star errors under-cover, and the draft letter has open referee points. Gaia data (CC BY-NC) are not shipped: tables hold DR3 identifiers and the project's own values.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    }
+  ],
+  "keywords": [
+    "ZTF",
+    "Gaia DR3",
+    "eclipsing binaries",
+    "astrometry",
+    "photocentre",
+    "variability-induced motion",
+    "blends",
+    "unresolved companions",
+    "image parameters",
+    "calibration"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The project's Gaia DR4 pre-registration, signed on 2 December 2026 at 08:58 UTC, about two hours before Gaia DR4 opened. Its secondary addendum A2 (locally time-stamped 23 November 2026; the signing of the pre-registration record is its first public timestamp) registers DR4 predictions for 69 of the sample-C candidates of this record and summarises the verifier numbers; its DR4 evaluation has not run. The population plan of this record is not part of it."
+    },
+    {
+      "target": "sci:sha256:d93e33c0c2844b97d5ea7ad644cb22cab0570fdb7b2a40d3ec450ac3827d4e3d",
+      "reason": "The project's full-list addendum, which reports the DR4 test (addendum A1) of the ZTF two-clock separations of six DR4 targets: a different ZTF result, not repeated here."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms, outside the CC BY 4.0 grant of this record; IRSA data are public. This record ships no Gaia archive column."
+    },
+    {
+      "target": "doi:10.1088/1538-3873/aaecbe",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Bellm et al. (2019), the Zwicky Transient Facility system overview: source of the ZTF data."
+    },
+    {
+      "target": "doi:10.1088/1538-3873/aae8ac",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Masci et al. (2019), ZTF data processing, products and archive: the per-epoch PSF positions used here."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016), cited as ESA asks for the Gaia data this record uses."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023), cited as ESA asks for the Gaia DR3 data that define the samples."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202245330",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Mowlavi et al. (2023), the Gaia DR3 eclipsing-binary catalogue from which all samples are drawn."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202348451",
+      "reason": "Vaessen & van Roestel (2024) checked ZTF photocentres against eclipse periods of doubly eclipsing candidates, as vetting: the closest prior use of ZTF positions with eclipse clocks."
+    },
+    {
+      "target": "doi:10.1093/mnras/stx1920",
+      "reason": "Guenther et al. (2017): ground-based eclipse-phase centroid vetting in NGTS; prior art for eclipse-locked centroid shifts."
+    },
+    {
+      "target": "doi:10.3847/0067-0049/224/2/19",
+      "reason": "Makarov & Goldin (2016): variability-induced motion at population scale in Kepler; prior art."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243969",
+      "reason": "Halbwachs et al. (2023): Gaia DR3 astrometric binary processing, including variability-induced-mover solutions; prior art."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202245353",
+      "reason": "Holl et al. (2023): scan-angle-dependent signals of close pairs in Gaia DR3, which may explain why ZTF rarely confirms DR3 eclipses when the neighbour is brighter (a side observation)."
+    },
+    {
+      "target": "sci:sha256:4069ba26649fc00a4ce2896e0222171296ec7c50f958cd5e126ca48b7bbc8656",
+      "reason": "SCI record that forecasts hidden-companion position angles from the Gaia DR3 IPD phase + 90 deg, the IPD-axis convention used in the sample-C cross-check; no novelty is claimed for it here."
+    },
+    {
+      "target": "sci:sha256:0aeb86cec4944819af1f41fb9c309cf169e9aebf5c6d2400d137e02cd4122e59",
+      "reason": "SCI record (30 November 2026) predicting opposite light-centre shifts for the two eclipse sets of the ground-resolved blend S1 And in TESS: related single-blend work."
+    },
+    {
+      "target": "sci:sha256:6ccfe11fa8ac09db30ee2e956f2439c2edcdd71e7850f17a629da8178943c0e9",
+      "reason": "SCI record (30 November 2026): held-out TESS test of the same S1 And light-centre prediction; related single-blend work."
+    },
+    {
+      "target": "sci:sha256:562b26cb5d9d98cbabaffbc886d44649b61de98b1f6431184c9d296fc7e784ab",
+      "reason": "SCI record (30 November 2026) on an eclipse-timed light-centre shift of GM Dra in Hipparcos data; related single-star work."
+    },
+    {
+      "target": "doi:10.1086/671767",
+      "reason": "Bryson et al. (2013): Kepler pixel-data techniques that locate background sources of transits and eclipses; prior art for eclipse-locked centroid offsets from space."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/ac5458",
+      "reason": "Kostov et al. (2022): TESS 2+2 candidates whose photocentre tests check each eclipse period against the target; prior art."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ab5c1a",
+      "reason": "Hwang et al. (2020): varstrometry, variability-driven astrometric jitter of unresolved pairs; prior art."
+    },
+    {
+      "target": "doi:10.1038/s41550-022-01761-5",
+      "reason": "Mannucci et al. (2022): the Gaia Multi-Peak method selects sub-arcsec pairs from Gaia's multi-peak image indicator; prior art for the sample-C contrast."
+    },
+    {
+      "target": "doi:10.3847/2041-8213/abdaad",
+      "reason": "Stassun & Torres (2021): RUWE tracks unresolved companions and photocentre motion of eclipsing binaries; prior art for the sample-C contrast."
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig_population.png",
+      "caption": "(a) Angle between significant eclipse-locked ZTF shifts and the predicted direction: toward the Gaia DR3 neighbour for sample A (469 stars), the borrowed direction for matched isolated eclipsing binaries (191). (b) Shift per unit flux deficit in units of the full-blend lever arm, against neighbour separation: all 642 A stars, an independent re-fit of 90, sample B controls, and the static ZTF blend fraction."
+    }
+  ]
+}
