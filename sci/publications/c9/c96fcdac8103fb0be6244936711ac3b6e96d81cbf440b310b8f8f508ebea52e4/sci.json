@@ -1,0 +1,116 @@
+{
+  "title": "Gaia DR4 two-clock test, addendum 3: secondary test A2 of ZTF-predicted neighbour directions is SUPPORTED (9 PASS, 0 FAIL; 129 of 138 not evaluable; exact p 1/512 with axes credited), with caveats",
+  "abstract": "Addendum 3 to our full-list result record (a45851cd; addenda d93e33c0, a6fa2ef8) of the pre-registered Gaia DR4 two-clock test of 2+2 quadruple stars. The binding result does not change: GO (deviation R-1, with caveats), 11 CLAIM and 9 TENTATIVE; the binding decision file kept its sha256. On 7 December 2026 the registered evaluator of pre-registered addendum A2 (de487d9a) tested, for 69 Gaia DR3 eclipsing binaries, the direction of a second, steady light source that ZTF eclipse-locked position shifts gave before DR4. A2 (secondary, non-binding): SUPPORTED, with 9 PASS (8 DR4-resolved faint neighbours in the ZTF direction, 1 epoch-astrometry sense test), 0 FAIL and 129 of 138 tests not evaluable; exact p-values 4.9e-7 and 1/512 = 0.00195 (printed MC: 0.00000, 0.00185). A2's false-SUPPORTED level is at most 0.01 under each of its two nulls; the plan's secondary scorecard (Sec. 22.15) expects about 0.3-0.5 chance passes across its secondary verdicts plus about 0.6 false census entries. The result is thin: one FAIL among six of the resolved tests would have lost SUPPORTED, the first pass before the registered second fetch was INCONCLUSIVE, the sense rests on the DR3 eclipse depth, and the two A2 downloads used batches of 10 (registered: 35; automatic: 19), an outcome-blind transport deviation (the second approved after its start). An exploratory skeptic check after the outcome (four AI agents and an AI judge; two agents and the judge recomputed every counted number) found no circularity and concludes HOLDS, WITH CAVEATS; the judge's nine summary caveats are printed. Two late-addendum outcomes are in the body only, as their registered texts require. The addendum-2 CzeV1254 mass of 3.07 Msun should not be trusted (exploratory check). A post-outcome A2 format adaptation, L5 and the H7 fix follow in addendum 4. AI agents did the analyses, checks and drafting; no person reviewed the record. Gaia data are CC BY-NC 3.0 IGO; only identifiers and our own computed values are given.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4",
+    "epoch astrometry",
+    "eclipsing binaries",
+    "blended companions",
+    "ZTF",
+    "2+2 quadruple stars",
+    "pre-registration",
+    "secondary tests",
+    "skeptic check",
+    "CzeV1254"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:a45851cd7644d23c421f7d77a2ad25339a36277c64c6546415e1046362127682",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The full-list binding result record that this addendum extends; its decision, categories and caveats stand unchanged (Section 3.5)."
+    },
+    {
+      "target": "sci:sha256:d93e33c0c2844b97d5ea7ad644cb22cab0570fdb7b2a40d3ec450ac3827d4e3d",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Addendum 1 to the full-list result; cited for the sequence of addenda."
+    },
+    {
+      "target": "sci:sha256:a6fa2ef84ac69eab732e8e4372d13ccf98a99e78f58380d681f26eaccb331271",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Addendum 2, which listed A2, L3 and L2 as not yet run (its Section 9) and gave the H8 mass of CzeV1254 with the caveat (its Section 4.2) that Section 8 of this record updates with an exploratory check: the 3.07 Msun value should not be trusted. Addendum 2 itself and the registered H8 result are not changed."
+    },
+    {
+      "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The pre-registration (frozen plan v1.6 with addendum A2 and the late addenda), whose A2, L3 and L2 rules, frozen evaluators and predictions were run; its plan copy reports the late addenda as exploratory, and its Sec. 22.15 gives the secondary scorecard total quoted with A2 and L2."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms, outside the CC BY 4.0 grant of this record, which ships only identifiers and the project's own computed values."
+    },
+    {
+      "target": "sci:sha256:1f3f94fc5ab5816e033edc3e340e31b8bc841ac2fce9bdabcc7d642cb28f0b31",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The project's ZTF eclipse-locked position-shift analysis; its sample C gives the 69 A2 candidates and the ZTF directions that A2 tests."
+    },
+    {
+      "target": "sci:sha256:c298c631d7185d19abb90437592ed3d0f45c9e33a0b2bbb1a8598e2c6c1fa5c2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The project's ZTF census of 2+2 quadruples, the exploratory analysis on which the L2 predictions were built."
+    },
+    {
+      "target": "sci:sha256:8cd664fe37baa2e9e18507b8cce18007344b62e6b16e07a90c2db7f7b379af5b",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Hipparcos eclipse-indexed analysis; the L3 rows come from an earlier stage of that work, not from the record's adopted analysis."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks for the Gaia data this record uses (Acknowledgements)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023, A&A 674, A1), cited as ESA asks for the Gaia DR3 data this record uses (Acknowledgements)."
+    },
+    {
+      "target": "https://www.cosmos.esa.int/web/gaia/dr4-papers",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ESA's Gaia DR4 papers page, which lists the DR4 summary paper that ESA asks to be cited for DR4 data (Acknowledgements)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202554792",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Zasche et al. 2025 (A&A 702, A234; arXiv:2608.22935): the published outer timing orbit of CzeV1254 and the figure from which the exploratory check of Section 8 digitized its timings; no digitized point or table from the paper is shipped; Section 8 quotes a few published values."
+    }
+  ]
+}
