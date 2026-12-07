@@ -1,0 +1,158 @@
+{
+  "title": "Gaia DR4 two-clock test, addendum 4: an exploratory, post-outcome A2 reader adaptation decides 2 more tests (both PASS) beside the registered result; late addendum L5 reported in the body",
+  "abstract": "Addendum 4 to our full-list result record (a45851cd; addenda d93e33c0, a6fa2ef8, c96fcdac) of the pre-registered Gaia DR4 two-clock test of 2+2 quadruple stars. The binding result does not change: GO (deviation R-1, with caveats), 11 CLAIM and 9 TENTATIVE; the binding decision file kept its sha256. Addendum 3 reported pre-registered secondary test A2 (de487d9a) as SUPPORTED, with 9 PASS, 0 FAIL and 129 of 138 tests not evaluable; that registered result is the one that counts. After it was known, a disclosed A2 format adaptation was approved: the registered reader looked for DR3's name of the solution-type column, which DR4 renamed, and so set aside DR4 sources with environment astrometry. With one column rename, the adaptation's own second fetch and every rule unchanged, two more resolved tests are decided, both PASS (DR4 pair directions 0.2 and 10.0 deg from the ZTF direction); no test became FAIL and no registered PASS changed: 11 PASS, 0 FAIL, 127 not evaluable, printed Monte Carlo p_H0b 0.00093 (registered 0.00185). This is exploratory and post-outcome, reported beside the registered result, never instead of it. A2's false-SUPPORTED level is at most 0.01 under each of its two nulls; the plan's secondary scorecard (Sec. 22.15) expects about 0.3-0.5 chance passes across its secondary verdicts plus about 0.6 false census entries. The body reports the outcome of late addendum L5, whose registered text keeps it out of abstracts. A CzeV1254 follow-up (exploratory, post hoc) on 16 new public eclipse times does not yet decide the orbit; the addendum-3 caveat that its 3.07 Msun mass should not be trusted stands. The corrected H7 run is still running and goes to a later addendum. AI agents did the analyses, checks and drafting; no person reviewed the record. Gaia data are CC BY-NC 3.0 IGO; only identifiers and our own computed values are given.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4",
+    "epoch astrometry",
+    "eclipsing binaries",
+    "blended companions",
+    "ZTF",
+    "2+2 quadruple stars",
+    "pre-registration",
+    "secondary tests",
+    "format adaptation",
+    "CzeV1254"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:a45851cd7644d23c421f7d77a2ad25339a36277c64c6546415e1046362127682",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The full-list binding result record that this addendum extends; its decision, categories and caveats stand unchanged (Section 3.4)."
+    },
+    {
+      "target": "sci:sha256:d93e33c0c2844b97d5ea7ad644cb22cab0570fdb7b2a40d3ec450ac3827d4e3d",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Addendum 1 to the full-list result; cited for the sequence of addenda."
+    },
+    {
+      "target": "sci:sha256:a6fa2ef84ac69eab732e8e4372d13ccf98a99e78f58380d681f26eaccb331271",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Addendum 2, which gave the H8 mass of CzeV1254 with its caveat and froze the corrected H7 run (H7-fix) whose status Section 6 gives."
+    },
+    {
+      "target": "sci:sha256:c96fcdac8103fb0be6244936711ac3b6e96d81cbf440b310b8f8f508ebea52e4",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Addendum 3, which reported the registered A2 result that still counts (SUPPORTED, 9 PASS), announced the post-outcome A2 format adaptation reported here (its Sections 3.4 and 11) and concluded that the CzeV1254 mass of 3.07 Msun should not be trusted; Section 6.1 reports the follow-up it noted."
+    },
+    {
+      "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The pre-registration (frozen plan v1.6 with addendum A2 and the late addenda), whose L5 text, evaluator and ephemerides and whose A2 rules and predictions were run; it reports the late addenda as exploratory, and its Sec. 22.15 gives the secondary scorecard total quoted with A2 and L5."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms, outside the CC BY 4.0 grant of this record, which ships only identifiers and the project's own computed values."
+    },
+    {
+      "target": "sci:sha256:1f3f94fc5ab5816e033edc3e340e31b8bc841ac2fce9bdabcc7d642cb28f0b31",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The project's ZTF eclipse-locked position-shift analysis, which gives the A2 candidates and the ZTF directions that A2 tests."
+    },
+    {
+      "target": "sci:sha256:c298c631d7185d19abb90437592ed3d0f45c9e33a0b2bbb1a8598e2c6c1fa5c2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The project's ZTF census of 2+2 quadruples, from which late addendum L5 takes its systems and its ZTF-only ephemerides."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks for the Gaia data this record uses (Acknowledgements)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023, A&A 674, A1), cited as ESA asks for the Gaia DR3 data this record uses (Acknowledgements)."
+    },
+    {
+      "target": "https://www.cosmos.esa.int/web/gaia/dr4-papers",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ESA's Gaia DR4 papers page, which lists the DR4 summary paper that ESA asks to be cited for DR4 data (Acknowledgements)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202554792",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Zasche et al. 2025 (A&A 702, A234; arXiv:2608.22935): the published outer timing orbit of CzeV1254 that the exploratory follow-up of Section 6.1 tests; no point or table from the paper is shipped."
+    },
+    {
+      "target": "doi:10.1088/0004-637X/788/1/48",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Shappee et al. 2014, cited as the ASAS-SN project asks for publications that use its light curves; ASAS-SN Sky Patrol photometry gave new CzeV1254 eclipse times (Section 6.1); no ASAS-SN data are shipped."
+    },
+    {
+      "target": "doi:10.1088/1538-3873/aa80d9",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Kochanek et al. 2017, the second paper the ASAS-SN project asks to be cited for its light curves (Section 6.1)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201015655",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Butters et al. 2010, the first WASP public data release (WASP DR1), to which the CzeV1254 follow-up traced and re-measured the 2004.6 timing (Section 6.1); no WASP data are shipped."
+    },
+    {
+      "target": "doi:10.1088/1538-3873/aaecbe",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Bellm et al. 2019 (PASP 131, 018002), the Zwicky Transient Facility system paper, cited for the ZTF data behind the L5 ephemerides, the A2 predictions and the CzeV1254 follow-up (Acknowledgements); no ZTF data are shipped."
+    },
+    {
+      "target": "doi:10.1088/1538-3873/aae8ac",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Masci et al. 2019 (PASP 131, 018003), the ZTF science data system paper, cited for the same ZTF data (Acknowledgements)."
+    },
+    {
+      "target": "doi:10.1086/508556",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Pollacco et al. 2006 (PASP 118, 1407), the SuperWASP project, whose WASP DR1 public archive gave the re-measured 2004 timing of CzeV1254 (Section 6.1 and Acknowledgements); no WASP data are shipped."
+    }
+  ]
+}
