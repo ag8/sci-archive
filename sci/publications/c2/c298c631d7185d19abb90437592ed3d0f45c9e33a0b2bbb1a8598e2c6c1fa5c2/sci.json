@@ -1,0 +1,129 @@
+{
+  "title": "ZTF two-clock census of 229 2+2 quadruples and candidates: separations for 24 (19 confirmed by a second AI pipeline, same data); axis within 0.2-3.8 deg of Gaia DR3 in all 11 plan-defined DR3 pairs",
+  "abstract": "In a blended 2+2 quadruple star, the light centre moves one way during pair A's eclipses and another way during pair B's. From single-exposure ZTF positions (IRSA), AI agents measured the difference, the vector from the star hosting clock A to the star hosting clock B, for 229 known or candidate 2+2 systems outside the project's Gaia DR4 targets. A family-wise 1 % rule, frozen by file time before any comparison with external data, detects 24 (22 pass every split test); 769 constant field stars give no false detection, and the median 95 % upper limit of the 203 non-detections is 127 mas. In all 11 detections with a Gaia DR3 companion under the plan's rule (magnitude difference < 3), the ZTF axis lies within 0.2-3.8 deg of the DR3 direction (chance probability 6.5e-8). A second AI agent with its own code, on the same ZTF files and after the DR3 comparison, confirms 19 of the 24, rates 4 plausible and does not confirm 1. New vectors result for 7 pairs DR3 does not resolve (188-880 mas in the verifier's pipeline; already public as L2 inputs in de487d9a), 6 supported by the DR3 image-parameter axis, and clock-host assignments new for 3 systems. Caveats: separations carry a 10-50 % model systematic; the plan was not deposited; physical association is not established. The record ships no Gaia table values, only identifiers, the project's own values and rounded comparison statistics. DR4 predictions from these vectors (46 counted statements) were written on 25 November 2026, after this analysis had been run and read, as late addendum L2: secondary, non-binding and exploratory, as no deposit of it by the plan's deadline is known. L2 is in the public record de487d9a, timestamped before DR4 opened, as is L5, a registered run of the frozen Gaia pipeline on 129 census systems. As of 7 December 2026, 11:10 UTC, neither has been run; results will follow separately. This record has no DR4 data on census systems. AI agents did the analysis, the checks and the writing; no person reviewed it.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    }
+  ],
+  "keywords": [
+    "ZTF",
+    "eclipse-indexed astrometry",
+    "photocentre",
+    "2+2 quadruple stars",
+    "doubly eclipsing binaries",
+    "variability-induced motion",
+    "Gaia DR3",
+    "census",
+    "exploratory analysis"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The project's published Gaia DR4 pre-registration. Its late-addenda archive (labelled exploratory there) holds late addendum L2, secondary and non-binding, which registers a later DR4 test of the ZTF vectors reported here (46 counted statements), and late addendum L5, secondary and non-binding, which registers a run of the frozen Gaia two-clock pipeline on 129 census systems with this census's ZTF-only ephemerides. Neither had been run when this record was drafted. Its quoted late-addenda fingerprint was re-checked for this record."
+    },
+    {
+      "target": "sci:sha256:d93e33c0c2844b97d5ea7ad644cb22cab0570fdb7b2a40d3ec450ac3827d4e3d",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Reports the DR4 outcome of addendum A1, the registered test of an earlier ZTF two-clock lane on six DR4 targets; this census pipeline reproduces that lane's ZTF values (Section 5)."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms, outside the CC BY 4.0 grant of this record. This record ships no Gaia table values: only Gaia DR3 identifiers, values the project computed and rounded comparison statistics computed against DR3; a few single DR3 values are quoted in the text."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks for the Gaia data this record uses."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023, A&A 674, A1), cited as ESA asks for the Gaia DR3 data used as reference and external truth."
+    },
+    {
+      "target": "doi:10.1088/1538-3873/aaecbe",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Zwicky Transient Facility system overview (Bellm et al. 2019), for the ZTF light curves analysed."
+    },
+    {
+      "target": "doi:10.1088/1538-3873/aae8ac",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The ZTF science data system (Masci et al. 2019), which produces the PSF-photometry light curves with per-epoch positions used here."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202348451",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Vaessen & van Roestel 2024: the main input list of double eclipsing binaries in ZTF (176 of the 229 analysed systems), and the closest prior use of ZTF photocentres for these systems (a yes/no chance-alignment check)."
+    },
+    {
+      "target": "doi:10.1093/mnras/stx1920",
+      "reason": "Guenther et al. 2017 (NGTS centroid vetting): closest ground-based method antecedent, one eclipse clock at a time (prior art, Section 7)."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/ac5458",
+      "reason": "Kostov et al. 2022, 97 eclipsing quadruple candidates from TESS: prior art, with photocentre tests of both eclipse sets for vetting (Section 7); also read as an input list, but all its systems are DR4 targets of the project and none is in this census."
+    },
+    {
+      "target": "sci:sha256:699bbb2270be50ca7903e2e3348fc223c2e147bce424bb3de84b2ac2262a0755",
+      "reason": "The project's published correction to de487d9a on related work: lists the prior art on two eclipse clocks with separate light centres, TESS photocentres per eclipse set and speckle imaging during eclipse used in Section 7, and found that the project's earlier literature screens had missed overlaps."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ac04ad",
+      "reason": "Kostov et al. 2021: separate TESS light centres for the two eclipse sets of one source (prior art, Section 7)."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/abddb5",
+      "reason": "Powell et al. 2021: TESS light centres for each eclipse set of one source (prior art, Section 7)."
+    },
+    {
+      "target": "doi:10.1093/mnras/stad2947",
+      "reason": "Kostov et al. 2024 (MNRAS 527, 3995): TESS eclipsing quadruple candidates with photocentre tests of both eclipse sets, for vetting (prior art, Section 7); read as an input list, all its systems are DR4 targets of the project."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/ae1b8a",
+      "reason": "Kostov et al. 2026 (AJ 171, 29; arXiv:2510.27470): TESS eclipsing quadruple candidates with photocentre measurements of both eclipse sets at the 2-4 arcsec level (prior art, Section 7); read as an input list, all its systems are DR4 targets of the project."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/833/1/78",
+      "reason": "Makarov & Goldin 2016: two variability-induced-motion signals from different sources in one Kepler blend (prior art, Section 7)."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ae0a52",
+      "reason": "Majewski et al. 2025 (ApJ 994, 133): speckle imaging during eclipse assigns eclipse families to resolved components of TESS quadruples (prior art for clock-host assignment, Section 7)."
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig_census.png",
+      "caption": "ZTF two-clock census against Gaia DR3: (a) difference between the ZTF axis and the DR3 companion direction for the 13 DR3-resolved pairs (11 plan-defined detected pairs, QC-0231 matched post hoc and QC-0256 from the builder's \"inconsistent\" class), from the builder and from the second AI pipeline (verifier); (b) ZTF separation over DR3 separation for the same pairs; (c) the 26 significant separations by verifier verdict (19 confirmed detections; QC-0085 and QC-0256, builder class \"inconsistent\", judged real by the verifier; 4 plausible; 1 not confirmed), and the 95 % upper limits of the 203 non-detections."
+    }
+  ]
+}
