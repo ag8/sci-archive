@@ -1,0 +1,176 @@
+{
+  "title": "Blind SPHEREx search of 12.57 deg² over 412 days: no confirmed new infrared transient, failed positive control (nova AT 2026hnf), 7 unexplained excursions (4 by the frozen rule), probably instrumental",
+  "abstract": "AI agents (Claude Code) searched public SPHEREx Level-2 images of a 2-degree disc in the south deep field (12.57 deg², including the outer Large Magellanic Cloud) for any new infrared transient at 0.75-5 µm, day by day over 412 test days (65,387 detector files), with nulls, 2,200 injections and a hash-frozen rule. The rule was amended after the sign-flip null had been inspected and frozen before the real maps of the search area were made (apart from a 0.06% validation patch). No confirmed new transient was found. The only pass identified with a known astrophysical source is a 2-day outburst of the dwarf nova ASASSN-14ky. Seven candidates (4 from the frozen rule, 3 from a post hoc variant) are real excesses at blank positions, mainly in detector D3, of 28-73 µJy by the search's PSF fit and 51-100 µJy by the check's aperture photometry, mostly 4 days long, all starting within two weeks; random positions show dips of the same size and one smaller rise in the same weeks, so they are probably instrumental, but no mechanism was found. The positive control failed: the bright nova AT 2026hnf in the disc stayed bright for half of the test period and the per-point median absorbed it; a post hoc variant saw it but placed it 14.4 arcsec away. None of 9 other TNS transients in the disc was recovered. Rate limits hold only for the injected, fast-declining shapes and take n = 0 by the search's judgment that the unexplained passes are instrumental: e.g. fewer than 0.44-0.55 events per deg² per year (95%) for 3-100-day flat events of 250 µJy at 1.3 µm (0.40-0.58 for 250-1000 µJy). An adversarial AI check re-applied the frozen vetoes with its own code to the search's tables and reproduced the pass lists, completeness and rates (it did not recompute the maps), confirmed the failed control's cause with its own photometry, and softened the headline. No person reviewed the work. Catalogues used for matching (Gaia, VSX, SIMBAD, VizieR) are not shipped.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    }
+  ],
+  "keywords": [
+    "SPHEREx",
+    "infrared transients",
+    "blind search",
+    "deep field",
+    "Large Magellanic Cloud",
+    "AT 2026hnf",
+    "ASASSN-14ky",
+    "dwarf nova",
+    "positive control",
+    "null result",
+    "rate limits",
+    "injection-recovery",
+    "frozen-rule search",
+    "instrumental systematics"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:af7bba5062929c8fa0a6f42a161dd15c00c047ac3cd1aa6fa39399e4c6032a19",
+      "relations": [
+        "uses"
+      ],
+      "reason": "SPHEREx afterglows record of the same project. It ships, with local paths redacted, the photometry library sdlib.py of this search; its manifest gives the original sha256 frozen in this search's rule."
+    },
+    {
+      "target": "sci:sha256:15bd7dbd44cbadf433772365cc09cab6a863303f7eb639d7e1d1468b3a3d6358",
+      "reason": "Gaia DR4 nova pre-registration of the same project; its section 3 describes the project's targeted SPHEREx measurement of the AT 2026hnf precursor, which this blind search did not recover. This is expected: the precursor-only injections were recovered at 0 at 50 µJy, 0.04 at 100 µJy and 0.32 at 200 µJy, so the non-recovery is no test of the targeted detection."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The SCI hub's licence notice, whose restated terms for Gaia, VSX, SIMBAD and VizieR this record follows: it ships identifiers and the project's own computed values only."
+    },
+    {
+      "target": "https://irsa.ipac.caltech.edu/Missions/spherex.html",
+      "relations": [
+        "uses"
+      ],
+      "reason": "SPHEREx Level-2 spectral images at IRSA (DR1 and QR3, doi:10.26131/IRSA678 and doi:10.26131/IRSA662), the data searched."
+    },
+    {
+      "target": "doi:10.48550/arXiv.1412.4872",
+      "reason": "SPHEREx science case and survey design (Dore et al. 2014)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2511.15823",
+      "reason": "SPHEREx image and spectrophotometry processing pipeline (Akeson et al. 2026, ApJS 285, 67)."
+    },
+    {
+      "target": "doi:10.3847/2041-8213/ae4aa9",
+      "reason": "Karambelkar et al. 2026: SPHEREx spectra of NEOWISE-selected infrared transients, the closest published SPHEREx transient work (targeted, not blind)."
+    },
+    {
+      "target": "https://www.wis-tns.org/object/2026hnf",
+      "relations": [
+        "uses"
+      ],
+      "reason": "TNS entry of AT 2026hnf: position and discovery date used for the positive control."
+    },
+    {
+      "target": "doi:10.3847/0067-0049/222/1/9",
+      "relations": [
+        "uses"
+      ],
+      "reason": "OGLE LMC classical-nova rate (Mroz et al. 2016), compared with the per-LMC limits."
+    },
+    {
+      "target": "https://arxiv.org/abs/1301.3909",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Supernova rate in OGLE-IV Magellanic data (Kozlowski et al. 2013), used for the expected number of background supernovae."
+    },
+    {
+      "target": "https://ssd-api.jpl.nasa.gov/sb_ident.api",
+      "relations": [
+        "uses"
+      ],
+      "reason": "JPL Small-Body Identification API, used to exclude known asteroids at every candidate."
+    },
+    {
+      "target": "doi:10.1088/0004-637X/788/1/48",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ASAS-SN (Shappee et al. 2014); its Sky Patrol light curve of ASASSN-14ky shows earlier outbursts."
+    },
+    {
+      "target": "doi:10.1088/1538-3873/aa80d9",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ASAS-SN Sky Patrol (Kochanek et al. 2017), cited as ASAS-SN asks for its light curves."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia mission paper, cited as ESA asks for the Gaia DR3 data used for matching and for the LMC fraction."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia DR3 summary paper, cited as ESA asks."
+    },
+    {
+      "target": "doi:10.1051/aas:2000332",
+      "relations": [
+        "uses"
+      ],
+      "reason": "SIMBAD (Wenger et al. 2000), used for cross-matching candidates."
+    },
+    {
+      "target": "doi:10.1051/aas:2000169",
+      "relations": [
+        "uses"
+      ],
+      "reason": "VizieR (Ochsenbein et al. 2000), used for catalogue cross-matches."
+    },
+    {
+      "target": "doi:10.1038/s41586-019-0999-4",
+      "relations": [
+        "uses"
+      ],
+      "reason": "LMC distance of 49.59 kpc (Pietrzyński et al. 2019), used for the luminosities."
+    },
+    {
+      "target": "doi:10.1088/1538-3873/ab6069",
+      "reason": "Palomar Gattini-IR survey (De et al.; arXiv:1910.13319): prior blind near-infrared transient search."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/abeb75",
+      "reason": "Heavily reddened, optically missed novae from Palomar Gattini-IR (De et al.; arXiv:2101.04045): prior blind near-infrared transient search."
+    },
+    {
+      "target": "doi:10.1093/mnras/stw2801",
+      "reason": "Eruptive young stars in VVV (Contreras Peña et al.; arXiv:1602.06267): prior blind near-infrared transient search."
+    },
+    {
+      "target": "doi:10.1093/mnras/stad3929",
+      "reason": "The most variable VVV sources (Lucas et al.; arXiv:2401.14471): prior blind near-infrared transient search."
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig1_search_summary.png",
+      "caption": "The blind search. (a) The searched disc (12.57 square degrees), shaded by the number of test days with data at 0.75-2.4 micrometres, with the frozen-rule passes by class and the passes of the post hoc variant PH1; the star marks the nova AT 2026hnf, which both rules missed. (b) The positive control: daily excess of AT 2026hnf over its reference against days from discovery, at 0.75-2.4 (blue) and 2.4-5.0 micrometres (orange); the dashed lines are the per-point medians over the 412 test days that the frozen statistic subtracts, which absorbed the long eruption. (c) The one pass identified with a known astrophysical source: single-exposure excess of SPXD-T207, an outburst of the known dwarf nova ASASSN-14ky, in four detectors. (d) Injection completeness (fraction of injected sites recovered) of the frozen primary rule (solid; the rate limits multiply it by a further 0.55 for cluster loss) and of PH1 (dashed) against template peak. The panels show the search's descriptions before the check; the check's corrections are in README section 5."
+    },
+    {
+      "path": "files/fig2_check.png",
+      "caption": "The adversarial check, with its own photometry. (a) Daily D3 excess at the seven unexplained candidates (offset; shaded: the search's windows). (b) Window significance of each candidate (stars) against 20 random controls each (grey). (c) The ASASSN-14ky outburst (blue) against the brightness of AT 2026hnf (red), showing it is not a ghost of the nova. (d) AT 2026hnf every fifth day: bright for most of the test period. (e) Post hoc: spatial profile of the window excess against real point sources; in D3, consistent with the one D3 reference (AT 2026hnf). (f) Most positive and most negative 4-day window significance at 140 random controls, against the seven candidates (lines): one positive and three negative control excursions reach 6 sigma or more."
+    }
+  ]
+}
