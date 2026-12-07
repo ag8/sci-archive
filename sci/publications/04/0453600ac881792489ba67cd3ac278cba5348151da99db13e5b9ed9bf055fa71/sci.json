@@ -1,0 +1,155 @@
+{
+  "title": "TESS 200-s full-frame images show light in the frame containing the trigger for 10 of 43 well-localized high-energy transients, 2022-2026: 9 at >=5 sigma (three qualified), one at 3.8 sigma",
+  "abstract": "We searched archival TESS full-frame images (200-s exposures, Sectors 58-110, October 2022 to November 2026) at the trigger times of all 55 catalogued gamma-ray bursts (GRBs), Einstein Probe fast X-ray transients and magnetar bursts that had an error radius of at most 180 arcsec and were on a TESS detector with data at the trigger (45 science events, 10 positive controls). One photometric recipe, tied to catalogued stars, measured every science event. Of the 43 science events with a usable measurement, 10 show light in the 200-s frame that contains the trigger: 9 at 5 sigma or more (TESS magnitude 12.81 to 17.35) and GRB 260614B at 3.8 sigma, counted on the skeptics' judgement (GRB 250215A, rejected, has 4.4 sigma). Three of the nine are qualified: GRB 241104A is only a candidate counterpart, EP260518a counts because its trigger time was moved, after its optical onset had been timed, to the unlocalized Konus-Wind burst GRB 260518A (a timing-only link with no trials factor), and GRB 231106A entered the census through a TESS position. Six of the ten have no publication by the TESS GRB team (GCN and arXiv, 7 December 2026); four of these (GRB 251002A, 241104A, and since 4 December 2026 GRB 250725A and 250901A) are listed, uninterpreted, as candidates by an independent public automated analysis, which since 4 December also lists the EP260518a source without associating it with GRB 260518A and lists nothing for GRB 260614B. A 200-s frame cannot tell prompt emission from a very early afterglow, and no detection shows light that tracks the gamma rays. For GRB 241030A the trigger frame holds 12-sigma light where the TESS team's paper lists a 3-sigma limit of 17.46; that entry is a quoted generic sensitivity rather than a frame measurement (a tabulation artefact, an inference), not a physical disagreement, and early afterglow can explain the light. The other 33 events give 3-sigma limits (median 17.80). Two faint-end differences from ground photometry are explained: for EP250827a mostly the TESS-o band conversion for a red afterglow (TESS is not the earliest detection; ATLAS +145 s), for GRB 241030A an offset within the cross-calibration budget. At 119 trigger regions with 20-s data (mostly coarse gamma-ray burst regions), no sub-2-s flash was found, with tiny coverage. AI agents (Claude Code) did the analysis, the checks and the writing; no person reviewed it. This is not a journal paper. TESS data are public; Gaia and GCN material is not redistributed.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.HE"
+    }
+  ],
+  "keywords": [
+    "TESS",
+    "gamma-ray bursts",
+    "Einstein Probe",
+    "fast X-ray transients",
+    "full-frame images",
+    "trigger frame",
+    "early optical emission",
+    "prompt optical emission",
+    "archival census",
+    "forced photometry",
+    "upper limits",
+    "onboard cosmic-ray mitigation",
+    "GRB 251002A",
+    "GRB 250725A",
+    "GRB 241030A",
+    "GRB 241104A",
+    "EP260518a",
+    "GRB 260614B"
+  ],
+  "display": [
+    {
+      "path": "files/fig1_trigger_frame_census.png",
+      "caption": "The 200-s TESS frame that contains the trigger, for each of the 43 measured science events, ordered by TESS sector. The vertical axis is the TESS magnitude on the star-tied scale; brighter is up. Filled blue circles are the 9 events with light at 5 sigma or more, the open orange circle is GRB 260614B at 3.8 sigma (marginal), and grey triangles are conservative 3-sigma limits for the other 33 events (three of them circle-wide limits for events with no arcsecond position). Event names in bold have light in the trigger frame. GRB 241104A is only a candidate counterpart, EP260518a is tied to its gamma-ray burst by timing alone, and the position of GRB 231106A came from TESS. GRB 250215A, drawn as a limit, has a 4.4-sigma trigger-frame excess that the skeptics rejected."
+    },
+    {
+      "path": "files/fig2_trigger_frame_lightcurves.png",
+      "caption": "Flux density in each 200-s TESS frame from three frames before to eight frames after the trigger frame (shaded) for the ten events with light in the trigger frame, on the star-tied scale (flux density = 2583 Jy times 10 to the power -0.4 T). The dashed line is the trigger time. Filled blue points are at 3 sigma or more; open grey points are not. GRB 241030A uses a symmetric-log axis because its afterglow in the next frames is much brighter than the trigger frame. GRB 260614B and EP260518a lie in strong stray light. In the frames nearest the trigger the stray-light zero-point term makes the EP260518a and GRB 260614B points about 6% and 2% too high; the EP260518a reference holds afterglow light, so its pre-trigger points sit below zero; every GRB 250725A frame carries quality flag 128 and is kept."
+    }
+  ],
+  "citations": [
+    {
+      "target": "https://arxiv.org/abs/2507.06285",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Jayaraman et al. 2025 (J25), the TESS GRB team's prompt-emission study: the published GRB 231106A, 241030A and 241030B values compared here, and the GRB 241030A entries ('Estimated Prompt T mag > 17.5' in Table 1; a 3-sigma limit of 17.46 in Table 2) that the trigger-frame detection here differs from; the Table 2 entry is read here as a quoted generic sensitivity (a tabulation artefact, an inference), not a physical disagreement."
+    },
+    {
+      "target": "https://arxiv.org/abs/2308.05148",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Jayaraman et al. 2024 (J24): earlier TESS GRB detections, including trigger frames with flux possibly consistent with prompt emission, and the GRB 230903A publication; prior art."
+    },
+    {
+      "target": "https://arxiv.org/abs/2303.07319",
+      "reason": "Fausnaugh et al. 2023: TESS detection of GRB 230307A in a single 200-s frame, used here as a positive control; prior art."
+    },
+    {
+      "target": "https://arxiv.org/abs/2102.11295",
+      "reason": "Smith et al. 2021: the GRB 191016A afterglow in TESS full-frame images; prior art."
+    },
+    {
+      "target": "https://arxiv.org/abs/2307.11294",
+      "reason": "Roxburgh et al. 2024: search of TESS data in the error regions of 1444 GRBs; prior art."
+    },
+    {
+      "target": "https://arxiv.org/abs/2502.16905",
+      "reason": "Roxburgh et al. 2025 (TESSELLATE): transient search of every TESS full-frame image; prior art."
+    },
+    {
+      "target": "https://arxiv.org/abs/2501.04906",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Wang et al. 2025: Swift/UVOT optical light inside the GRB 241030A trigger frame, which can explain the TESS flux."
+    },
+    {
+      "target": "https://dentalfloss1.github.io/tess-fermi-results/",
+      "reason": "An independent public analysis, the automated candidate lists 'Fermi-TESS GRBs' (read 2026-12-07; no author named on the site): it lists GRB 251002A, 241104A, 240703A and 241030A as candidates, and since 4 December 2026 also GRB 250725A, 250901A and the EP260518a source (among the candidates of GRB 260518A, unassociated), all without interpretation; overlap stated in Section 7. No content is redistributed."
+    },
+    {
+      "target": "https://gcn.nasa.gov/circulars/38134",
+      "relations": [
+        "uses"
+      ],
+      "reason": "TESS-team circular on GRB 241030A: the published afterglow detection."
+    },
+    {
+      "target": "https://gcn.nasa.gov/circulars/35047",
+      "relations": [
+        "uses"
+      ],
+      "reason": "TESS-team circular on GRB 231106A: the only arcsecond position of this burst, so it entered the census through TESS."
+    },
+    {
+      "target": "https://gcn.nasa.gov/circulars/38076",
+      "relations": [
+        "uses"
+      ],
+      "reason": "MASTER-Tunka limit on GRB 241104A, in 4.1-4.5 sigma tension with the TESS candidate counterpart."
+    },
+    {
+      "target": "https://gcn.nasa.gov/circulars/41596",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ATLAS detection of EP250827a at +145 s (TESS is not the earliest detection); the ~1-mag TESS-ATLAS offset is mostly the TESS-o band/colour conversion for a red afterglow, a band/photometry difference, not a discrepancy."
+    },
+    {
+      "target": "https://gcn.nasa.gov/circulars/44671",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Konus-Wind detection of GRB 260518A, whose trigger time defines the EP260518a trigger frame."
+    },
+    {
+      "target": "https://gcn.nasa.gov/circulars/41163",
+      "reason": "MASTER report of unpublished wide-field images taken during GRB 250725A; a priority risk for that trigger-frame detection."
+    },
+    {
+      "target": "https://gcn.nasa.gov/circulars/45063",
+      "reason": "Radio circular on GRB 260614B led by a co-author of TESS-GRB team circulars; a priority risk for that trigger-frame detection."
+    },
+    {
+      "target": "https://registry.opendata.aws/tess/",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Public TESS full-frame images and 20-s target pixel files (MAST), the data measured."
+    },
+    {
+      "target": "sci:sha256:af7bba5062929c8fa0a6f42a161dd15c00c047ac3cd1aa6fa39399e4c6032a19",
+      "reason": "Related record of the same project (SPHEREx afterglows); its TESS stage used GRB 251002A and 250901A as positive controls. It does not cover this census."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: Gaia DR3 (used for positions, astrometric ties, calibrator colour selection and vetting), GCN circulars, TNS and CHIME/FRB material stay under their providers' terms; this record ships identifiers and the project's own computed values only."
+    },
+    {
+      "target": "sci:sha256:49d7356e87581a998cfa85380c21f252088fe88b7252cebb5242a099802e41d0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The project's companion record on sub-2-s optical flashes in TESS 20-s data, which gives the population limit from the same survey and summarises this record's coincidence count."
+    }
+  ]
+}
