@@ -1,0 +1,151 @@
+{
+  "title": "Chandra HRC-I, pointed at M31 with SGR 1806-20 109.5° off-axis, recorded the 2004 giant flare: spike, precursor (131 counts vs 62.7 expected) and 7.56-s pulsating tail; no earlier report found",
+  "abstract": "On 2004 December 27 a giant flare from the magnetar SGR 1806-20 saturated nearly every gamma-ray detector that saw it. We looked for telescopes that were observing other targets at that moment. Chandra HRC-I observation 5926 was pointed at the galaxy M31, with the magnetar 109.5 degrees from the boresight, so the gamma rays reached the detector through the spacecraft. The event list shows the spike, the faint precursor and the pulsating tail. During the spike the detector was live for only about 2% of a 2.05-s interval and its telemetry was saturated for about 4.5 s, so the counts do not measure the flare's brightness. The spike is the densest 20-ms window of all 1,774,591 events, found without a predicted time. The precursor gives 131 counts in the window published by RHESSI, against 62.7 expected; none of 569,480 overlapping control windows (27,119 non-overlapping; maximum 102) reaches 131. A blind period search of the tail finds a period near 7.56 s, the star's spin (statistic 298; at most 47.5 in 92 control segments). The HRC's first response comes 1.8 to 2.5 ms after RHESSI's rise start as read by eye from a published figure (1.5 to 2.2 ms before RHESSI's quoted onset, which is given only to 10 ms); it is a detector response, not an independent onset time. The HRC precursor appears to begin about 0.13 s after RHESSI's published window opens (flat-top fit; not compared with RHESSI's light curve). This adds no flare physics beyond RHESSI, INTEGRAL, Geotail and other gamma-ray detectors. XMM-Newton's main cameras also recorded the flare (published by Marelli et al. 2021); its radiation monitor and grating spectrometers did too, which appears unreported. We found no earlier report of the Chandra recording in ADS full text (21 November 2026) or arXiv abstracts (7 December 2026); instrument memos were not searched. AI agents (Claude Code) did the analysis, two adversarial checks and the writing; no person reviewed it. No XMM-Newton (ESA) data are shipped.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.HE"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    }
+  ],
+  "keywords": [
+    "SGR 1806-20",
+    "magnetar giant flare",
+    "2004 December 27",
+    "Chandra HRC-I",
+    "ObsID 5926",
+    "serendipitous detection",
+    "background events",
+    "precursor",
+    "pulsating tail",
+    "7.56-s spin period",
+    "RHESSI",
+    "XMM-Newton radiation monitor",
+    "XMM-Newton RGS",
+    "archival data",
+    "instrument timing",
+    "adversarial check"
+  ],
+  "display": [
+    {
+      "path": "files/fig1_hrc5926_giant_flare.png",
+      "caption": "Chandra HRC-I observation 5926 around the 2004 December 27 giant flare of SGR 1806-20. Times are from t_ref = 21:30:26.6194 UTC at Chandra: RHESSI's published onset (21:30:26.64, measured at RHESSI) treated as geocentric, plus Chandra's light-travel offset; t_ref omits RHESSI's own offset and is 13.64 ms earlier than RHESSI's onset fully propagated to Chandra. (a) Events per 10 s: the spike bin, limited by the telemetry rate, and the tail that fades by 400 to 500 s; the dashed line is the mean background. (b) Events per 0.1 s about 143 s before the spike; the shaded band is RHESSI's published precursor window, which holds 131 counts against 62.7 expected; the dashed line is the background. (c) Events from +5 to +300 s folded at the spin period of 7.5565 s, shown twice. (d) Cumulative event tags in milliseconds: four background tags, then a dense run from t_ref +11.41 ms; the orange lines are RHESSI's rise start read from a published figure (+9.64 ms) and RHESSI's quoted onset (+13.64 ms), both propagated to Chandra. The HRC recorded the gamma rays through its shielding; the source was 109.5 degrees off-axis."
+    }
+  ],
+  "citations": [
+    {
+      "target": "doi:10.3847/1538-4357/abcfbc",
+      "reason": "Marelli et al. 2021 (ApJ 908, 37): published the XMM-Newton EPIC pn and MOS recording of this flare in observation 0210270201; this record does not claim it, and adds only the radiation monitor and RGS channels."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ac5403",
+      "reason": "Gastaldello et al. 2022 (arXiv:2202.05286), by the group that published the EPIC recording: studies the XMM-Newton background with the EPIC radiation monitor and a Chandra background proxy. Its abstract does not mention the flare; its full text was not read for this record."
+    },
+    {
+      "target": "doi:10.1086/516732",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Boggs et al. 2007 (RHESSI): the precursor window used as the fixed test window, and the rise time read from its Figure 5 for the timing comparison."
+    },
+    {
+      "target": "doi:10.1086/430669",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Mereghetti et al. 2005 (INTEGRAL SPI-ACS): pulse phase of the tail, compared with the HRC profile."
+    },
+    {
+      "target": "doi:10.1038/nature03498",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaensler et al. 2005: radio counterpart position of SGR 1806-20, used for the geometry."
+    },
+    {
+      "target": "doi:10.1038/nature03519",
+      "reason": "Hurley et al. 2005: RHESSI and other recordings of the flare; prior measurements that this record does not improve on."
+    },
+    {
+      "target": "doi:10.1038/nature03573",
+      "reason": "Terasawa et al. 2005: Geotail measurement of the first 600 ms of the flare."
+    },
+    {
+      "target": "doi:10.1038/nature03525",
+      "reason": "Palmer et al. 2005: Swift BAT, an imaging instrument, recorded the spike, precursor and tail, so this is not the first imaging-detector record."
+    },
+    {
+      "target": "doi:10.1086/432615",
+      "reason": "Israel et al. 2005: RXTE recording of the flare tail."
+    },
+    {
+      "target": "doi:10.1086/500735",
+      "reason": "Watts and Strohmayer 2006: RHESSI oscillations in the flare tail."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201321165",
+      "reason": "Hofmann et al. 2013: used ObsID 5926 for HRC-I variability in M31 without mentioning the flare; its high-background filtering may have removed it."
+    },
+    {
+      "target": "https://arxiv.org/abs/2404.07432",
+      "reason": "Zhang et al. 2024: used ObsID 5926 for periodic sources in M31 without mentioning the flare."
+    },
+    {
+      "target": "https://arxiv.org/abs/2509.03763",
+      "reason": "AXIS feasibility study: serendipitous detection of a giant-flare spike by an X-ray imager called possible but unlikely; context, not prior art."
+    },
+    {
+      "target": "doi:10.1086/431951",
+      "reason": "Rea et al. 2005: Chandra pointing at SGR 1806-20 after the flare; a pointed observation, not this recording."
+    },
+    {
+      "target": "https://heasarc.gsfc.nasa.gov/FTP/chandra/data/byobsid/6/5926/",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Chandra HRC-I ObsID 5926 event list, dead-time file, mission time line and orbit file (HEASARC mirror of the Chandra Data Archive)."
+    },
+    {
+      "target": "https://heasarc.gsfc.nasa.gov/FTP/xmm/data/rev0/0210270201/",
+      "relations": [
+        "uses"
+      ],
+      "reason": "XMM-Newton observation 0210270201 (ESA data, HEASARC mirror): radiation monitor, RGS and EPIC files; single values quoted in prose only."
+    },
+    {
+      "target": "https://hesperia.gsfc.nasa.gov/hessidata/metadata/catalog/",
+      "relations": [
+        "uses"
+      ],
+      "reason": "RHESSI observing summary of 2004-12-27, used for RHESSI's orbit position."
+    },
+    {
+      "target": "https://ssd.jpl.nasa.gov/",
+      "relations": [
+        "uses"
+      ],
+      "reason": "JPL Horizons state vector of XMM-Newton, used for its light-travel offset."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: XMM-Newton data are ESA data under ESA's terms, outside the CC BY 4.0 grant of this record; no XMM-Newton data are shipped here."
+    },
+    {
+      "target": "sci:sha256:831d3e22f68437ff0962610d52aa8efe3759fbeaec272ecb6db9bbed5321c7b1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The project's record on GRB 221009A (the BOAT) in JWST, TESS and Chandra data, which holds the Chandra ACIS ObsID 24366 positive control of the same tool."
+    }
+  ]
+}
