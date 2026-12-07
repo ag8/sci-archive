@@ -1,0 +1,233 @@
+{
+  "title": "No compiled public FRB or magnetar burst fell in an open SPHEREx exposure, Apr 2025 to Oct 2026 (0 seen, 0.11 expected); SPHEREx saw no source at FRB 20240114A 37 s after a 156-burst FAST session",
+  "abstract": "We searched public images of NASA's SPHEREx near-infrared all-sky survey (0.75 to 5 micrometres) at the times and positions of fast radio bursts (FRBs) and magnetar bursts, from 24 April 2025 to 24 October 2026. We compiled 139 bursts with a public time and position from TNS, GCN, ATels and Fermi GBM; the list is incomplete. None fell inside its error region in an open SPHEREx exposure, or within 300 s of one, except a sliver (probability 1e-4 to 4e-4) of one 24-degree GBM region. Without the GBM rows, which repeat the magnetar bursts, a geometric model expects 0.11 in an open exposure and 0.32 within 300 s, so a null is expected. The closest case: SPHEREx began an exposure of the repeating FRB 20240114A 37 s after a FAST session with 156 bursts in 20 minutes ended, and 63 s after the last bright catalogued burst. No source was seen; 3-sigma limits over four exposures (37 to 540 s after the session) are 72 to 79 microjansky at 0.83 to 0.89 micrometres and 52 to 99 microjansky at 2.7 to 3.0 micrometres (two photometry methods). An asteroid test shows that SPHEREx header times are UTC, not TAI or TT, so the gap is real. Eight FRBs with point positions (precision partly assumed) give deepest limits of 52 to 129 microjansky within 10 days. These are measurement limits; the detection rule, fixed from control positions and time-shifted target epochs before the target statistics were computed, was much less sensitive. The burst sample is the limit: TNS had no CHIME/FRB burst after August 2025 when fetched. CHIME's real-time alerts are broadcast publicly but were not obtained here and no archive was found; they should hold about 1.2 coincidences (95% range 0.5 to 2.2). A separate AI check confirmed the null and the timing and corrected three statements. AI agents (Claude Code) did the analysis, the check and the writing; no person reviewed it. Only identifiers and our own computed values are shipped; TNS, GCN, ATel, journal and Gaia data stay with their providers.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "510106"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.HE"
+    }
+  ],
+  "keywords": [
+    "SPHEREx",
+    "fast radio bursts",
+    "magnetar bursts",
+    "FRB 20240114A",
+    "near-infrared counterparts",
+    "upper limits",
+    "null result",
+    "chance coincidence",
+    "CHIME/FRB",
+    "FAST",
+    "SPHEREx timing",
+    "forced photometry"
+  ],
+  "display": [
+    {
+      "path": "files/fig_frb20240114a.png",
+      "caption": "FRB 20240114A on 8 May 2025. Top: the FAST session (grey; 156 bursts in 20 min, from the session log of Zhou et al. 2026) and the four SPHEREx exposures of the position (blue), in minutes from the logged session end at 23:51:00 UTC. The dotted line marks +300 s. Bottom: flux at the position above its reference level in every usable SPHEREx file of the 10 days after the session, from the PSF fit with nearby stars modelled, against hours after the session end (log scale). Blue: 0.75-2.4 micrometre detectors (D1-D3); orange: 2.4-5 micrometre detectors (D4-D6). Error bars are 1 sigma. No epoch is significant. Not drawn: the last S/N >= 20 FAST burst, which the check found 63 s before the first exposure opened."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:af7bba5062929c8fa0a6f42a161dd15c00c047ac3cd1aa6fa39399e4c6032a19",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The same project's SPHEREx afterglow record. The PSF photometry here is the fit of that record's exploratory PSF census; its statement that SPHEREx header times are UTC to about 2 s rests on the asteroid test reported here."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Publishing hub licence notice: provider terms for Gaia, GCN Circulars and journal catalogues, which are used here but not shipped."
+    },
+    {
+      "target": "https://irsa.ipac.caltech.edu/Missions/spherex.html",
+      "relations": [
+        "uses"
+      ],
+      "reason": "SPHEREx level-2 images and exposure tables at IRSA, the data searched; it also hosts the SPHEREx Explanatory Supplement v2.1 (2026-11-10, SSDC-DP-017), the source of the 6x(1-x) slope kernel, TRANSIENT flag and saturation facts used here."
+    },
+    {
+      "target": "https://www.wis-tns.org/search?&at_type%5B%5D=5&public=all&include_frb=1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "TNS public FRB reports: 73 FRB reports fetched, 70 used (identifiers only shipped)."
+    },
+    {
+      "target": "https://gcn.nasa.gov/circulars/39216",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Confirms that CHIME/FRB times on TNS are topocentric UTC at 400 MHz."
+    },
+    {
+      "target": "https://gcn.nasa.gov/circulars/41395",
+      "reason": "GRB 250815A, a magnetar-like burst added by the check."
+    },
+    {
+      "target": "https://gcn.nasa.gov/circulars/42185",
+      "reason": "GRB 251009A, a magnetar-like burst added by the check (with GCN 42179)."
+    },
+    {
+      "target": "https://gcn.nasa.gov/circulars/40398",
+      "reason": "GRB 250505B, a magnetar-like burst added by the check."
+    },
+    {
+      "target": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap",
+      "relations": [
+        "uses"
+      ],
+      "reason": "HEASARC TAP, table fermigtrig (Fermi GBM triggers): the 22 SGR-classified triggers and their error radii."
+    },
+    {
+      "target": "doi:10.1007/s11433-025-2866-2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Zhou et al. 2026: FAST session log of FRB 20240114A, including the 156-burst session of 2025-05-08."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/ae632f",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Wang et al. 2026: FAST polarization catalogue of FRB 20240114A; burst arrival times used by the check."
+    },
+    {
+      "target": "doi:10.1088/0067-0049/212/1/6",
+      "relations": [
+        "uses"
+      ],
+      "reason": "McGill magnetar catalogue (Olausen & Kaspi 2014), used by the check."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2410.22468",
+      "relations": [
+        "uses"
+      ],
+      "reason": "frb-voe: CHIME/FRB real-time alerts are broadcast publicly; their detection rate is used for the projection."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2611.25348",
+      "reason": "FAST burst-cluster catalogue of FRB 20240114A: bursts of this source come in clusters."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2602.07129",
+      "reason": "Earlier SPHEREx transient work (FU Ori outbursts and novae)."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2607.02809",
+      "reason": "Earlier use of SPHEREx transient flags (South Atlantic Anomaly)."
+    },
+    {
+      "target": "doi:10.3847/2041-8213/abb3c5",
+      "reason": "Palomar Gattini-IR limits on NIR flashes from SGR 1935+2154, compared here."
+    },
+    {
+      "target": "doi:10.1093/mnras/stx2153",
+      "reason": "Optical flash limits on FRB 121102 (Hardy et al. 2017), compared here."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2311.09316",
+      "reason": "Optical flash limits on FRB 20180916B (Kilpatrick et al.), compared here."
+    },
+    {
+      "target": "doi:10.48550/arXiv.1412.4872",
+      "reason": "SPHEREx mission description (Dore et al. 2014)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia DR3, neighbour stars in the PSF fits (not shipped)."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/ab7f2a",
+      "relations": [
+        "uses"
+      ],
+      "reason": "CatWISE2020, neighbour stars in the PSF fits."
+    },
+    {
+      "target": "https://ssd.jpl.nasa.gov/horizons/",
+      "relations": [
+        "uses"
+      ],
+      "reason": "JPL Horizons ephemeris of asteroid (162882) for the timing test."
+    },
+    {
+      "target": "https://gcn.nasa.gov/circulars/42179",
+      "reason": "GRB 251009A, a magnetar-like burst added by the check (with GCN 42185)."
+    },
+    {
+      "target": "https://gcn.nasa.gov/circulars/43334",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Three CHIME bursts of the repeater FRB 20251229A in the burst list (with GCN 43431)."
+    },
+    {
+      "target": "https://gcn.nasa.gov/circulars/43431",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Three CHIME bursts of the repeater FRB 20251229A in the burst list (with GCN 43334)."
+    },
+    {
+      "target": "https://gcn.nasa.gov/circulars/44450",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Time of the 2026-05-02 burst of 1E 1841-045 in the burst list."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2510.11352",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Snelders et al. 2025: two Nancay bursts of FRB 20121102A on 2025-08-13 in the burst list."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2307.05839",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Sand et al. 2023: activity period and phase zero of FRB 20180916B, used for its active window."
+    },
+    {
+      "target": "doi:10.1142/S2251171716500070",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Zemcov et al. 2016: unweighted up-the-ramp slope fit, the source of the 6x(1-x) time weighting used for fluence limits."
+    },
+    {
+      "target": "doi:10.1093/mnras/stag1957",
+      "reason": "Ould-Boukattine et al. 2026: HyperFlash and ECLAT burst rate of FRB 20240114A, used for the expected number of bright bursts after the FAST session."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ab2c6e",
+      "reason": "Tingay & Yang 2019: TESS full-frame images at FRB 181228, earlier use of routine survey images that covered an FRB."
+    },
+    {
+      "target": "doi:10.3847/2041-8213/ab94a5",
+      "reason": "Andreoni et al. 2020: serendipitous ZTF observations of FRB 180916.J0158+65, earlier use of routine survey images."
+    },
+    {
+      "target": "doi:10.3847/2041-8213/acae98",
+      "reason": "Hiramatsu et al. 2023: optical limits for 15 well-localised FRBs, including serendipitous archival survey observations."
+    }
+  ]
+}
