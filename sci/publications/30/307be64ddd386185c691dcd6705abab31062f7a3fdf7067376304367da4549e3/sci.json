@@ -1,0 +1,171 @@
+{
+ "title": "Trigger-frame and early optical counterparts of gamma-ray bursts and fast X-ray transients in archival TESS 200-s full-frame images",
+ "abstract": "DRAFT, not submitted; authorship TBD. We searched public TESS 200-second full-frame images for optical light at the moments of gamma-ray bursts (GRBs) and Einstein Probe fast X-ray transients. A targeted census covered all 55 catalogued events (Sectors 58-110, Oct 2022-Nov 2026) that fell on a TESS detector with data at the trigger time, including 10 positive controls; a blind search covered the coarse error regions of 113 poorly localised bursts (23,803 deg^2 effective), calibrated against 64 fake triggers. Every magnitude was re-measured on one photometric scale tied to catalogued TESS-band stars; an independent AI-agent re-implementation reproduced it. In the census, light appears in the 200-s frame containing the trigger for 9 of 43 events at >=5 sigma and marginally for a tenth, spanning T = 12.8-17.4; six have no prior TESS publication, including GRB 251002A (z = 2.18) and GRB 250725A (z = 5.26). The blind search yields probable counterparts of GRB 230309A (inside its IPN box) and GRB 261026B (also in a public ZTF alert), candidates for GRB 250606A and 230524.357, and a tentative GRB 260316B; as a population these are not a significant excess over the null. We find no optical flash shorter than 2 s in any 20-s data (rate < 3.6e-3 per deg^2 per day above 3,510 Jy ms) and no counterpart to FRB 20220912A (T > 19.55 stacked, for emission >~4 s). A 200-s frame cannot show whether this light is prompt emission or a very early afterglow, and no detection demonstrates gamma-ray-tracking optical emission. Caveats, stated plainly: the key new counterparts rest on TESS-only positions; verification was by internal AI-agent skeptics and red teams, not external referees; our GRB 241030A trigger-frame value disagrees with a published limit, and GRB 241104A is in tension with a MASTER limit; third-party catalogue values (Gaia, VSX, SIMBAD, VizieR) are not redistributed here -- re-fetch scripts and queries are provided instead.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.HE"
+  }
+ ],
+ "keywords": [
+  "gamma-ray bursts",
+  "fast X-ray transients",
+  "optical counterparts",
+  "TESS",
+  "full-frame images",
+  "Einstein Probe",
+  "Fermi GBM",
+  "time-domain astronomy",
+  "forced photometry",
+  "prompt optical emission",
+  "fast radio bursts",
+  "blind search",
+  "DRAFT"
+ ],
+ "display": [
+  {
+   "path": "files/figs/fig2_triggerframe_lightcurves.png",
+   "caption": "Light in the frame containing T0. Flux density per 200-s frame on the uniform scale of § 2.3 (F_ν = 2583 Jy × 10^−0.4T^; files/data/deepuniform/lc/), so all panels share one scale. Filled blue points are ≥ 3σ (GRB 260614B: 3.8σ, marginal); every GRB 250725A frame carries quality flag 128 and is kept; EP260518a lies in strong stray light, and in the frames nearest T0 the stray-light zero-point term (Appendix B) makes its points and those of GRB 260614B about 6% and 2% too high. GRB 241030A uses a symmetric-log axis to show the trigger frame under the bright afterglow. DRAFT."
+  },
+  {
+   "path": "files/figs/fig1_widefield_lightcurves.png",
+   "caption": "Blind-search sources (group A of Table 1). Flux density per 200-s calibrated FFI on the uniform scale of § 2.3 (F_ν = 2583 Jy × 10^−0.4T^; files/data/deepuniform/lc/), forced at the TESS position. Filled blue points are ≥ 3σ; open grey points are not. The shaded band is the frame containing T0; the dashed line is T0. GRB 230309A and 261026B are probable counterparts, GRB 250606A and 230524.357 candidates and GRB 260316B tentative. Bottom right: GRB 240207A, independently reported as AT 2024aikd by N. Rotundo. DRAFT."
+  },
+  {
+   "path": "files/figs/fig4_trigT_vs_fluence.png",
+   "caption": "TESS 200-s trigger-frame mean (CRM-trimmed, not corrected; uniform star-tied scale of § 2.3) against gamma-ray fluence. Blue: census trigger-frame detections at ≥ 5σ (open circle: GRB 260614B, 3.8σ); open triangles: census 3σ limits (events with a catalogued fluence; circle-wide limits for the events without an arcsecond position); orange: blind-search sources in the frame containing T0 (probable, candidate and tentative counterparts). Fluence bands are heterogeneous (GBM, Konus-Wind, BAT, ECLAIRs), so the x-axis is only roughly comparable. DRAFT."
+  }
+ ],
+ "citations": [
+  {
+   "target": "doi:10.1117/1.JATIS.1.1.014003",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Ricker et al. 2015: the TESS mission, whose 200-s full-frame images are the sole bulk input and the basis of every detection here."
+  },
+  {
+   "target": "https://ui.adsabs.harvard.edu/abs/2019AJ....158..138S",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Stassun et al. 2019, the TESS Input Catalog v8.2: the TESS-band (Tmag) calibration stars that fix the photometric scale. The Gaia-derived colour columns of these stars are not redistributed in this bundle; they are re-fetchable from VizieR IV/39/tic82 with the shipped uniform_phot.py."
+  },
+  {
+   "target": "https://ui.adsabs.harvard.edu/abs/2020AJ....160...21B",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Bohlin et al. 2020, CALSPEC: the spectrophotometric standards used to test the photometric scale against synthetic TESS magnitudes (Appendix B)."
+  },
+  {
+   "target": "https://ui.adsabs.harvard.edu/abs/2011ApJ...737..103S",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Schlafly & Finkbeiner 2011: the Galactic reddening used for extinction corrections (via the IRSA Dust service)."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202243940",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Gaia Collaboration (Vallenari et al.) 2023, Gaia DR3: calibration-star colours (BP-RP) for the zero-point tie and neighbour magnitudes/colours used in candidate vetting. Those restricted catalogue values are not redistributed here; only identifiers and re-fetch scripts are shipped."
+  },
+  {
+   "target": "https://arxiv.org/abs/2102.11295",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Smith et al. 2021: prior TESS search for GRB optical counterparts; context and method comparison."
+  },
+  {
+   "target": "https://arxiv.org/abs/2303.07319",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Fausnaugh et al. 2023: TESS detection of GRB 230307A; prior TESS-GRB work compared here."
+  },
+  {
+   "target": "https://arxiv.org/abs/2308.05148",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Jayaraman et al. 2024 (J24): prior TESS-GRB prompt-optical catalogue; our census overlaps and extends it."
+  },
+  {
+   "target": "https://arxiv.org/abs/2507.06285",
+   "relations": [
+    "challenges"
+   ],
+   "reason": "Jayaraman et al. 2025 (J25): our trigger-frame detection of GRB 241030A (T = 16.08 on the nominal zero point, 12 sigma) disagrees with the value tabulated there ('> 17.5'); Swift/UVOT had already detected optical emission inside this frame."
+  },
+  {
+   "target": "https://arxiv.org/abs/2501.04906",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Wang et al. 2025: Swift/UVOT optical emission for GRB 241030A inside the TESS trigger frame, supporting our in-frame detection against the published '> 17.5'."
+  },
+  {
+   "target": "https://arxiv.org/abs/2502.16905",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Roxburgh et al. 2025 (TESSELLATE): TESS transient-search framework; context for the blind search and false-alarm calibration."
+  },
+  {
+   "target": "https://arxiv.org/abs/2608.17242",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Ridden-Harper et al. 2026: recent TESS transient work; context."
+  },
+  {
+   "target": "https://www.wis-tns.org/object/2024aikd",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Rotundo 2026, TNS Discovery Report 2026-4264 (AT 2024aikd): the independent prior report of GRB 240207A, noted in our novelty statement."
+  },
+  {
+   "target": "https://dentalfloss1.github.io/tess-fermi-results/",
+   "relations": [
+    "challenges"
+   ],
+   "reason": "An automated public 'Fermi-TESS GRBs' candidate listing (accessed 2026-11-20 and 2026-11-26): several of our detections already appear there uninterpreted, which bears on the novelty of individual events; we state each event's novelty explicitly."
+  },
+  {
+   "target": "https://ui.adsabs.harvard.edu/abs/1999Natur.398..400A",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Akerlof et al. 1999 (ROTSE, GRB 990123): the original prompt optical flash of a GRB; scientific context for trigger-frame optical emission."
+  },
+  {
+   "target": "sci:sha256:0453600ac881792489ba67cd3ac278cba5348151da99db13e5b9ed9bf055fa71",
+   "relations": [
+    "uses"
+   ],
+   "reason": "This project's separately published TESS GRB/FXT trigger-frame census. The 55-event targeted sample of SS2-4 is that census; this paper re-measures every event on one photometric scale, adds a blind search of 113 poorly-localised bursts, and re-presents the catalogue. Shared event counts agree; the new content here is the uniform photometry, the blind search (probable counterparts GRB 230309A and 261026B), and the paper framing (see 'Relation to published SCI records')."
+  },
+  {
+   "target": "sci:sha256:49d7356e87581a998cfa85380c21f252088fe88b7252cebb5242a099802e41d0",
+   "relations": [
+    "uses"
+   ],
+   "reason": "This project's separately published record of sub-2-s optical-flash limits from all TESS 20-s target data. The SS5 flash non-detection and its 90% rate limit (3.6e-3 per deg^2 per day) are reported from that record; the survey code is not re-shipped in this bundle."
+  },
+  {
+   "target": "sci:sha256:ea55a1df5a9ee93fb8006e4433309515af2a2e1eebdc26b741d0d0849facb0b3",
+   "relations": [
+    "uses"
+   ],
+   "reason": "This project's separately published record of optical limits on fast radio bursts in archival TESS data. The SS5 FRB 20220912A non-detection (stacked limit T > 19.55 per burst frame) is reported from that record; the search code is not re-shipped in this bundle."
+  }
+ ]
+}
