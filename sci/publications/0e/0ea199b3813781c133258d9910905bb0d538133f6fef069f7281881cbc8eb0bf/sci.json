@@ -1,0 +1,171 @@
+{
+  "title": "Calibrated eclipse ephemerides for 489 of 495 clocks of 250 TESS 2+2 quadruple candidates at four epochs, 2015.0-2019.5: 68 % half-widths < 0.1 duration for both clocks at 2016.5 in 146 of 245 systems",
+  "abstract": "We publish a licence-cleaned copy of the eclipse ephemerides that our project froze as inputs of its pre-registered Gaia DR4 test (de487d9a): 495 eclipse clocks in the 250 candidate 2+2 quadruple stars of the TESS catalogues of Kostov et al. (K22, K24, K25). For each system, one Gaussian-process model of the eclipse-time shifts of both binaries was fitted to TESS eclipse times, ASAS-SN and ZTF season anchors and Gaia DR3 anchors. Errors follow a calibrated Student-t law with 1.99 degrees of freedom (no finite variance): the 95.45 % half-width is 3.44 times the 68.27 % one. 489 clocks have a model; 6 have no timing data. At 2016.5, both clocks of 146 of 245 two-clock systems have 68 % half-widths below 0.1 eclipse duration (117 at all four epochs, 2015.0-2019.5); 126 have both 95.45 % half-widths below 0.25 duration at 2016.5. In 83 of the 146, at least one clock has no data before TESS, so its 2016.5 value is an extrapolation. About a third of held-out pre-TESS and Gaia DR3 eclipse times (a fifth of all season-block hold-outs) miss by more than 0.1 duration. Held-out Gaia DR3 times fall inside the nominal 68.27/95.45/99.73 % intervals 70.9/95.1/99.0 % of the time (n = 103). This is a consistency check, not an independent test: those anchors are in the calibration set, the Gaia error factor was fitted with them, and their coverage was seen at every calibration iteration. Without any Gaia anchor or Gaia factor in the calibration: 65.0/92.2/98.1 %. The injection test was used to set the error scale, so it is not evidence for the calibration. The model had no adversarial review; the outer-orbit table is excluded; the frozen DR4 eclipse predictions are untested. No Gaia archive or catalogue value is shipped. AI agents (Claude Code) did the work; no person reviewed it.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    }
+  ],
+  "keywords": [
+    "eclipse timing",
+    "ephemerides",
+    "eclipsing binaries",
+    "2+2 quadruple stars",
+    "TESS",
+    "Gaussian process",
+    "uncertainty calibration",
+    "Gaia DR4",
+    "ASAS-SN",
+    "ZTF"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The pre-registration whose manifest froze this ephemeris table, its calibration and the model code by sha256 (checked in files/input_provenance.csv); it also already holds GP eclipse-event predictions for 8 of these systems (files/v1.6/addendum_A1/ephem_A1_events.csv)."
+    },
+    {
+      "target": "sci:sha256:699bbb2270be50ca7903e2e3348fc223c2e147bce424bb3de84b2ac2262a0755",
+      "reason": "Correction 1 to the pre-registration de487d9a (its novelty statements); cited so that readers of de487d9a's frozen inputs also find the correction."
+    },
+    {
+      "target": "sci:sha256:8338056e033326783b39e5087a1039a0154f1f37807c24887ecbd22799ee2217",
+      "reason": "The project's interim status note of the DR4 test, an earlier output of the frozen pipeline that reads its eclipse states from these ephemerides."
+    },
+    {
+      "target": "sci:sha256:63d506861c806860868d35ad342e54c5a67ec5a6a066116502734b6365672ed2",
+      "reason": "The project's first-version result record of the DR4 test, an earlier output of the same frozen pipeline."
+    },
+    {
+      "target": "sci:sha256:a45851cd7644d23c421f7d77a2ad25339a36277c64c6546415e1046362127682",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The full-list DR4 result that used these ephemerides; its 5 NO-DATA targets ('no ephemeris') are the 5 single-clock systems of this table."
+    },
+    {
+      "target": "sci:sha256:d93e33c0c2844b97d5ea7ad644cb22cab0570fdb7b2a40d3ec450ac3827d4e3d",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The addendum to the full-list DR4 result (registered A1 and H8 outcomes and exploratory checks), which rests on the same ephemerides."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms, outside the CC BY 4.0 grant of this record. This record ships DR3 source identifiers and the project's own derived values only."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016), cited as ESA asks for the Gaia DR3 epoch photometry behind the Gaia anchors."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023), cited as ESA asks for Gaia DR3 data."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/ac5458",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Kostov et al. 2022 (K22): source of 97 of the 250 target systems and of the starting ephemerides."
+    },
+    {
+      "target": "doi:10.1093/mnras/stad2947",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Kostov et al. 2024 (K24): source of 101 of the target systems and of the starting ephemerides; its tables were taken from VizieR J/MNRAS/527/3995 (CfA mirror)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2510.27470",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Kostov et al. 2025 (K25): source of 52 of the target systems and of the starting ephemerides; its eclipse times were used to check the project's TESS times."
+    },
+    {
+      "target": "doi:10.26093/cds/vizier",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The VizieR catalogue access tool (CDS, Strasbourg; used through its CfA mirror), source of the K24 tables."
+    },
+    {
+      "target": "doi:10.1088/1538-3873/aaecbe",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ZTF system paper (Bellm et al. 2019), for the ZTF DR23 light curves behind 1125 ZTF anchors."
+    },
+    {
+      "target": "doi:10.1088/1538-3873/aae8ac",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ZTF data-processing paper (Masci et al. 2019), for the ZTF DR23 light curves."
+    },
+    {
+      "target": "doi:10.1088/0004-637X/788/1/48",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ASAS-SN (Shappee et al. 2014), for the Sky Patrol light curves behind 1607 ASAS-SN anchors."
+    },
+    {
+      "target": "doi:10.1088/1538-3873/aa80d9",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ASAS-SN light curve server (Kochanek et al. 2017)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2304.03791",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ASAS-SN Sky Patrol V2.0 (Hart et al. 2023), the service the ASAS-SN light curves came from."
+    },
+    {
+      "target": "doi:10.1093/mnras/stag417",
+      "reason": "Kolar et al. 2026, published outer orbits for K22-TGV-1 and K22-TGV-3 (Section 7)"
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243723",
+      "reason": "Zasche et al. 2022 (arXiv:2205.03934), a catalogue of TESS multiply eclipsing candidates, not an outer-orbit study: related timing work (Section 7)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202346848",
+      "reason": "Zasche et al. 2023 (arXiv:2306.10849), outer orbits of seven 2+2 systems from eclipse timing; the project's files list its orbit for K22-TGV-64."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202554792",
+      "reason": "Zasche et al. 2025 (arXiv:2608.22935), six 2+2 systems with outer orbits from TESS and survey eclipse timing: related work (Section 7)."
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig_precision_coverage.png",
+      "caption": "Left: for the 245 two-clock systems, the cumulative number whose worse clock has a timing half-width at 2016.5 below a given fraction of the eclipse duration, for the 68.27 % (blue) and 95.45 % (orange) intervals; 146 systems reach 68.27 % < 0.1 duration and 126 reach 95.45 % < 0.25 duration. These are predicted half-widths; 83 of the 146 systems have a clock with no data before TESS. Right: fraction of held-out eclipse times inside the calibrated nominal 68.27, 95.45 and 99.73 % intervals (dashed lines) for the calibration set V2, the pre-TESS hold-out V3, the Gaia DR3 hold-out V1 (frozen, and re-checked here without Gaia in the calibration), and the simulated injection test, on which the error scale was set, so it is not evidence for the calibration (the figure label says 'passes by construction'). All real-data rows overlap the calibration set V2; only the fifth row uses no Gaia-fitted quantity, and V1 has 103 anchors in 72 systems."
+    }
+  ]
+}
