@@ -1,0 +1,217 @@
+{
+  "title": "No significant optical excess in TESS images during 812 bursts of FRB 20220912A: 3-sigma T > 19.43 averaged over 200-s burst frames, for emission of about 4 s or longer; 63.9-h Parkes x TESS census",
+  "abstract": "TESS full-frame images (FFIs) were taken every 200 s while the hyperactive repeating fast radio burst source FRB 20220912A was bursting in October 2022 (TESS Sector 57). Of 821 unique catalogued radio bursts, 812 fall inside 250 good FFIs. At the EVN position there is no significant optical excess. The inverse-variance mean excess per burst frame is 0.86 +- 0.34 e/s (z 2.5 nominal, 1.85 on the empirical error scale), with empirical p-values of 0.006 to 0.04 that do not survive about 12 trials. Without one artefact frame (a post-hoc cut) it is z 3.2 nominal, 2.4 empirical, largest in frames of the Nancay sessions. It is not a detection. The stacked 3-sigma limit per burst frame is T > 19.553 (nuL_nu < 2.32e42 erg/s), or T > 19.437 without the artefact frame. Onboard cosmic-ray mitigation removes any flash confined to one 2-s read, so millisecond flashes are not constrained; the limits apply to emission lasting about 4 s or more, and longer emission is diluted. A constant optical-to-radio spectral-fluence-ratio model gives eta < 0.1042 for a 4-s flash (0.1096 without the artefact frame), good only to a factor of a few because ten single-dish bursts carry 90% of its weight. Deeper simultaneous limits on this source exist (Hiramatsu et al. 2023); survey-image limits on repeaters exist too (ZTF 2020, TESS 2022). Separately, the public Parkes archive index shows 63.9 h of search-mode time on known repeaters, magnetars and one long-period transient during recorded TESS FFI exposures: 49.0 h public and 14.9 h counted only from index entries of embargoed files, which were not used. It is a coverage inventory; only about 8 h was searched in radio. One published Parkes burst of FRB 20180301A falls in a TESS 600-s frame with no excess (T > 17.24, idealised PSF; about 16.7 to 17.0 with PSF wings; burst time checked against the paper's table). AI agents (Claude Code) did the analysis, checks and writing; no person reviewed it. Only identifiers and our own derived values are shipped; per-burst frame assignments only for burst catalogues under CC BY 4.0 or MIT.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "510106"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.HE"
+    }
+  ],
+  "keywords": [
+    "fast radio bursts",
+    "FRB 20220912A",
+    "FRB 20180301A",
+    "TESS",
+    "full-frame images",
+    "optical counterparts",
+    "upper limits",
+    "stacking",
+    "fluence ratio",
+    "Parkes",
+    "Murriyang",
+    "archival coverage",
+    "cosmic-ray mitigation"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Publishing hub licence notice: provider terms for Gaia (via the TIC), JPL and AAS journals; third-party burst tables, the TIC and the Parkes archive index are used but not shipped."
+    },
+    {
+      "target": "https://archive.stsci.edu/missions-and-data/tess",
+      "relations": [
+        "uses"
+      ],
+      "reason": "TESS calibrated full-frame images of Sector 57 (camera 2 CCD 2) and Sector 33 (camera 1 CCD 1) at MAST, the data measured."
+    },
+    {
+      "target": "doi:10.3847/2041-8213/ac82e6",
+      "reason": "Prior art: Tingay 2022 (ApJL 934, L29), a search of TESS full-frame images (Sectors 18, 24 and 25; 1426-s exposures, no stacking, compared with activity windows rather than individual bursts) for an optical counterpart of the repeating FRB 20180916B, the closest method precedent."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ab2c6e",
+      "reason": "Prior art: Tingay & Yang 2019, TESS FFIs simultaneous with FRB 181228 and the loss of short transients to onboard cosmic-ray mitigation."
+    },
+    {
+      "target": "doi:10.3847/2041-8213/acae98",
+      "reason": "Prior art: Hiramatsu et al. 2023, deeper simultaneous optical limits on 13 bursts of FRB 20220912A; 5 of them fall in the TESS Sector 57 data and are among the 812 bursts here (2 matched by name, 3 by time read from their figure)."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ad6a13",
+      "reason": "Prior art: Cook et al. 2024, constant-ratio stacking of 30 FRB 20220912A bursts in X-rays."
+    },
+    {
+      "target": "doi:10.3847/2041-8213/ab94a5",
+      "reason": "Prior art: Andreoni et al. 2020, serendipitous ZTF survey limits on the repeater FRB 180916.J0158+65 without scheduled radio observations, with an optical-to-radio fluence ratio eta <~ 200."
+    },
+    {
+      "target": "sci:sha256:fa6bb440ccb88076ca5ff6565c48cce710a440485f7ffd3fd55e9d8996b4adb1",
+      "reason": "Related record of the same project: SPHEREx at FRB and magnetar burst times."
+    },
+    {
+      "target": "sci:sha256:49d7356e87581a998cfa85380c21f252088fe88b7252cebb5242a099802e41d0",
+      "reason": "Related record of the same project: TESS 20-s single-read flash survey; it leaves FRB limits from FFIs to this record."
+    },
+    {
+      "target": "sci:sha256:d6d6d9349da9588cd414c9d366d5fe3843541746fa6b7d1736e426e47f32967c",
+      "reason": "Related record of the same project: GALEX millisecond UV flashes."
+    },
+    {
+      "target": "https://arxiv.org/abs/2312.14490",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Hewitt et al. 2024: EVN position of FRB 20220912A used for the photometry."
+    },
+    {
+      "target": "doi:10.1093/mnras/stae2296",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Konijn et al. 2024: Nancay burst times and fluences (Zenodo 13889738, CC BY 4.0); only identifiers and our derived values (frame assignments, light-time delays, per-burst limits) shipped (no times or fluences)."
+    },
+    {
+      "target": "doi:10.57760/sciencedb.08058",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Zhang et al. 2023 FAST burst table (ScienceDB; licence MIT in its landing-page metadata, read 2026-12-07); burst identifiers and our per-burst frame assignments and limits shipped under that licence with its notice (files/NOTICE_FAST_MIT.txt); no times or fluences."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ad7a64",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Feng et al. GBT bursts of FRB 20220912A (table from the arXiv version, CC BY-NC-SA 4.0); only burst identifiers shipped, per-burst frame assignments and limits blanked (no times or fluences)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2604.09098",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Abbott et al. 2026: CHIME/Pulsar bursts of FRB 20220912A; only relabelled identifiers and our derived values shipped (no times or fluences)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2601.09399",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Second CHIME/FRB Catalog: CHIME/FRB bursts of FRB 20220912A (catalogue page states no licence, read 2026-12-07); only burst identifiers shipped, per-burst frame assignments and limits blanked (no times or fluences)."
+    },
+    {
+      "target": "doi:10.1093/mnras/staf1937",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Ould-Boukattine et al.: Stockert, Westerbork and Torun bursts (Zenodo 11261763, CC BY 4.0); only identifiers and our derived values shipped (no times or fluences). Ten of these bursts (one per frame) carry 90.5% of the fluence-ratio weight; frames with any of them carry 97%."
+    },
+    {
+      "target": "doi:10.5281/zenodo.13889738",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Zenodo reproduction package of Konijn et al. 2024 (CC BY 4.0): source of the Nancay burst rows; re-fetch pointer."
+    },
+    {
+      "target": "doi:10.5281/zenodo.11261763",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Zenodo reproduction package of Ould-Boukattine et al. (CC BY 4.0): source of the Stockert, Westerbork, Torun and (copied) ATA burst rows; re-fetch pointer."
+    },
+    {
+      "target": "https://www.chime-frb.ca/catalogs/catalog2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "CHIME/FRB Catalog 2 data release page: source of the CHIME/FRB burst rows; re-fetch pointer."
+    },
+    {
+      "target": "https://arxiv.org/abs/2312.07756",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Sheikh et al. 2024: ATA bursts; only identifiers and our derived values shipped (no times or fluences)."
+    },
+    {
+      "target": "doi:10.3847/2041-8213/acc4b6",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Ravi et al. 2023: DSA-110 bursts (times from the arXiv version, arXiv non-exclusive licence); only burst identifiers shipped, per-burst frame assignments and limits blanked (no times or fluences)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202450271",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Pelliciari et al. 2024: Northern Cross burst; only identifiers and our derived values shipped (no times or fluences)."
+    },
+    {
+      "target": "doi:10.1093/mnras/stad2969",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Kumar et al. 2023: Parkes bursts of FRB 20180301A, source of burst B05 (FRB 20201229E); its arrival time, fluence and TNS name are quoted in prose and were checked against Table 2 of the paper (arXiv v2 and journal page, read 2026-12-07)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2511.22702",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Toomey et al. 2025: the Parkes Pulsar Data Archive whose index was used for the coverage census."
+    },
+    {
+      "target": "https://arxiv.org/abs/2308.05148",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Jayaraman et al. 2024: TESS zero point of 2583 Jy at T = 0 used for flux densities."
+    },
+    {
+      "target": "https://ssd.jpl.nasa.gov/horizons/",
+      "relations": [
+        "uses"
+      ],
+      "reason": "JPL Horizons state vectors of TESS used for the light-time correction."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ac63a8",
+      "reason": "Laha et al. 2022: FAST and NICER observations of FRB 20180301A; no optical."
+    },
+    {
+      "target": "sci:sha256:0453600ac881792489ba67cd3ac278cba5348151da99db13e5b9ed9bf055fa71",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Sibling record of the project: TESS full-frame images at gamma-ray burst trigger times, the same FFI method applied to GRBs."
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig_s57_stack.png",
+      "caption": "FRB 20220912A in TESS Sector 57. (a) Distribution of the per-frame signal-to-noise ratio at the FRB position for the 250 burst frames (orange) and the 6,298 non-burst frames (blue), log scale; the one burst frame at -6.3 (tess2022292235844, an artefact with underestimated noise) is marked. (b) The stacked inverse-variance excess (in units of its nominal error) of the true burst frames against 790 time-shifted copies of the burst-frame set: all frames (solid; true z 2.53, p 0.015) and with frames of |SNR| >= 6 clipped (dashed; true z 3.23, p 0.0025; a post-hoc cut). Neither is a detection: on the random-position error scale (x1.366) the z values are 1.85 and 2.37, one-sided p about 0.39 and 0.11 after about 12 trials. The limits use that scale."
+    }
+  ]
+}
