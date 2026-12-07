@@ -1,0 +1,167 @@
+{
+  "title": "Short bursts on TV Col, ASASSN-19bh and two eRASS1 dwarf-nova candidates in a frozen-rule TESS search of 8,310 X-ray and CV sources; 0.40 completeness at 1e38 erg (TESS band) is too low for a rate",
+  "abstract": "Micronovae are short thermonuclear bursts on accreting magnetic white dwarfs. We searched un-detrended TESS full-frame-image light curves of 8,310 X-ray and cataclysmic-variable sources (28,550 target-sectors, sectors 56-110) for fast-rise, exponential-decay bursts. The detection rule was frozen at 2026-11-27 12:19:42 UTC from null and injection runs only, before any forward statistic of the real targets; the nulls include the real light curves played backwards, which shaped two of four logged pre-freeze changes. The rule detected the published IGR J17014-4306 burst, a control named in advance, but classed it unclassified; the control V515 And was missed. A separate AI checking agent re-measured events from raw pixels and confirmed these bursts as real and centred within 0.22 pixel of the target; we found none published: TV Col on 2025-11-21 and 2025-11-14, about 2e37 erg each (TESS band), neither blind because their sector-98 light curve had been viewed before the freeze; ASASSN-19bh on 2023-05-30; and two eRASS1 dwarf-nova candidates of Schwope et al. 2026 (2023-08-21, 2026-01-13), where fainter Gaia neighbours are not excluded and dwarf-nova outbursts remain possible. Among rejected events on known micronova hosts the check found a probable ASASSN-19bh burst on 2023-06-23 and a CP Pup burst on 2025-01-16, the latter also one unremarked ASAS-SN point in VSNET CV Circular 2025.01. We give no burst rate: completeness at 1e38 erg is 0.40, the rule passed only 2 of 13 published bursts in its own data, no reported burst is in the strict tier, bursts cluster, and the energy scale is uncertain by a factor of 2-4. Bruch (2025) already searched TESS light curves of 121 intermediate polars, and Mendelsohn et al. (2026) concluded micronovae recur less than once a year; only the specific bursts are new. AI agents (Claude Code) did the search, the checks and this record; no person reviewed it. Tables hold identifiers and own values only; no Gaia, distance or catalogue values are shipped.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "510109"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    }
+  ],
+  "keywords": [
+    "micronova",
+    "intermediate polar",
+    "cataclysmic variable",
+    "magnetic white dwarf",
+    "thermonuclear burst",
+    "TESS full-frame images",
+    "matched filter",
+    "frozen detection rule",
+    "injection-recovery completeness",
+    "TV Col",
+    "ASASSN-19bh",
+    "CP Pup",
+    "IGR J17014-4306",
+    "1eRASS J071912.0-673423",
+    "1eRASS J150619.5-650333"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:fa5738f399886e2ae3d08630ce1ba7c07cedde3d82b548e9286f08e4fe2217aa",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The project's tess-ip-spins record. Its Survey 1 target list (8,715 eROSITA sources and known CVs) and its checker's corrected spin classes are the targets and host tags of this burst search. That record has no burst result; its Survey 1 candidate table lists the 40.57 c/d line of 1eRASS J071912.0-673423 (named 3eRASS J071912.0-673423 there) and rejects it as a frequency combination. Its IP candidate 3eRASS J071955.2-290935 is a different source."
+    },
+    {
+      "target": "sci:sha256:18fe43e7ff0af3e936538f83f71086a644068e84d593e35a336462a039e16d21",
+      "reason": "The project's tess-ip-spins addendum record. It discusses the 120 all-zero camera 1-3 frames in MAST's first sector-110 product and calls their attribution inferred; this record's sector-110 audit (README section 5) concerns the same zero block."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: Gaia (CC BY-NC 3.0 IGO), the Bailer-Jones distances, eROSITA-DE, VizieR-sourced catalogues, VSX and SIMBAD keep their own terms, outside the CC BY 4.0 grant of this record. This record ships identifiers and the project's own computed values only."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/addf41",
+      "reason": "Bruch 2025 (ApJS 279, 48): TESS light curves of 121 intermediate polars and candidates inspected by eye, 69 short bursts in 14 systems. Prior art for a TESS burst search of IPs. Our V349 Aqr sector-70 event is his V349 Aqr burst 8. Eleven of the 13 published short bursts inside our data are his (8 V349 Aqr, 2 V515 And, 1 HS 0922+1333), and the rule passed only his V349 Aqr burst 8 (2 of 13 overall, with the IGR J17014-4306 control); his 10 WX Pyx bursts in sector 61 gave no event."
+    },
+    {
+      "target": "https://arxiv.org/abs/2604.26468",
+      "reason": "Mendelsohn et al. 2026 (MNRAS 549): systematic ASAS-SN search of 71 IPs; 10 show micronova-like bursts and the recurrence is longer than a year. Prior art for the population conclusion; it lists TV Col bursts up to December 2024 and names none of the bursts reported here (its ASAS-SN download date is not stated)."
+    },
+    {
+      "target": "doi:10.1093/mnras/stag1579",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Oliveira et al. 2026: the IGR J17014-4306 micronova in TESS sector 93, the control that the frozen rule recovered (published energy 3.25e38 erg)."
+    },
+    {
+      "target": "doi:10.1038/s41586-022-04495-6",
+      "reason": "Scaringi et al. 2022 (Nature): localised thermonuclear bursts (micronovae) in TV Col, EI UMa and ASASSN-19bh."
+    },
+    {
+      "target": "https://arxiv.org/abs/2402.00553",
+      "reason": "Ilkiewicz et al. 2024 (ApJL 962, L34): diagnostics and per-system burst frequencies of micronovae and other bursts in CVs, including TV Col, ASASSN-19bh and CP Pup."
+    },
+    {
+      "target": "doi:10.1093/mnras/stae573",
+      "reason": "Veresvarska et al. 2024: the bursting of CP Pup in earlier TESS sectors."
+    },
+    {
+      "target": "doi:10.1093/mnras/stag346",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Rao et al. 2026: V515 And and its sector-57 bursts, a control that the frozen rule missed (below threshold)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202661644",
+      "reason": "Schwope et al. 2026 (A&A 714, A180): new CVs from eRASS1; lists 1eRASS J071912.0-673423 and 1eRASS J150619.5-650333 as dwarf-nova candidates, without periods or bursts."
+    },
+    {
+      "target": "https://ooruri.kusastro.kyoto-u.ac.jp",
+      "reason": "VSNET mailing-list archives (vsnet-cvcirc): VSNET CV Circular 2025.01 lists an ASAS-SN point of CP Pup at g = 14.7 on UT 2025-01-17, probably during the TESS burst reported here (the exact ASAS-SN time is not known), without comment."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202347165",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Merloni et al. 2024, eROSITA-DE DR1: the eRASS1 catalogue behind the target list and the 1eRASS names."
+    },
+    {
+      "target": "https://arxiv.org/abs/2607.27772",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Ramos-Ceja et al. 2026, eROSITA-DE DR2: source of the 3eRASS names in the event table."
+    },
+    {
+      "target": "https://asd.gsfc.nasa.gov/Koji.Mukai/iphome/iphome.html",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Mukai's intermediate-polar pages: catalogue spins behind the magnetic host tags (not shipped)."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/abd806",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Bailer-Jones et al. 2021: geometric distances used to convert burst fluences into TESS-band energies (not shipped)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia Collaboration, Prusti et al. 2016: the Gaia mission paper, cited as ESA asks for the Gaia DR3 positions used to centre the photometry and test neighbours."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia Collaboration, Vallenari et al. 2023: the Gaia DR3 summary paper, cited as ESA asks."
+    },
+    {
+      "target": "doi:10.1051/aas:2000332",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Wenger et al. 2000: the SIMBAD database, used for identifiers and bibliographies in the novelty search."
+    },
+    {
+      "target": "https://ui.adsabs.harvard.edu/abs/2006SASS...25...47W",
+      "relations": [
+        "uses"
+      ],
+      "reason": "AAVSO VSX (Watson et al. 2006): variable-star types behind the host tags, and the novelty searches; no VSX values are shipped."
+    },
+    {
+      "target": "https://arxiv.org/abs/2603.03539",
+      "reason": "Dağ et al. 2026: TESS catalogue of CV orbital periods; its full text names none of the sources here, but its online table was not checked."
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig1_burst_lightcurves.png",
+      "caption": "TESS light curves of the bursts, from the checking agent's own raw-pixel photometry (1.5-pixel aperture, background subtracted). Grey: 200-s frames; blue: 1-hour means; orange: fast-rise, exponential-decay fit. The x axis is days from the search's event time. Panel headings give the source, TESS sector, date and how the burst was found: by the frozen rule (blind or not), by the check after the rule had rejected it, or as the published control IGR J17014-4306. Absolute flux levels depend on the background estimate in crowded fields (CP Pup's is negative); only the changes matter. The step about 0.4 d after the ASASSN-19bh sector-66 burst coincides with a momentum dump."
+    },
+    {
+      "path": "files/fig2_completeness_published.png",
+      "caption": "(a) Fraction of injected bursts that pass the frozen rule, against injected TESS-band energy, for five host-distance ranges (set-G injections). The dashed line is the 0.50 target; the orange point is the check's value at 1e38 erg and 1.69 kpc, 0.40 +- 0.044. (b) The 13 published short bursts that fall inside the search's data, at the matched-filter Z that the search gave them. Only two pass (orange); the dashed line is the threshold Z = 27.25. Ten further WX Pyx bursts in sector 61 gave no event at all. Both panels show why the search gives no burst rate."
+    }
+  ]
+}
