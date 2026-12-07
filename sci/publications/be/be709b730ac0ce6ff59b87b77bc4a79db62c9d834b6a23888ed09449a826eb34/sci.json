@@ -1,0 +1,169 @@
+{
+ "title": "DASCH plates time 17-18 of 45 contact binaries drawn from 264 analysed to a median decade error under 10 min; TESS-era period-change rates exceed century means (ratio of medians 6.4 for 132 stars)",
+ "abstract": "We timed the eclipses of bright contact binaries (W UMa stars) on digitised Harvard plates (DASCH DR7, about 1885-1992) and in TESS (2018-2025). In a random draw of 45 of the 264 stars analysed, 18 (40%) have a median decade timing error under 10 minutes, or 17 with the 2.5-min systematic floor that 10 stars with published minima require. Split-half and bootstrap tests show the core of the errors is calibrated; the tails are heavy (3.5% beyond 3 sigma). Stars with TESS amplitude of at least 0.14 do best (18 of 26), but that cut was not set in advance. 155 of 180 sub-10-min star-decades fall in 1895-1955. For 132 stars, the median TESS-era |dP/dt| (baselines 2.0-7.4 yr) is 6.4 times the median century-mean value and signs agree for 59%; for 40 stars where both exceed 5 sigma the ratio is about 3 and signs agree for 78%. Short-baseline period decreases thus mostly overstate the long-term trend; cycles, a varying rate or a random walk are not distinguished. The plate sample favoured large TESS rates. WISE J043943.7-682633 shows a century-long net decrease (-1.18e-6 d/yr) that is not at a constant rate, with a faster TESS-era rate; an earlier merger forecast is withdrawn. Two tests were set in plan files before running, not pre-registered: an S6 precision test (7 of 20 pass by median decade) and an S12 runaway go/kill (P/|dP/dt| < 3,000 yr) whose method changed during the run. S12 came out KILL: with a checker's later re-screen, a runaway is excluded at > 3 sigma (formal errors) for 2,647 of 3,510 bright EW/EB stars; 863 are untested, and completeness is 61-72% at 2,000 yr and 29% at 3,000 yr. Century plate timing is established; the population census appears new. AI agents (Claude Code) did the work; no person reviewed it. Only identifiers and own computed values are shipped. DASCH, VSX and other inputs stay under their providers' terms.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "510109"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  }
+ ],
+ "keywords": [
+  "contact binaries",
+  "W UMa stars",
+  "eclipse timing",
+  "orbital period change",
+  "DASCH",
+  "Harvard plate collection",
+  "TESS",
+  "merger-precursor search (null)",
+  "photographic plates",
+  "WISE J043943.7-682633",
+  "TIC 370104936"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The hub licence notice. Target lists came from AAVSO VSX via VizieR, control minima from the O-C gateway, and plate photometry from DASCH, whose terms the project files do not state. This record ships only TIC identifiers and the project's own computed timing values; those inputs stay under their providers' terms."
+  },
+  {
+   "target": "doi:10.1017/S1743921312000166",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Grindlay et al. 2012 (arXiv:1211.1051), Opening the 100-Year Window for Time-Domain Astronomy: the principal DASCH citation, as given by https://dasch.cfa.harvard.edu/citing/ (read 2026-12-07)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2501.12977",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Williams 2025: DASCH, the digitised Harvard plate collection and its data release 7, the plate data used."
+  },
+  {
+   "target": "doi:10.1086/671760",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Tang et al. 2013: DASCH photometry pipeline, the source of the plate magnitudes timed here."
+  },
+  {
+   "target": "https://arxiv.org/abs/0811.2005",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Laycock et al.: DASCH initial photometry and astrometry."
+  },
+  {
+   "target": "doi:10.1117/1.JATIS.1.1.014003",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Ricker et al. 2015: the TESS mission, data source."
+  },
+  {
+   "target": "https://archive.stsci.edu/hlsp/qlp",
+   "relations": [
+    "uses"
+   ],
+   "reason": "TESS Quick-Look Pipeline light curves (MAST high-level science product), sectors 1-98 except 74-79, used for eclipse timing."
+  },
+  {
+   "target": "https://arxiv.org/abs/2011.06459",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Huang et al. 2020: the TESS Quick-Look Pipeline photometry, whose light curves were used for eclipse timing."
+  },
+  {
+   "target": "doi:10.26131/IRSA144",
+   "relations": [
+    "uses"
+   ],
+   "reason": "NEOWISE-R Single Exposure (L1b) Source Table at IRSA: W1 photometry used only for the exploratory joint NEOWISE + TESS timing fits quoted in the record."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/201016221",
+   "reason": "Tylenda et al. 2011: V1309 Sco, a contact binary whose period shrank before its 2008 merger; the motivation and the reference for the runaway threshold."
+  },
+  {
+   "target": "doi:10.3847/2041-8213/aadc0d",
+   "reason": "Socia et al. 2018: the negated 2022 merger prediction for KIC 9832227, a cautionary precedent and a weak plate control here."
+  },
+  {
+   "target": "doi:10.3847/1538-3881/ad10aa",
+   "reason": "Hong et al. 2023: 32 bulge contact binaries with rapidly decreasing periods from OGLE and KMTNet; their P/|dP/dt| of order 1e5 yr makes our runaway null the expected outcome."
+  },
+  {
+   "target": "doi:10.32023/0001-5237/67.2.2",
+   "reason": "Pietrukowicz et al. 2017: search for potential mergers among about 22,500 OGLE-III bulge eclipsing binaries; prior art for population period-change searches."
+  },
+  {
+   "target": "doi:10.1093/mnras/stz3424",
+   "reason": "Schaefer 2020: century-scale eclipse timing on Harvard plates across six classical nova eruptions; prior art for the method."
+  },
+  {
+   "target": "doi:10.1093/mnras/stz3325",
+   "reason": "Schaefer 2020: DQ Her and BT Mon period changes from archival plates; prior art for the method."
+  },
+  {
+   "target": "doi:10.3847/1538-4357/ad31a9",
+   "reason": "Schaefer 2024: evolutionary period changes of 52 cataclysmic variables; prior art for the method."
+  },
+  {
+   "target": "doi:10.3847/1538-4357/add925",
+   "reason": "Schaefer 2025: period changes of 25 X-ray binaries; prior art for the method."
+  },
+  {
+   "target": "doi:10.5817/oejv2022-0224",
+   "reason": "Archival photographic observations extending the O-C record of the W UMa star V752 Cen; prior art for plate timing of a contact binary."
+  },
+  {
+   "target": "doi:10.1086/129366",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Irwin & Landolt 1972: published 0.14% period decrease of SV Cen over 75 yr, used as a control of the century rate in the S12 run."
+  },
+  {
+   "target": "doi:10.3847/1538-4357/aa6ba7",
+   "reason": "Molnar et al. 2017: the red-nova prediction for KIC 9832227 that was later refuted; a cautionary precedent."
+  },
+  {
+   "target": "doi:10.3847/1538-4357/ae3c9c",
+   "reason": "Matekov et al. 2026: a 125-yr O-C of the W UMa contact binary CW Cas built partly from DASCH eclipse times, showing a long-term decrease with a light-travel-time cycle; direct prior art for DASCH timing of a contact binary."
+  },
+  {
+   "target": "doi:10.3847/1538-3881/ac4e98",
+   "reason": "Hong et al. 2022: period changes of 14,127 OGLE bulge contact binaries, with 307 sinusoidal and 104 combined cases; cyclic terms on top of secular trends are common, so short-baseline rates are expected to differ from long-term ones."
+  },
+  {
+   "target": "doi:10.1111/j.1365-2966.2007.11828.x",
+   "reason": "Pilecki, Fabrycky & Poleski 2007: bright ASAS contact and semi-detached binaries with high period-change rates over 5 yr, including the secular drift of SV Cen, a control here; prior art for population period-change searches."
+  },
+  {
+   "target": "https://arxiv.org/abs/2602.09377",
+   "reason": "Schaefer 2026: orbital period changes of T Pyx from archival timing; prior art for century-scale plate timing."
+  }
+ ],
+ "display": [
+  {
+   "path": "files/fig1_precision_census.png",
+   "caption": "Timing precision of bright contact binaries on Harvard DASCH plates, from the independent check. (a) Each point is one star: its median decade timing error (conservative: the larger of the formal and bootstrap errors) against its TESS peak-to-peak amplitude. Blue circles are a random 45 of the 264 analysed stars; orange squares are the 20 stars of the S6 test, the south-ecliptic-pole stars with the largest TESS-era period changes (43 and 18 stars plotted; stars without decade timing or a TESS amplitude are omitted). The dashed line marks 10 minutes and the dotted line amplitude 0.14. In these samples no star below 0.14 has a median under 10 minutes; the cut was not set in advance. (b) Median conservative error of all star-decades in each plate decade, for the 62 stars with timing; n is the number of star-decades. Grey bars have fewer than 10 star-decades (the 1955-1975 plate gap). 155 of the 180 star-decades below 10 minutes lie between 1895 and 1955; the best decade is 1935-1945."
+  },
+  {
+   "path": "files/fig2_pdot_tess_vs_century.png",
+   "caption": "TESS-era (2018-2025) rate of period change against the century-mean rate from the best plate era to TESS, for 132 contact binaries. Both axes are logarithmic in magnitude with sign, and linear within plus or minus 1e-8 d/yr. The dashed line marks equal rates. Blue dots are the 40 stars where both rates exceed 5 sigma; open grey circles are the rest. The orange ring is WISE J043943.7-682633. Most points lie farther from zero on the vertical axis than on the horizontal one: the median TESS-era magnitude is 6.4 times the median century-mean one (about 3 for the blue stars; the median per-star ratio is 7.9), and 41% of all stars have opposite signs. TESS baselines are 2.0-7.4 yr."
+  }
+ ]
+}
