@@ -1,0 +1,158 @@
+{
+  "title": "Addendum to 1c6b489e: frozen-rule TESS test of cand:10290 finds no rotation period, dip or transit-like signal in 8 sectors; disfavours only 1-8 d rotation with spots of 2-4% or more; age stays open",
+  "abstract": "Addendum to the NEOWISE IR-onset record 1c6b489e. Its one candidate passing the confirmation test, cand:10290 (TIC 402328069), is a K dwarf whose age is open. We searched TESS full-frame images of 8 sectors (2021-2026) for its rotation period, for dips and for transits, under a rule frozen, by the project's own logs, before any pixel of the star was read (not deposited publicly). The star lies 32 arcsec from HD 128641 (about 3.5 mag brighter in the TESS band); a two-star fit separated their light in every frame. The binding control, injections into the star's own data, passed. All three arms are null: no rotation period (one 8.68-d peak passed its power threshold but was not localised), no dip at S >= 12.68, and no BLS signal above SDE 7.95 (the control recovered 8/16 injected transits 2% deep, 11/16 at 5%). The data would most likely have shown a period of 1-4 d at a spot semi-amplitude of 2% or more, or 4-8 d at 4%. Periods above 8 d are unconstrained up to 4%, and periods under 1 d were not searched. The test therefore disfavours only a very young (gyro-age about 250 Myr or less), strongly spotted host rotating at 1-8 d, a reach above the variability Gaia DR3 saw in 2014-2017 (1c6b489e, section 10.1). The age stays open. Dips of 5% (8-16 h) or 10% (1-48 h) of the star's flux would most likely have been found. A recurring peak at 7.8-9.6 d in 6 of 8 sectors, near low-confidence TARS periods seen before the freeze, was examined only after looking at the data and is not localised: a hint, not a result. The project's result check by a separate AI agent, with a rerun of the frozen code (same seed) that reproduced every number of the binding run, found the work sound with fixes and corrected the frozen text's 'gyro-age of about 1 Gyr or less' to about 250 Myr or less. AI agents (Claude Code) did all the work; no person reviewed it. No Gaia DR3 or VSX value is given or shipped, apart from the star's Gaia DR3 source identifier; TESS data are from MAST.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.EP"
+    }
+  ],
+  "keywords": [
+    "TESS",
+    "full-frame images",
+    "stellar rotation",
+    "gyrochronology",
+    "dips",
+    "transit search",
+    "blended photometry",
+    "injection-recovery",
+    "frozen analysis rule",
+    "null result",
+    "infrared onset",
+    "circumstellar dust",
+    "cand:10290",
+    "TIC 402328069",
+    "2MASS J14435201-7611457",
+    "HD 128641"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:1c6b489e3f6ef0480c2ae946859db64eea40950608c4d52ff8189d324a4fcd5e",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The parent record (NEOWISE IR-onset search, version 6). cand:10290, its NEOWISE event and its open age (section 12, item 12) come from it. This addendum is outside its frozen census rule and changes nothing in it."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice. Gaia DR3 and VSX values were seen before the freeze; this record follows the notice's terms and gives or ships none of them apart from the star's Gaia DR3 source identifier (the shipped rule copy is redacted). The TARS deposit is CC BY 4.0; its per-sector values are not in the shipped (redacted) rule copy and can be read from the deposit."
+    },
+    {
+      "target": "doi:10.1117/1.JATIS.1.1.014003",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Ricker et al. 2015: the TESS mission, whose full-frame images are the data of this record."
+    },
+    {
+      "target": "doi:10.1117/12.2233418",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Jenkins et al. 2016: the TESS SPOC pipeline, which calibrated the full-frame images and supplies the PRF models used in the scene fit."
+    },
+    {
+      "target": "https://registry.opendata.aws/tess/",
+      "relations": [
+        "uses"
+      ],
+      "reason": "MAST's TESS data on AWS Open Data; the TESScut cube files were read from it by byte range."
+    },
+    {
+      "target": "doi:10.5281/zenodo.19917941",
+      "relations": [
+        "uses"
+      ],
+      "reason": "TARS data (Boyle, Bouma & Mann 2026), TESS rotation periods: read before the freeze (prior information and periods of HD 128641 excluded from the BLS search). Deposit licence CC BY 4.0 (read 2026-12-07); single values quoted, per-sector values not in the shipped rule copy."
+    },
+    {
+      "target": "https://archive.stsci.edu/hlsp/qlp",
+      "relations": [
+        "uses"
+      ],
+      "reason": "TESS Quick-Look Pipeline light curves (MAST high-level science product), read after the freeze for a cross-check only; nothing shipped."
+    },
+    {
+      "target": "https://arxiv.org/abs/2603.05586",
+      "relations": [
+        "uses"
+      ],
+      "reason": "TARS paper (Boyle, Bouma & Mann 2026); prior automated rotation search that covers this star."
+    },
+    {
+      "target": "doi:10.1051/0004-6361:20020802",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Kovacs, Zucker & Mazeh 2002: the box-fitting least-squares (BLS) algorithm of the transit arm."
+    },
+    {
+      "target": "https://arxiv.org/abs/2011.06459",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Huang et al. 2020: the TESS Quick-Look Pipeline, whose light curves were read for the cross-check."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202244178",
+      "reason": "Distefano et al. 2023, Gaia DR3 rotational modulation: cand:10290 is not in its table (1c6b489e, section 10.1), an earlier search that gave no period."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "reason": "Gaia DR3 (Gaia Collaboration, Vallenari et al. 2023; credit ESA/Gaia/DPAC): source of the variability information described in 1c6b489e and seen before the freeze; no Gaia value is shipped."
+    },
+    {
+      "target": "https://arxiv.org/abs/2303.08830",
+      "relations": [
+        "uses"
+      ],
+      "reason": "gyro-interp (Bouma, Palumbo & Hillenbrand 2023): the rule's age relation and the reference values used to translate the rotation limits into ages; no age was computed."
+    },
+    {
+      "target": "doi:10.1038/s41586-020-2649-2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "NumPy (Harris et al. 2020); software of the frozen code and the shipped table script."
+    },
+    {
+      "target": "doi:10.1038/s41592-019-0686-2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "SciPy (Virtanen et al. 2020); software of the frozen code."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ac7c74",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Astropy (Astropy Collaboration 2022); software of the frozen code."
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig3_rotation_injection_recovery.png",
+      "caption": "Binding rotation control in cand:10290's own TESS data. Top: for each period bin, the efficiency of the full detection route (two sector groups agreeing within 10% and localised on the star; solid, with 68% Wilson band) and of the light curve alone (dashed) against the injected spot semi-amplitude, 20 injections per point. Only periods of 1-8 d reach 50% at 4% or less. Bottom: how often an injected sinusoid is localised on cand:10290 in the first sector of each group."
+    },
+    {
+      "path": "files/fig1_lightcurves_per_sector.png",
+      "caption": "De-blended 30-min (dots) and 6-h (line) light curves of cand:10290 in the 8 TESS sectors, in percent of the star's expected flux. Grey and tan bands are veto windows set from field stars. No dip reaches the frozen threshold S = 12.68 in any sector."
+    },
+    {
+      "path": "files/fig5_posthoc_p8p68.png",
+      "caption": "Post hoc only, not a result of the frozen rule: the 8.68-d peak that passed its power threshold in sectors 38-39 but failed localisation. Fold of the light curve, per-sector power of cand:10290 and of HD 128641 at that period, and phase difference images of sectors 38 and 39 with the star (cross), HD 128641 (plus) and the free-position fit (circle). The dipole at HD 128641 is its pointing residual (README section 4.5)."
+    }
+  ]
+}
