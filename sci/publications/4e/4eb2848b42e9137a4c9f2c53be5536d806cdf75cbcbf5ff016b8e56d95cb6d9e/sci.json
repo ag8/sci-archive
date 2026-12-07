@@ -1,0 +1,174 @@
+{
+  "title": "LMC nova AT 2025xvc: TESS narrows the start of the eruption on 15 September 2025 to about an hour (first detected light about 19:14 UTC), and SPHEREx shows dust forming about 67.5 days later",
+  "abstract": "AT 2025xvc is a nova in the Large Magellanic Cloud. NASA's TESS satellite imaged its field every 200 s while it erupted, and NASA's SPHEREx satellite measured it at 0.75 to 5 micrometres for more than a year. Ground surveys had narrowed the start of the eruption on 15 September 2025 to a 20-hour window. TESS narrows it to about an hour: the extrapolated zero-flux time is 18:25 to 19:15 UTC, and the first light TESS can detect comes at about 19:14 UTC. An independent check corrected the first analysis, which had claimed minutes, and its flux scale, which was 0.077 mag too faint. At the known distance, the light curve shows a pause at absolute magnitude M_T about -5.7 for about a day, a first maximum on day 4.1 and the peak, M_T = -7.54, on day 19.1 (systematic error 0.16 mag). Decline flares are real but their number (10 to 20) depends on the detection rule. A 3.68-hour modulation is a candidate orbital period, not confirmed. Earlier TESS sectors show no precursor, to M_T about -1.1 (3 sigma per day); this is not deep enough to test a precursor like that of AT 2026hnf. The SPHEREx tests were run by a rule frozen and hashed before any post-eruption SPHEREx flux of the nova was computed (shown by file times; the raw images were already on disk). It flagged dust in every time bin from day 54 to day 420. Post hoc, same-exposure flux ratios from two independent photometry runs rise from about 0.5 to more than 10 between days 68 and 81, while the 1-micrometre light fades by 1.1 to 1.3 mag: dust began forming about 67.5 days after the onset (a judgment from daily medians). Blackbody fits, on one photometry run, give about 840 to 920 K on days 80 to 200. A flare-colour test was inconclusive. AI agents (Claude Code) did the analysis, the checks and the writing; no person reviewed it. Only data from NASA archives (MAST, IRSA) are shipped; single values from ATel 17400, TNS and a journal paper are quoted in the text.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "510109"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    }
+  ],
+  "keywords": [
+    "classical nova",
+    "AT 2025xvc",
+    "LMCN 2025-09a",
+    "Large Magellanic Cloud",
+    "TESS",
+    "SPHEREx",
+    "eruption onset",
+    "dust formation",
+    "dust condensation time",
+    "near-infrared photometry",
+    "candidate orbital period",
+    "frozen-rule analysis",
+    "independent check"
+  ],
+  "display": [
+    {
+      "path": "files/fig1_at2025xvc_tess_spherex.png",
+      "caption": "The nova AT 2025xvc in the Large Magellanic Cloud. a: TESS light curve in 1-hour bins on the corrected flux scale (magnitude T; absolute magnitude M_T = T - 18.734). Days count from 2025-09-15 18:51 UTC; the grey band marks the pause before maximum. b: the start of the eruption in single 200-s TESS images, from the independent check's difference-image photometry (radius 2 pixels). The light grey band is plus or minus 1 sigma of the frame noise, the darker band the range of extrapolated zero-flux times, and the dashed line the first detectable light at about 19:14 UTC. c: SPHEREx flux ratios measured in the same exposure, so variability cannot fake them. Blue: 2.4-3.8 over 0.75-1.1 micrometres; orange: 3.8-4.4 over 1.1-1.6 micrometres (pipeline photometry, exposures with S/N above 5 at the shorter wavelength). Green diamonds: daily medians from independent aperture photometry (days before 120). The dotted line (1.53) is the upper end of the second check's range for a hydrogen nebular continuum in the 3.8-4.4 / 1.1-1.6 micrometre ratio (orange), allowing a rising Gaunt factor; no nebular bound was computed for the blue ratio. The ratios jump after about day 67.5 (dashed), the project's estimate of the dust onset: the nova formed dust. The blue band marks the TESS coverage. d: SPHEREx fluxes in the same exposures, days 40 to 97 (0.75-1.1 micrometre points with S/N above 5): the 2.4-3.8 micrometre flux rises as the 0.75-1.1 micrometre flux fades."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:af7bba5062929c8fa0a6f42a161dd15c00c047ac3cd1aa6fa39399e4c6032a19",
+      "reason": "The project's SPHEREx afterglows record. It ships the TESS cube reader written for the check of this nova as a shared library; it holds no AT 2025xvc result. This record does not repeat its results."
+    },
+    {
+      "target": "sci:sha256:15bd7dbd44cbadf433772365cc09cab6a863303f7eb639d7e1d1468b3a3d6358",
+      "reason": "The project's Gaia DR4 nova pre-registration, which summarises the AT 2026hnf precursor found by the same SPHEREx pipeline; it does not discuss AT 2025xvc."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice. This record ships only NASA archive-derived values (MAST, IRSA) and quotes single values from ATel 17400, TNS and a journal paper in the text."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/ae915a",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Shafter 2026, ApJS 286, 31 (A Century of Novae in the Large Magellanic Cloud): peak, decline time t2 = 56 +- 5 d and Fe II class of AT 2025xvc, used to compare with the dust-onset time (that comparison may be partly circular, because the 2-mag point falls near the dust onset)."
+    },
+    {
+      "target": "doi:10.1038/s41586-019-0999-4",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Pietrzynski et al. 2019: LMC distance modulus 18.477, used for absolute magnitudes."
+    },
+    {
+      "target": "doi:10.1086/305772",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Schlegel, Finkbeiner and Davis 1998 dust maps (via IRSA DUST), used to bracket E(B-V)."
+    },
+    {
+      "target": "doi:10.1088/0004-637X/737/2/103",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Schlafly and Finkbeiner 2011 recalibration (via IRSA DUST), the total-column E(B-V) at the nova used as the upper bracket."
+    },
+    {
+      "target": "https://www.astronomerstelegram.org/?read=17400",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ATel 17400 (GOTO discovery of AT 2025xvc): the last ground non-detection and early ground magnitudes quoted as context."
+    },
+    {
+      "target": "https://www.wis-tns.org/object/2025xvc",
+      "reason": "TNS entry of AT 2025xvc: the position used for the SPHEREx photometry, and the discovery and classification reports."
+    },
+    {
+      "target": "doi:10.1117/1.JATIS.1.1.014003",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Ricker et al. 2015: the TESS mission, data source."
+    },
+    {
+      "target": "https://registry.opendata.aws/tess/",
+      "relations": [
+        "uses"
+      ],
+      "reason": "TESS full-frame-image cubes (MAST/STScI; Sectors 87, 93, 94, 96, 97), read anonymously from the AWS Open Data copy; the TESS Input Catalog at MAST gave the flux-scale stars."
+    },
+    {
+      "target": "https://irsa.ipac.caltech.edu/Missions/spherex.html",
+      "relations": [
+        "uses"
+      ],
+      "reason": "SPHEREx level-2 spectral images at IRSA, the SPHEREx data used."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ae2be2",
+      "reason": "Bock et al. 2026: the SPHEREx mission."
+    },
+    {
+      "target": "doi:10.3847/2041-8213/ae4aa9",
+      "reason": "Karambelkar et al. 2026: SPHEREx classification of Galactic infrared transients including novae; prior SPHEREx nova work."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2508.13851",
+      "reason": "Bisht et al. 2025: dust in the LMC nova LMCN 2009-05a and the t_cond-t2 trend; prior art."
+    },
+    {
+      "target": "doi:10.48550/arXiv.1903.09232",
+      "reason": "Aydi et al. 2019: flaring and dust formation in the slow LMC nova ASASSN-17pf; prior art."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2311.04903",
+      "reason": "Sokolovsky et al. 2023: TESS photometry of the Galactic nova V606 Vul; prior TESS nova work and the period-code control."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2606.12532",
+      "reason": "Sokolovsky et al. 2026: TESS periodic variations during the rise of the Galactic nova PGIR22akgylf; prior art."
+    },
+    {
+      "target": "doi:10.1088/0004-6256/149/3/95",
+      "reason": "Schwarz et al.: nova LMC 2012, a fast LMC nova without dust; comparison."
+    },
+    {
+      "target": "doi:10.1088/0004-637X/727/1/50",
+      "reason": "Shafter et al.: Spitzer survey of novae in M31 (faster novae form dust earlier); comparison."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202557972",
+      "reason": "Luna, Dobrotka and Orio 2026, A&A 708, A352 (arXiv:2511.06399): TESS view of post-eruption variability in the Galactic novae V1405 Cas, V1716 Sco and V1674 Her; prior art."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2310.02220",
+      "reason": "Luna, Lima and Orio 2024, BAAA 65, 60: the orbital period of the nova V1674 Her as observed with TESS; prior art."
+    },
+    {
+      "target": "https://ui.adsabs.harvard.edu/abs/2025RNAAS...9..213S",
+      "reason": "Schaefer 2025, RNAAS 9, 213: discovery of 6 new orbital periods for classical novae; prior art."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/ab3467",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Stassun et al. 2019 (TIC-8): the TESS Input Catalog, whose stars set the TESS flux scale (derived factors only)."
+    },
+    {
+      "target": "sci:sha256:b27da32b091af97cea33538ba2d973555a3934801ecc278907b4a87aee343955",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The project's hnfdeep record on the AT 2026hnf precursor: the same SPHEREx pipeline and rule, and its Sector 96 TESS test of AT 2025xvc (sections 4 and 7)."
+    }
+  ]
+}
