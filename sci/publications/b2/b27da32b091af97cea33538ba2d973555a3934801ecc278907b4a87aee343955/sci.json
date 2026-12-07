@@ -1,0 +1,162 @@
+{
+  "title": "SPHEREx saw the LMC nova AT 2026hnf brighten by about 1.2 mag at 1.3 micrometres, starting 9.6 to 12.8 days before discovery (model-dependent): a precursor in two detector arrays (z 11.5 and 6.8)",
+  "abstract": "AT 2026hnf is a classical nova in the Large Magellanic Cloud (discovered 2026-03-28). In public SPHEREx infrared images, the flux at its position rose before the eruption. Over days -12 to -4.5 before discovery the excess is 50 +- 4 microjansky in detector D2 (1.1-1.6 micrometres; z 11.5, above all 298 null positions) and 108 +- 16 microjansky in D1 (0.75-1.1 micrometres; z 6.8, above all 293). At day -6 the source is about 2.9 times (1.15 mag) brighter at 1.3 micrometres than in quiescence. A check by a separate AI agent, with its own photometry (free of catalogue fluxes), partly shared nulls, and rules written after it had read the first analysis's results, reproduced both detections and placed the excess at the nova. It also corrected the first write-up: the onset lies between day -12.8 and -9.6 (model-dependent); the colour is not settled (two same-exposure colours disagree; the 9.5 kK fit is a compromise); a TESS limit for another LMC nova does not robustly exclude a similar precursor; 'first with a known luminosity' is withdrawn. Month-scale swings of 15-23 microjansky at the position in earlier data make the onset less secure than the main precursor. Caveats: the rules were frozen after an earlier blind rule had found the precursor; D2 formally failed its frozen position test by 0.1 in delta chi-squared; D1 rests on two pointings and is lost if neighbours are freed per exposure; no optical light curve covers it; a blend is possible. Within the project's searches (the OGLE Magellanic nova atlas was not read), no earlier weeks-long precursor of an extragalactic nova, or any measured in the infrared, was found; T Pyx (2011) and V462 Lup (2025) are Galactic precedents. A SPHEREx census of 28 novae detects only AT 2026hnf; the fraction with such a precursor is unconstrained. This record is not an outcome of the pre-registration 15bd7dbd. AI agents (Claude Code) did all the work; no person reviewed it. Gaia DR3 and VMC DR6 inputs are cited, not shipped.",
+  "categories": [
+    {"scheme": "anzsrc-for-2020", "code": "5101"},
+    {"scheme": "arxiv", "code": "astro-ph.SR"}
+  ],
+  "keywords": [
+    "classical novae",
+    "nova precursor",
+    "pre-eruption brightening",
+    "AT 2026hnf",
+    "ASASSN-26ch",
+    "Large Magellanic Cloud",
+    "SPHEREx",
+    "infrared photometry",
+    "frozen analysis rule",
+    "independent check",
+    "T Pyx"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:15bd7dbd44cbadf433772365cc09cab6a863303f7eb639d7e1d1468b3a3d6358",
+      "reason": "The project's pre-registration of Gaia DR4 predictions (2 December 2026). It used this analysis as an input (its section 3 and its precursor shapes M1 and M2). This record is not an outcome of it and tests none of its predictions (README section 7)."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": ["uses"],
+      "reason": "The hub licence notice: Gaia DR3 and VizieR-served VMC DR6 data keep their providers' terms, outside the record's licence. This record ships identifiers and own computed values only."
+    },
+    {
+      "target": "doi:10.26131/IRSA678",
+      "relations": ["uses"],
+      "reason": "SPHEREx DR1 Spectral Images at IRSA: the Level-2 images measured in this record."
+    },
+    {
+      "target": "doi:10.26131/IRSA662",
+      "relations": ["uses"],
+      "reason": "SPHEREx Quick Release 3 spectral images at IRSA (collections spherex_qr3 and spherex_qr3_deep): census exposures after the DR1 period (README section 6). The AT 2026hnf analysis uses DR1 only."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ae2be2",
+      "reason": "Bock et al. 2026: the SPHEREx mission."
+    },
+    {
+      "target": "doi:10.26131/IRSA544",
+      "relations": ["uses"],
+      "reason": "Gaia DR3 source catalogue at IRSA: neighbour positions and fluxes for the scene model and the quiescent counterpart (not shipped)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": ["uses"],
+      "reason": "Gaia Collaboration, Prusti et al. 2016, cited as ESA asks for the Gaia data used."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": ["uses"],
+      "reason": "Gaia Collaboration, Vallenari et al. 2023 (Gaia DR3), cited as ESA asks for the Gaia DR3 data used."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201016137",
+      "relations": ["uses"],
+      "reason": "Cioni et al. 2011, the VMC survey: VMC DR6 (VizieR II/375) gave most neighbour positions and fluxes and the counterpart's near-infrared magnitudes (not shipped)."
+    },
+    {
+      "target": "doi:10.26131/IRSA551",
+      "relations": ["uses"],
+      "reason": "CatWISE2020 at IRSA: neighbours in the scene model."
+    },
+    {
+      "target": "doi:10.26131/IRSA2",
+      "relations": ["uses"],
+      "reason": "2MASS All-Sky Point Source Catalog at IRSA: neighbours in the scene model."
+    },
+    {
+      "target": "doi:10.1038/s41586-019-0999-4",
+      "relations": ["uses"],
+      "reason": "Pietrzynski et al. 2019: the LMC distance, 49.59 kpc, used for luminosities."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/abcb81",
+      "relations": ["uses"],
+      "reason": "Skowron et al. 2021, OGLE red-clump reddening maps: one value in the adopted extinction."
+    },
+    {
+      "target": "https://arxiv.org/abs/1109.0065",
+      "reason": "Schaefer et al. 2013: T Pyx rose by 1.1 mag from 18 days before its 2011 eruption, the closest precedent."
+    },
+    {
+      "target": "doi:10.1088/0004-6256/138/6/1846",
+      "reason": "Collazzi et al. 2009: pre-eruption rises in 2 of 22 nova eruptions (V533 Her, V1500 Cyg)."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ac1424",
+      "reason": "Jencson et al. 2021: AT 2019qyl in NGC 300, an extragalactic nova with an infrared-variable progenitor in pre-eruption Spitzer data and a UV-bright outburst in 2014; related prior art found by the check (abstract read, full text not read)."
+    },
+    {
+      "target": "doi:10.3847/0067-0049/222/1/9",
+      "reason": "Mroz et al. 2016, OGLE atlas of classical novae II (Magellanic Clouds): 20 eruptions in 16 years of OGLE data; related prior art found by the check. Its text was not read, so any pre-eruption behaviour in it was not checked; the record's novelty statement is conditional on it."
+    },
+    {
+      "target": "sci:sha256:7e7510809befbd35539dbfb382c67108e14533279037f5ee7151d17531b9958e",
+      "reason": "Prior art as summarised in the pre-registration 15bd7dbd: no precursor alert in public ZTF alerts in the last 30 days before 22 Galactic novae. Not re-read here."
+    },
+    {
+      "target": "https://ui.adsabs.harvard.edu/abs/2026TNSTR1329....1S",
+      "reason": "TNS report 2026TNSTR1329: ASAS-SN discovery of AT 2026hnf; source of the discovery time and the last non-detection."
+    },
+    {
+      "target": "https://ui.adsabs.harvard.edu/abs/2026TNSCR1348....12",
+      "reason": "TNS report 2026TNSCR1348: classification of AT 2026hnf."
+    },
+    {
+      "target": "https://ui.adsabs.harvard.edu/abs/2026TNSCR1378....1M",
+      "reason": "TNS report 2026TNSCR1378 (BlackGEM): classification of AT 2026hnf."
+    },
+    {
+      "target": "https://www.astronomerstelegram.org/?read=17237",
+      "reason": "ATel 17237 (GOTO): V462 Lup was already about 1.2 mag above quiescence about 3 weeks before its 2025 eruption; a Galactic precedent and context for the census."
+    },
+    {
+      "target": "doi:10.1117/1.JATIS.1.1.014003",
+      "relations": ["uses"],
+      "reason": "Ricker et al. 2015: the TESS mission, whose full-frame images of LMCN 2020-11a and AT 2025xvc were used for the precursor test (README section 4.7)."
+    },
+    {
+      "target": "doi:10.1088/0004-637X/737/2/103",
+      "relations": ["uses"],
+      "reason": "Schlafly & Finkbeiner 2011: the reddening map (at IRSA) behind one value in the adopted extinction."
+    },
+    {
+      "target": "doi:10.1093/mnras/stad1914",
+      "reason": "Aydi et al.: Gaia22alz, a nova that rose for 180 days, 3-4 mag above quiescence in its first 50 days, with early spectra read as reprocessed early X-ray/UV flash; the main alternative reading of a slow pre-maximum phase (README section 9)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2606.12532",
+      "reason": "Sokolovsky et al.: PGIR22akgylf, a nova with a slow rise of about 133 days to maximum; prior art on slow rises of novae themselves (README section 9)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2111.02463",
+      "reason": "Wischnewski: V1405 Cas, a nova with a pre-maximum phase of almost two months; prior art on slow rises of novae themselves (README section 9)."
+    },
+    {
+      "target": "doi:10.3847/2041-8213/ad969b",
+      "reason": "Mroz et al. 2024: millinovae, 29 stars towards the Magellanic Clouds with long, symmetric outbursts about 1000 times fainter than novae and no nova eruption; related prior art (README section 9)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2503.10019",
+      "reason": "Hachisu & Kato: a hydrogen-burning criterion for millinovae; related prior art (README section 9)."
+    },
+    {
+      "target": "https://www.astronomerstelegram.org/?read=17601",
+      "reason": "ATel 17601: SPHEREx detected the Galactic nova V572 Vel in eruption before its discovery (README section 9)."
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig_hnf_precursor.png",
+      "caption": "(a) SPHEREx one-day mean excess at the nova AT 2026hnf before its main rise, in days from the ASAS-SN discovery. Filled markers: the main photometry (A) in detectors D1, D2 and D5. Open circles: D2 from the independent check (B). Grey band: the 2.5-97.5 percent range of D2 one-day means at 300 null positions. Lines: the ramp (M1) and ramp-plus-plateau (M2) fits to D2; they fit equally well. Shaded: window WA (days -12 to -4.5). Dotted: the ASAS-SN non-detection at g > 17.2. (b) For window WA, the nova's z in each detector (dots) against the null positions of each photometry (bar: median to 99th percentile; tick: maximum). D1 and D2 exceed every null in both photometries; D4 does not; D5 is marginal."
+    }
+  ]
+}
