@@ -1,0 +1,123 @@
+{
+  "title": "twoclock, the package behind our Gaia DR4 two-clock result (GO, deviation R-1, with caveats): 77 files match their frozen hashes, 93 of 93 tests passed on 22 Nov 2026, and it reproduces gaiasupdate",
+  "abstract": "Software record for twoclock, the Python package that made the headline fits of our pre-registered Gaia DR4 two-clock test of 2+2 quadruple stars (pre-registration de487d9a; binding result a45851cd: GO with deviation R-1 and the caveats of that record). It fits Gaia epoch astrometry with eclipse-indexed shift terms for two eclipse clocks, calibrates its errors with phase scrambles and ephemeris Monte Carlo draws, and applies a pre-declared detection rule. All 77 files under twoclock/ that the manifest freezes are byte-identical to their pre-registered sha256, listed here. The frozen suite passed 93 of 93 tests on 22 November 2026; we did not re-run it. In a run before the code reviews, the single-star solver reproduced ESA's gaiasupdate 0.1.2 on ESA's 12-source DR4 pre-release sample (formal errors to a relative 1.6e-8). On the 9 pre-release single stars and quasars, within-transit CCD residual correlations are -0.03 to +0.03 and DR4-like chi2 per degree of freedom is 0.95 to 1.08; at G of about 14, SM centroids scatter 1.5 to 3.3 times their formal errors, so fits use the AF CCDs only. On an AI reviewer's simulator, which shares the project's ephemeris module, the release-readiness code detected 0 of 160 and 0 of 60 nulls and 22 of 120 signals, with 95 % coverage 0.958. On the project's own mocks of the targets, its 95 % regions covered the truth in only 0.846 to 0.917 of draws. The source is not shipped: 7 of 24 modules and 5 of 9 test files name private paths, and the package needs other project modules to run. It has no licence statement; its solver is a port of gaiasupdate (ESA-PL Permissive). Power is low, and the inflation factors and the single-transit guard were tuned on the simulations that test them. AI agents (Claude Code) wrote, reviewed and validated the code and wrote this record; no person reviewed it. No Gaia data are shipped.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4",
+    "epoch astrometry",
+    "eclipsing binaries",
+    "2+2 quadruple stars",
+    "photocentre",
+    "software",
+    "reproducibility",
+    "pre-registration",
+    "gaiasupdate",
+    "twoclock"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:a45851cd7644d23c421f7d77a2ad25339a36277c64c6546415e1046362127682",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The binding full-list result (decision GO, deviation R-1, with the input-check caveats that go with every quote of the decision) whose headline fits this package made; its freeze check (Section 1), its frozen-plan ingest count and literal UNDECIDED readings (Section 2), its fits without a result (Section 3), its amplitude scale c_ref and its statement of the claim-path parts the GO controls skip are cited."
+    },
+    {
+      "target": "sci:sha256:d93e33c0c2844b97d5ea7ad644cb22cab0570fdb7b2a40d3ec450ac3827d4e3d",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The addendum to the full-list result, whose exploratory checks on real DR4 data (size scale about 1.25 to 1.35 times the raw values, per-passage errors 1.1 to 1.8 times the formal ones, alignment with Gaia's image-stretch axis) are cited in Limitations as the package's known behaviour on the targets."
+    },
+    {
+      "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The pre-registration whose frozen manifest binds the 77 twoclock files listed here by sha256, and whose frozen H2 calibration records the package digest checked here; its method summary and its commitment to publish the frozen originals are cited."
+    },
+    {
+      "target": "sci:sha256:63d506861c806860868d35ad342e54c5a67ec5a6a066116502734b6365672ed2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The first-version record v0.8, whose verbatim deviation row R-1 states that the frozen twoclock reader fails on DR4 files as rewritten by the project's frozen fetcher (Limitations)."
+    },
+    {
+      "target": "sci:sha256:699bbb2270be50ca7903e2e3348fc223c2e147bce424bb3de84b2ac2262a0755",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Correction 1 to the pre-registration record, which covers the prior art of the two-clock method; this record claims no novelty of its own."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms. The package's validation used Gaia DR4 pre-release and DR3 epoch data; this record ships none of them, only file paths, sizes, sha256 values and flags computed here."
+    },
+    {
+      "target": "doi:10.5281/zenodo.20924676",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ESA's gaiasupdate package (Gaia source update), cited as its package metadata asks: twoclock's single-star solver is a port of it, and the validation compares the two (version 0.1.2)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks for the Gaia data behind the validation (Acknowledgements)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023, A&A 674, A1), cited as ESA asks for the Gaia DR3 epoch photometry used in the tests (Acknowledgements)."
+    },
+    {
+      "target": "https://www.cosmos.esa.int/web/gaia/dr4-papers",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ESA's Gaia DR4 papers page, which lists the DR4 summary paper that ESA asks to be cited for DR4 data (Acknowledgements); the package was validated on ESA's DR4 pre-release sample."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/ac5458",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Kostov et al. (2022, ApJS 259, 66), 97 eclipsing quadruple star candidates from TESS: one source of the project's ephemerides of the target systems, from which the simulators and mocks behind the validation drew their eclipse clocks (Section 9)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2309.14200",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Kostov et al. (2024, MNRAS 527, 3995), 101 eclipsing quadruple star candidates from TESS: one source of the project's ephemerides of the target systems, from which the simulators and mocks behind the validation drew their eclipse clocks (Section 9)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2510.27470",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Kostov et al. (2025), 52 eclipsing quadruple star candidates from TESS: one source of the project's ephemerides of the target systems, from which the simulators and mocks behind the validation drew their eclipse clocks (Section 9)."
+    }
+  ]
+}
