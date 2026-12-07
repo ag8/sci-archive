@@ -1,0 +1,212 @@
+{
+  "title": "Pre-DR4 companion roles vs Gaia DR4 (exploratory): TGV-14's companion, rated 0.974 as the other eclipsing pair, is not (both pairs share one component); TGV-22's 1.4686-d pair is in the fainter star",
+  "abstract": "Before Gaia DR4, our project rated whether speckle companions of 2+2 quadruple candidates are the second eclipsing pair, and which star hosts which pair. We set those calls (made by 21 November 2026) beside exploratory DR4 fits made after the binding result (a45851cd) was read. DR4 contradicts the A-B reading for TGV-14, rated 0.974: both eclipse clocks shift the light centre the same way along the axis of its 89-mas companion, so both pairs sit in one component and the companion is not the other pair; which component depends on the unverified speckle quadrant. It also contradicts it for TGV-165, whose single-filter companion may not be real. It robustly supports it only for TGV-152. The quoted ranges 0.93-0.996 and 0.986-0.998 differ in convention: the second assumes each Gemini companion is real. With the effective values (Gemini values times judged reality), two or more contradictions among the eight had a prior chance of 0.24 (0.54 with TGV-22 at the 0.3 used in the H4 power), not 0.014. So the TGV-14 rating was over-confident. For TGV-22 (V432 Vel), Kostov et al. 2022 list one pair at 0.734 d. The same alternate eclipses are deeper in all six TESS sectors from 2019 to 2026: 5.6-8.0 sigma per 2-min sector (about 11 combined; about 9 with median errors), and 1.6-4.1 sigma per sector (about 7 combined) with clock-A eclipses masked. The true period, 1.4686 d, is already in Zasche et al. 2022, where this pair is called pair A. It carries 0.283 of the TESS-band light. An unofficial run of the frozen host test places it in the fainter speckle component, as predicted. Six Hipparcos-based host calls, in a file fingerprinted before DR4 through an exploratory late addendum of the pre-registration, are listed as open, untested predictions. Registered H4 and H5d outcomes are reported separately. AI agents (Claude Code) did the analysis, checks and writing; no person reviewed it. Gaia and Hipparcos data are CC BY-NC 3.0 IGO; we ship only identifiers and our own values.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4",
+    "2+2 quadruple stars",
+    "eclipsing binaries",
+    "speckle interferometry",
+    "companion roles",
+    "Bayes factor",
+    "TESS",
+    "V432 Vel",
+    "Hipparcos",
+    "exploratory analysis"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The pre-registration (frozen plan v1.6). It already states P(H_AB) 0.93-0.996, TGV-14's 0.974 and the H4 power 0.88 with TGV-22 at 0.3. Its plan (line 959) already states that K22's pair-B period of TGV-22 is half the true 1.46857 d. It registers the TGV-22 host test H5d (T22-B), and binds by sha256 seven of the forecast and TGV-22 files used here (Section 8). Through the exploratory late addendum L3 it fingerprints the Hipparcos prediction file whose host rows this record lists. Its registered H4 and H5d outcomes are not reported here."
+    },
+    {
+      "target": "sci:sha256:a45851cd7644d23c421f7d77a2ad25339a36277c64c6546415e1046362127682",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The binding full-list result: its two-clock fits, S/N values and categories are the DR4 input of the exploratory comparisons. Its K family scored only TGV-80 and TGV-152 (three other K members were not evaluated), and its H4-sign members TGV-14, -22 and -38 were not evaluated."
+    },
+    {
+      "target": "sci:sha256:d93e33c0c2844b97d5ea7ad644cb22cab0570fdb7b2a40d3ec450ac3827d4e3d",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Addendum 1 to the result. It first reported that both TGV-14 clocks pull towards its speckle companion (which it calls a third star, with the host open because the quadrant is unverified), the unofficial T22-B verdict CONFIRMED_B_in_F for TGV-22, and TGV-152's agreement with its Gemini axis. This record restates these with the pre-DR4 ratings."
+    },
+    {
+      "target": "sci:sha256:8338056e033326783b39e5087a1039a0154f1f37807c24887ecbd22799ee2217",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The interim binding status note, which reports the frozen H4 evaluator's fixed-window verdict INCONCLUSIVE (1 of 2), with TGV-80 at 0.56 of its predicted size."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: Gaia and Hipparcos data stay under ESA's CC BY-NC 3.0 IGO terms, outside the CC BY 4.0 grant of this record. This record ships identifiers and the project's own values (Bayes factors, probabilities, position angles, test statistics, verdicts, TESS-derived depths and fits) only."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243723",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Prior art: Zasche, Henzl & Mašek (2022) already list V432 Vel with the 1.4685700-d period, calling that pair 'A' (our pair B). Their nominal primary and secondary depths differ far more than TESS shows, so they anticipate the period, not the measured depth contrast."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/ac5458",
+      "relations": [
+        "uses",
+        "challenges"
+      ],
+      "reason": "Kostov et al. (2022), the TGV catalogue of 2+2 candidates, whose listed pair-B period of TGV-22 is half the true one."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/153/1/36",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Zasche et al. (2017): prior art for BR Ind's fainter-pair host, one of the six Hipparcos host calls."
+    },
+    {
+      "target": "https://arxiv.org/abs/2309.14200",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Kostov et al. (2024), the second catalogue of the TGV targets (TGV-149, -152, -165)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2511.07554",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Majewski et al. (2025): the speckle companions of TGV-14, -22, -38 and -54 rated in the forecast; cited, no values shipped."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/ac00bd",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Tokovinin et al. (2021), Speckle Interferometry at SOAR in 2020: the 2020 measurement of TGV-22 (HDS 1532); cited, no values shipped."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/acedaf",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Mason et al. (2023), Speckle Interferometry at SOAR in 2022: the 2022 measurement of TGV-22 (HDS 1532); cited, no values shipped."
+    },
+    {
+      "target": "https://exofop.ipac.caltech.edu/tess/",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ExoFOP-TESS (DOI 10.26134/ExoFOP5): the Gemini 'Alopeke and Zorro speckle results for TGV-80, -152, -149, -165 and -50, uploaded by the observing teams; cited, no values shipped."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202142146",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Kervella et al. (2022), the Hipparcos-Gaia proper-motion anomaly used in the pre-DR4 orbit comparison of TGV-22; not quoted or shipped."
+    },
+    {
+      "target": "doi:10.1088/0004-6256/147/4/87",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Tokovinin (2014), From binaries to multiples II: its multiplicity fractions set the fifth-body rate f5 = 0.2 used in the forecast's Bayes factors."
+    },
+    {
+      "target": "doi:10.1051/0004-6361:20078357",
+      "relations": [
+        "uses"
+      ],
+      "reason": "van Leeuwen (2007), the Hipparcos new reduction whose intermediate astrometric data give the TGV-22 clock-B shift and the host calls."
+    },
+    {
+      "target": "doi:10.1117/1.JATIS.1.1.014003",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Ricker et al. (2015), the TESS mission, whose light curves of TGV-22 give the odd/even depths and light shares."
+    },
+    {
+      "target": "doi:10.1117/12.2233418",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Jenkins et al. (2016), the TESS Science Processing Operations Center, source of the 2-min PDCSAP light curves."
+    },
+    {
+      "target": "https://arxiv.org/abs/2110.05542",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Kunimoto et al. (2021), a Quick-Look Pipeline release paper (extended-mission sectors 27-39), cited as MAST asks for QLP products. The QLP sectors used here (9, 10 and 90) are covered by Huang et al. (2020) and by later QLP deliveries that have no paper of their own."
+    },
+    {
+      "target": "https://arxiv.org/abs/2011.06459",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Huang et al. (2020), the Quick-Look Pipeline photometry of the first two years of TESS full-frame images (sectors 9 and 10 in the independent odd/even check)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks for the Gaia data this record uses (Acknowledgements)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023, A&A 674, A1), cited as ESA asks for the Gaia DR3 data this record uses (Acknowledgements)."
+    },
+    {
+      "target": "https://www.cosmos.esa.int/web/gaia/dr4-papers",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ESA's Gaia DR4 papers page, which lists the DR4 summary paper that ESA asks to be cited for DR4 data (Acknowledgements)."
+    },
+    {
+      "target": "sci:sha256:fc51d3401607c67382390ce2274702d90e0e7c000dbeaf4833fb35580fef1a72",
+      "reason": "The project's high-resolution imaging compilation, cited for the speckle and imaging data of these systems."
+    },
+    {
+      "target": "sci:sha256:8cd664fe37baa2e9e18507b8cce18007344b62e6b16e07a90c2db7f7b379af5b",
+      "reason": "The project's adopted Hipparcos clock-indexed analysis, which supersedes the earlier stage cited here."
+    },
+    {
+      "target": "sci:sha256:03435b4f9650b0f634f6907f0a7dc4b652d8d6e2a9e9b30f960fb52e31635e85",
+      "reason": "The project's exploratory round-3 DR4 sign test, which holds the method and population results referred to here."
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig1_companion_roles.png",
+      "caption": "Pre-DR4 probability that each speckle companion is the other eclipsing pair: the value quoted before DR4 (open circle) and the value used in the registered H4 power calculation (diamond), with the exploratory DR4 reading on the right. TGV-14 and TGV-165 are contradicted, TGV-152 is supported; TGV-50 had no quoted value."
+    },
+    {
+      "path": "files/fig2_tgv22_oddeven.png",
+      "caption": "TGV-22, the 1.4686-d pair: odd minus even eclipse depth per TESS sector (units of 10^-3 of the total flux, 1-sigma errors). The work package's medians (2-min sectors) and an independent re-derivation with clock A modelled or masked all show the same parity deeper in every sector from 2019 to 2026."
+    }
+  ]
+}
