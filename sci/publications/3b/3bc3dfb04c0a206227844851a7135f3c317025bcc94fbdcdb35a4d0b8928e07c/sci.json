@@ -1,0 +1,106 @@
+{
+ "title": "Pre-registration frozen before the lane requested Gaia DR4 epoch data: DR4 photometry and XP spectra at 63 Gaia transits within 2 min of catalogued TESS flares on 56 stars, 13 forecast detectable",
+ "abstract": "This is a pre-registration. It records a rule, frozen before this lane of the project requested any Gaia Data Release 4 (DR4) data, for testing whether DR4 epoch photometry and BP/RP (XP) epoch spectra catch stellar flares that NASA's TESS satellite recorded at the moment Gaia observed the star. The targets are 63 Gaia transits inside 59 catalogued TESS flares (or within 2 minutes of them) on 56 stars (62 scoring units); 13 transits (12 units) are forecast to be strong enough to detect. The positive control, TIC 406277015, is predicted to show a G-band excess of 0.316 to 0.528. Five kill tests, an ensemble gate (9 of 12 powered units), time-slide and null-star controls, and a stop rule decide the outcome. The rule (frozen 2 December 2026) and three amendments were followed on 4 December by a transport departure, which the project's own checker called an amendment in substance, and by the sealing of the fetch and scoring code. The record discloses an episode: at 00:33 UTC on 3 December the lane was recorded as not pre-registered; about one minute later the project's main AI session overrode its own stopping rule once, and the third amendment was frozen at 01:37 UTC. Of the eight needs then listed for a future pre-registration, two were not met and two only in part. Another lane of the project downloaded DR4 catalogue rows (orbits and mean values, no epoch data) that include 18 of the 100 stars, 3 of them before the rule was frozen; no file shows this lane read them. All of this came before any DR4 request by the lane; on 7 December none had been made. Caveats: low power, nine known UNDECIDED cases, ten checker items on the rule not adopted, spectral fits not pre-registered, and times that are the project's own file stamps. AI agents (Claude Code) did all the work; no person reviewed it. Flare-catalogue and TIC values are removed, except single values quoted in prose; the shipped kappa factors encode the stars' Gaia DR2 colours and stay under ESA's terms.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "510109"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  }
+ ],
+ "keywords": [
+  "pre-registration",
+  "Gaia DR4",
+  "TESS",
+  "stellar flares",
+  "XP epoch spectra",
+  "epoch photometry",
+  "flare temperature",
+  "M dwarfs",
+  "kill tests",
+  "blind analysis"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:15bd7dbd44cbadf433772365cc09cab6a863303f7eb639d7e1d1468b3a3d6358",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The project's dr4nova pre-registration. The lane's frozen fetch manners and content check were copied from the dr4nova lane, and the pinned parse_dr4.py that the sealed fetcher uses is a byte copy of the file in that record's draft snapshot (README sections 3.5 and 3.6)."
+  },
+  {
+   "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms. This record ships identifiers and the project's own computed values and no Gaia, TIC or flare-catalogue column; its kappa factors and predicted excesses encode the stars' Gaia DR2 colours and stay under ESA's terms, not CC BY 4.0 (notice item 4; README section 8)."
+  },
+  {
+   "target": "https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/A+A/669/A15",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Yang et al. 2023 (A&A 669, A15): the TESS 2-minute flare catalogue from which the 63 in-flare transits were selected. Its values are not shipped."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/201629272",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks for the Gaia DR2 identifiers and photometry (via the TIC) and the Gaia EDR3 passbands used here (Acknowledgements)."
+  },
+  {
+   "target": "https://gea.esac.esa.int/archive/documentation/GDR4/index.html",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ESA's Gaia DR4 documentation: 23 pages saved on 2 December 2026 from which amendment 3 classifies every DR4 flag and fixes the XP integration. Quotations are replaced by their sha256 in the shipped copy."
+  },
+  {
+   "target": "doi:10.3847/1538-4357/abb5b4",
+   "reason": "Howard et al. 2020 (EvryFlare III): two-band blackbody temperature evolution of 42 superflares observed with Evryscope and TESS; the main prior work in the rule's claim wording (README section 7)."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202557252",
+   "reason": "Distefano et al. 2026: flare detection in Gaia time series; the rule forbids claiming first Gaia flare detections or temperatures (README section 7)."
+  },
+  {
+   "target": "doi:10.3847/1538-4365/ae9bbd",
+   "reason": "Chen et al. 2026: flares in eclipsing binaries from TESS and Gaia data; a neighbour that the rule asks to cite."
+  },
+  {
+   "target": "https://arxiv.org/abs/2608.22576",
+   "reason": "Zhou et al. 2026: a superflare of BP Tau caught by Einstein Probe X-ray and TESS optical observations; a neighbour that the rule asks to cite."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202039587",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Riello et al. 2021 (A&A 649, A3), Gaia EDR3 photometric content and validation: the Gaia EDR3 passbands and zero points used for the kappa factors are byte copies of its VizieR catalogue J/A+A/649/A3 (passband.dat, zeropt.dat). Not shipped."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202663209",
+   "reason": "Distefano et al. 2026, 'Gaia Data Release 4: A galactic census of stellar magnetic activity' (arXiv:2612.02744): the DR4 catalogue of flaring stars from DR4 epoch photometry, the closest neighbour of this test (README section 7)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2507.03242",
+   "reason": "Ichihara et al. 2025: a flare on EV Lac with TESS photometry and simultaneous optical spectroscopy, with blackbody temperatures through the decay; prior work found by the project's rule checker (README section 7)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2402.13885",
+   "reason": "Jackman et al. 2024: flares of CR Dra with TESS, Swift near-UV grism and ground spectroscopy, with temperature evolution; prior work found by the project's rule checker (README section 7)."
+  },
+  {
+   "target": "doi:10.3847/1538-3881/ac90cb",
+   "reason": "Rabello Soares et al. 2022: two-band blackbody temperatures of 209 flares on 69 F-K stars from CoRoT; prior work found by the project's rule checker (README section 7)."
+  }
+ ]
+}
