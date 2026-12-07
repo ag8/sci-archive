@@ -1,0 +1,112 @@
+{
+  "title": "No confirmed sub-minute flash in Euclid VIS exposures at L2: the pre-registered primary test disfavours the DWF flash rate (95% limit 0.0796 per deg² per hour, p = 0.021) but does not exclude it",
+  "abstract": "We searched single 560-s exposures of the Euclid VIS camera (Data Release 1) for flashes shorter than one exposure, to test the sub-minute optical transients reported by the Deeper, Wider, Faster programme (DWF; 4.72 x 10^5 per day over the sky, converted here to 0.477 per square degree per hour for flashes at least as bright as their fainter event, 0.44 Jy ms). Euclid observes from the Sun-Earth L2 point, where glints from Earth-orbiting satellites and debris are implausible. Three rule sets were frozen before the data they govern were read; later choices are listed in the record. The first design failed its pilot because of cosmic rays and was stopped. The second adds a pixel test calibrated on real stars, injected flashes and visual vetting; its blind test set (634 observations) gave 3 unexplained flashes and p = 0.051. An adversarial check reclassified two of them as cosmic rays and lowered the completeness by a factor 0.889, giving p = 0.021 and a 95% upper limit of 0.0796 per square degree per hour: the DWF rate is disfavoured but not excluded at the pre-registered p < 0.01. This is the record's main result. A replication with the same frozen code on 1,250 further observations and the self-calibration field found no unexplained flash. Secondary, and resting on a choice made after unblinding: combining all blind samples (172.9 square-degree hours effective) gives 0.0274 per square degree per hour (p = 0.0029), 17 times below the DWF rate, but the replication samples enter only under a reading of one injection control that was made primary after unblinding; read literally, only the primary test remains. The limit assumes a flat or red spectrum and counts only flashes without a visible counterpart. One low signal-to-noise event remains unresolved. AI agents (Claude Code) ran the analysis and separate AI agents checked it; no person viewed the candidate panels or reviewed the analysis. Euclid data are ESA's and are not redistributed: the tables hold Euclid identifiers and the project's own computed values only.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.HE"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    }
+  ],
+  "keywords": [
+    "Euclid",
+    "VIS single exposures",
+    "sub-minute optical transients",
+    "fast optical flashes",
+    "Deeper, Wider, Faster",
+    "satellite glints",
+    "Sun-Earth L2",
+    "cosmic rays",
+    "rate upper limit",
+    "pre-registration",
+    "blind test",
+    "injection recovery",
+    "adversarial check"
+  ],
+  "display": [
+    {
+      "path": "files/flash_rate_limits.png",
+      "caption": "Upper limits (95%) on the rate of flashes above 0.44 Jy ms that last less than one 560-s Euclid VIS exposure, in flashes per square degree per hour, on a log scale. Each row is one blind sample, and the last row combines them. Open orange circles are the values as the analysis agent first filed them (for the combined row: the first-filed count of 3 with the frozen machinery, as recomputed by the W check; the analysis agent filed 0.040); filled blue circles are the values after the project's adversarial checks, which reclassified two of three reported flashes as cosmic rays and lowered the completeness. For the self-calibration field and the 1,250-observation sample W the corrected limits are weaker, because the checks lowered their completeness. The grey band is the 90% range of the rate reported by the Deeper, Wider, Faster programme and the dark line its central value. The pre-registered primary test is the first row; the combined row is a secondary statistic that counts the self-calibration field and W only under the two-sample reading of an injection control. The limits assume a flat or red flash spectrum."
+    }
+  ],
+  "citations": [
+    {
+      "target": "doi:10.1093/mnras/staf1561",
+      "relations": [
+        "uses",
+        "challenges"
+      ],
+      "reason": "Goode et al. 2025 (DWF; arXiv:2509.07592): the two sub-minute events, their brightness and the rate this record tests; flashes without a Euclid-visible counterpart at that rate are disfavoured from L2 for a flat or red spectrum (secondary combined statistic)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2611.15890",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Euclid DR1 VIS processing paper: the single-exposure products used, and the stack-based cosmic-ray pass that updates only the flag and weight maps."
+    },
+    {
+      "target": "https://arxiv.org/abs/2611.16548",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Euclid DR1 spacecraft performance at L2: its Table 10 of 34 meteoroid impacts was used to veto candidates within 200 s of an impact."
+    },
+    {
+      "target": "https://arxiv.org/abs/2503.15303",
+      "reason": "Euclid Q1 VIS processing paper: single-frame cosmic-ray flagging, read when the first rule set was designed."
+    },
+    {
+      "target": "https://arxiv.org/abs/2610.09394",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Megias Homar et al.: faint sub-minute events in LSST pairs, mostly attributed to glints from orbiting debris; a glint-free L2 limit well below the DWF rate fits that reading but does not prove it."
+    },
+    {
+      "target": "https://arxiv.org/abs/2509.25947",
+      "reason": "Tanaka et al. 2025 (Tomo-e Gozen): second-timescale glints from satellites and debris; context for the glint foreground."
+    },
+    {
+      "target": "https://arxiv.org/abs/2011.03497",
+      "reason": "Nir et al. (W-FAST): a high-rate foreground of sub-second glints from geosynchronous satellites; context for the glint foreground; added by the review of this record, not by the project."
+    },
+    {
+      "target": "https://arxiv.org/abs/2310.17322",
+      "reason": "Karpov and Peloton: the rate of satellite glints in ZTF and LSST; context for the glint foreground; added by the review of this record, not by the project."
+    },
+    {
+      "target": "https://arxiv.org/abs/2612.04041",
+      "reason": "Two-station search for sub-minute optical bursts with a 95% limit of 0.028 per square degree per hour for events brighter than V about 17.5 lasting at least 60 s; found by the drafting step, not by the project; a much brighter threshold."
+    },
+    {
+      "target": "doi:10.1017/pasa.2025.10140",
+      "reason": "Freeburn et al. 2026: the first DWF DECam data release; context."
+    },
+    {
+      "target": "https://arxiv.org/abs/2609.22429",
+      "reason": "ZTF continuous-readout search at millisecond time scales; related fast-transient limits, not compared quantitatively."
+    },
+    {
+      "target": "https://ssd.jpl.nasa.gov/",
+      "relations": [
+        "uses"
+      ],
+      "reason": "JPL Horizons (Euclid state vector) and the Small-Body Identification API, used to explain candidates by known asteroids."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: data in the ESA Space Science Archives are under ESA's terms (CC BY-NC 3.0 IGO), outside the CC BY 4.0 grant of this record. The notice does not name Euclid; this record treats Euclid DR1 as ESA archive data and ships Euclid identifiers and the project's own computed values only."
+    }
+  ]
+}
