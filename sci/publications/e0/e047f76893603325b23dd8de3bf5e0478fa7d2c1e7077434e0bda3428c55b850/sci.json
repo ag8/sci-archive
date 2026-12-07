@@ -1,0 +1,178 @@
+{
+  "title": "No twin-confirmed flash in 0.09-deg² boxes on 2,804 simultaneous Harvard plate pairs (1949-54): 95% limit 0.032 per deg² h at ≥ 1,000 Jy s (0.056-0.138 at 20,000-35,786 km), too bright to test VASCO",
+  "abstract": "Some 1950s Palomar Sky Survey (POSS-I) plates show point sources that are missing from later catalogues. VASCO papers propose that some are sub-second glints from objects in high Earth orbit; critics argue that emulsion defects can explain them. A single plate cannot tell a flash from a defect, but a second plate exposed at the same time can. In 0.09-deg² boxes at 285 random sky positions (about 23.5 deg² of sky), we searched 2,804 pairs of Harvard plates exposed simultaneously by two cameras (DASCH Data Release 7), dated 1949-01 to 1954-06. A point source counted only if it appeared on both plates with consistent brightness and was absent from at least 5 deep plates of other dates. None of 27,268 classified source rows passed. For sources at about lunar distance or beyond, the 95% upper limit is 0.032 flashes per deg² per hour at B-band fluence of at least 1,000 Jy s (R about 9.2 on a 50-minute POSS-I plate for a sunlight-coloured flash) and 0.057 at B-band fluence of at least 398 Jy s (R about 10.2). Most pairs (78%) combine two different New Mexico meteor cameras, which Harvard ran as double-station pairs inferred to be about 25 km apart, so for sources at 20,000-35,786 km altitude the limits weaken to 0.056-0.138 and 0.098-0.223. The project's adversarial check corrected the first-filed limit of 0.022 and the dates. The VASCO candidates are at R 17-19, 7 to 10 magnitudes fainter, so this test does not reach them: it excludes only a VASCO-like population whose cumulative counts stay nearly flat towards bright magnitudes (slope below about 0.01-0.09 per magnitude), which we judge implausible but cannot test. The test was not pre-registered, and the classifier changed during the run. AI agents (Claude Code) did the analysis, the check and the writing; no person reviewed it. No DASCH photometry, plate limits or plate times are shipped; the tables hold plate identifiers and values computed from DASCH data.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.EP"
+    }
+  ],
+  "keywords": [
+    "photographic plates",
+    "DASCH",
+    "Harvard plate collection",
+    "simultaneous plate pairs",
+    "optical flashes",
+    "transient rate upper limit",
+    "VASCO",
+    "POSS-I",
+    "emulsion defects",
+    "glints",
+    "geostationary orbit",
+    "double-station meteor cameras",
+    "parallax",
+    "null result"
+  ],
+  "display": [
+    {
+      "path": "files/flash_limits.png",
+      "caption": "Upper limits on short point flashes from simultaneous Harvard plate pairs (1949-1954), against the VASCO rate. The horizontal axis is the R magnitude that a sunlight-coloured flash of a given fluence would have on a 50-minute POSS-I plate. Grey dashed line: the limit as first filed, now superseded. Blue points: the corrected 95% limits for sources at about lunar distance or beyond (0.057 and 0.032 per square degree per hour). Orange bars: the corrected limits for sources at 20,000-35,786 km altitude, over three assumptions about which camera pairs were two-station pairs (the 20,000 km values scaled by this record). Green bar: the mean rate of the 5,399 VASCO set-R candidates, most of which are at R 17 to 19. Dotted line: that rate placed at R 20 (the POSS-I plate limit) and extrapolated to bright magnitudes with a slope of 0.6 per magnitude, the value for sources spread uniformly in space. Dash-dot line: the same with a flat slope. Only a nearly flat bright tail would reach the plate limits."
+    }
+  ],
+  "citations": [
+    {
+      "target": "doi:10.1093/mnras/stac1552",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Solano, Villarroel and Rodrigo 2022 (arXiv:2206.00907): the 5,399 POSS-I set-R candidates and their R 17-19 magnitude range, used for the VASCO rate."
+    },
+    {
+      "target": "https://arxiv.org/abs/2601.21946",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Watters et al. 2026: POSS-I plate count and usable area used for the rate, the 107,875-candidate set V, and the critique of the VASCO claims."
+    },
+    {
+      "target": "doi:10.1038/s41598-021-92162-7",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Villarroel et al. 2021 (arXiv:2106.11780): the 50-minute POSS-I exposure and the proposal of sub-second glints from objects near GEO."
+    },
+    {
+      "target": "https://arxiv.org/abs/2609.05105",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Villarroel et al. 2026: infers characteristic source altitudes of about 20,000-25,000 km and, from a second estimate, about 20,000-35,000 km (into geosynchronous orbit), and flash durations of about 320 ms; motivates the near-Earth limits at 20,000-35,786 km."
+    },
+    {
+      "target": "https://arxiv.org/abs/2602.15171",
+      "reason": "Villarroel et al. 2026: reply to Watters et al.; context."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/ab570f",
+      "reason": "Villarroel et al. (arXiv:1911.05068): the VASCO project's first paper; context."
+    },
+    {
+      "target": "doi:10.1016/j.actaastro.2022.01.039",
+      "reason": "Villarroel et al. (arXiv:2110.15217): plate-archive strategy for glints from objects near GEO; context."
+    },
+    {
+      "target": "https://arxiv.org/abs/2507.15896",
+      "reason": "Villarroel, Solano and Marcy 2025: image profiles of POSS-I transients; context."
+    },
+    {
+      "target": "https://arxiv.org/abs/2608.26371",
+      "reason": "Yang and Villarroel 2026: a multi-observatory parallax test is not feasible for the 1950 and 1952 events for lack of a simultaneous second-site plate; prior art (section 7)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2603.20407",
+      "reason": "Busko 2026: Hamburg plate pairs taken about 30 min apart (sequential, not simultaneous); prior art (section 7)."
+    },
+    {
+      "target": "doi:10.33232/001c.172381",
+      "reason": "Busko 2026 (arXiv:2606.08319): coma profiles of POSS transients; related, no overlap."
+    },
+    {
+      "target": "https://arxiv.org/abs/2604.16470",
+      "reason": "Cann 2026: uses DASCH DR7 limiting magnitudes as an artefact control, not transients; prior art (section 7)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2604.04810",
+      "reason": "Hayes 2026: independent recovery of 63.9% of set R; context."
+    },
+    {
+      "target": "doi:10.1017/S1743921312000166",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Grindlay et al. 2012 (arXiv:1211.1051), Opening the 100-Year Window for Time-Domain Astronomy: the principal DASCH citation, as given by https://dasch.cfa.harvard.edu/citing/ (read 2026-12-07)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2501.12977",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Williams 2025: DASCH Data Release 7, the plate data searched here."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice. Plate data came from DASCH, whose terms the project files do not state; this record ships only plate identifiers and values the project computed, and the DASCH inputs stay under DASCH's terms."
+    },
+    {
+      "target": "doi:10.1086/671760",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Tang et al. 2013: DASCH photometry pipeline, the source of the plate magnitudes and limits used here."
+    },
+    {
+      "target": "https://arxiv.org/abs/0811.2005",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Laycock et al.: DASCH initial photometry and astrometry."
+    },
+    {
+      "target": "https://archive.org/stream/dli.ernet.242891/242891-Meteor%20Astronomy_djvu.txt",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Lovell, Meteor Astronomy (Oxford, 1954): the Harvard double-station meteor cameras, their New Mexico stations and rotating shutters, used for the parallax correction."
+    },
+    {
+      "target": "https://ntrs.nasa.gov/citations/19650018936",
+      "relations": [
+        "uses"
+      ],
+      "reason": "SAO Special Report 173: the double-station meteor-camera separation (20 km or more) used in the parallax check."
+    },
+    {
+      "target": "doi:10.1017/S0252921100035399",
+      "reason": "Greiner et al. 1995 (IAU Colloq. 151): simultaneous plates from several observatories used to separate optical flashes from defects; prior art for the method."
+    },
+    {
+      "target": "doi:10.1086/132308",
+      "reason": "Schaefer 1988 (PASP): plate-based limits on optical flash rates; prior art."
+    },
+    {
+      "target": "https://arxiv.org/abs/astro-ph/9802237",
+      "reason": "Gorosabel and Castro-Tirado 1998: archival search of 8,004 Harvard plates for optical transients from GRB 970228; prior art (section 7)."
+    },
+    {
+      "target": "https://arxiv.org/abs/astro-ph/9806312",
+      "reason": "Gorosabel and Castro-Tirado 1998: archival search of 3,995 Harvard plates in the error box of GRB 910122; prior art (section 7)."
+    },
+    {
+      "target": "https://ssd.jpl.nasa.gov/horizons/",
+      "relations": [
+        "uses"
+      ],
+      "reason": "JPL Horizons ephemerides of the asteroids used as the positive control (only asteroid numbers shipped)."
+    }
+  ]
+}
