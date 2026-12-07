@@ -1,0 +1,107 @@
+{
+  "title": "Gaia DR4 addendum 5: H7, secondary pre-registered (v1.5 Sec. 22.15) (~0.02 chance passes; scorecard ~0.3-0.5 verdicts + ~0.6 list entries): H7a ORBIT_REJECTED, H7c PRIORS_OVERPREDICT, as expected",
+  "abstract": "Addendum 5 to our full-list result record (a45851cd) of the pre-registered Gaia DR4 two-clock test. The binding result does not change. It reports H7, 'secondary pre-registered (v1.5 Sec. 22.15)' in plan de487d9a: the frozen H7 rules run on DR4-minus-DR3 proper-motion changes from H7-fix, the column-rename run of addendum 2, with one more declared deviation that changes archive access only; its diff was frozen before the run wrote any output. The same rename had run twice on 3 December as B-2 (both FAILED); the analysis agent session saw their H7 summary lines (63d50686), and a hub ruling of that day calls a later change of TAP mode or timeouts post hoc. B-2's outputs, opened after the H7-fix result was read, give the same H7a, H7c and H7d verdicts; H7b was not evaluated there. Stage 09's NOT_EVALUATED stays beside it. 228 of 261 systems reached results. H7a, TGV-119: ORBIT_REJECTED, as expected. H7b, TGV-62: CONSISTENT, though its change alone is not significant. H7c, RUWE <= 1.4: PRIORS_OVERPREDICT, as expected: 4 of 91 changes significant against 38.7 from the forecast priors (P(K <= 4) = 3.7e-25); against the calibrated 8.4, recorded without a verdict, 4 is not significantly low (P 0.064, post hoc). The release check's errors exceed the frozen noise model's; the test cannot separate this from over-predicting priors. H7d, TGV-22: consistent under its limit (chi2 9.81, 2 dof, limit 11.8; chi2 probability 0.007), RA change opposite to the prediction. H7's family-wise level is about 0.02 expected chance passes; the Sec. 22.15 scorecard total is about 0.3-0.5 chance verdicts plus about 0.6 false list entries. H7 is non-binding and not a confirmation of the binding hypotheses. EXPLORATORY: 11 of the 15 lost RUWE <= 1.4 stars have DR4 acceleration solutions and no DR4 proper motion, so the registered count leaves them out by design. AI agents did the work; no person reviewed it. Gaia data are CC BY-NC 3.0 IGO; only identifiers and our own computed values are given.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4",
+    "proper-motion changes",
+    "2+2 quadruple stars",
+    "outer orbits",
+    "pre-registration",
+    "secondary tests",
+    "declared deviation",
+    "non-single-star solutions"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:a45851cd7644d23c421f7d77a2ad25339a36277c64c6546415e1046362127682",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The full-list binding result record that this addendum extends; its decision, categories and caveats stand unchanged (Section 3.4)."
+    },
+    {
+      "target": "sci:sha256:d93e33c0c2844b97d5ea7ad644cb22cab0570fdb7b2a40d3ec450ac3827d4e3d",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Addendum 1 to the full-list result; cited for the sequence of addenda."
+    },
+    {
+      "target": "sci:sha256:a6fa2ef84ac69eab732e8e4372d13ccf98a99e78f58380d681f26eaccb331271",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Addendum 2, which reported the stage-09 H7 status NOT_EVALUATED (a DR4 column rename) and the approved column-rename deviation H7-fix whose run, with deviation D-H7-a, gives the verdicts of Section 4."
+    },
+    {
+      "target": "sci:sha256:c96fcdac8103fb0be6244936711ac3b6e96d81cbf440b310b8f8f508ebea52e4",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Addendum 3, which listed H7-fix among the work still to come and gives the reporting deadlines used in Section 4.6."
+    },
+    {
+      "target": "sci:sha256:4c300723e7515fd9b4ef4cbc26c945dd30ceb37e97eb2e4372a8fae0e2382d14",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Addendum 4, which reported that H7-fix started at 14:04:14 UTC and left its result to a later addendum; this record gives that result."
+    },
+    {
+      "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The pre-registration (frozen plan), whose H7 rules (Sec. 8.8), evaluator, predictions and frozen expectations were run; its Sec. 8.9 makes H7 non-binding and its Sec. 22.15 gives the H7 row and the scorecard total quoted with H7."
+    },
+    {
+      "target": "sci:sha256:63d506861c806860868d35ad342e54c5a67ec5a6a066116502734b6365672ed2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "First-version record v0.8, which reports the two FAILED B-2 rename-only H7 attempts of 3 December, their outputs, sealed at the time, and the display of their H7 summary lines (Section 3.2), and H7 as not yet run at T0 + 72 h (Section 4.6)."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms, outside the CC BY 4.0 grant of this record, which ships only code, identifiers and the project's own computed values."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks for the Gaia data this record uses (Acknowledgements)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023, A&A 674, A1), cited as ESA asks for the Gaia DR3 data this record uses (Acknowledgements)."
+    },
+    {
+      "target": "https://www.cosmos.esa.int/web/gaia/dr4-papers",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ESA's Gaia DR4 papers page, which lists the DR4 summary paper that ESA asks to be cited for DR4 data (Acknowledgements)."
+    }
+  ]
+}
