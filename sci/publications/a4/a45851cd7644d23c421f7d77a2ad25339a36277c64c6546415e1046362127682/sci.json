@@ -1,0 +1,88 @@
+{
+  "title": "Gaia DR4 two-clock test of 267 known or candidate 2+2 quadruple stars: the full-list binding result of record is GO (deviation R-1, with caveats), superseding the interim result",
+  "abstract": "Binding result of the first complete run on the full target list of our pre-registered Gaia DR4 test of 267 known or candidate 2+2 quadruple stars (pre-registration de487d9a). Our earlier records said that this run is the result of record, whatever it says; it supersedes the interim result of the minimal-list run (status note 8338056e, Addendum 1 b87a9c0b, first-version record v0.8 63d50686). The binding decision is GO under rule R_DSpcvrTC (plan v1.5): T1 PASS (83 controls, 76 converged), pooled K and T7 confirmed 6 of 6, no decisive failure. GO means that the method passed its pre-registered control and calibration tests; it is not itself a detection, and it rests on few control members (2 evaluated K pairs; a two-clock sign check on one star). The frozen-plan run again produced no decision line (its ingest accepted 0 of 402 epoch-astrometry files), so by our published test the R-1 run is the reported result, marked deviation. Two literal plan readings give UNDECIDED instead, under which no claim would be allowed; the older non-binding rules give CONDITIONAL, under which every CLAIM would be TENTATIVE. All are reported; none is chosen. The evaluator lists four input-check problems, given as caveats. Categories: CLAIM 11, TENTATIVE 9, NO-CLAIM 242, NO-DATA 5 (interim: 10, 7, 82, 168). A CLAIM is a pre-registered category, not a confirmed discovery; per-target checks are under way. H1a supported (at its minimum of 2 CLAIMs), H1a' (robust tier A) tentatively supported, H1b none contradicted; H3 for TGV-62 not falsified (model-conditional), and the H3 red flag is not raised. A per-target table of all 267 targets is included. The record states the process departures: a DataLink gate test before the last round failed and ESA's DataLink service then returned errors, after which the project lead, on an offer by the AI analysis session, lifted the gate test before the last download round, which needed no new download. AI agents (Claude Code) ran the analysis, made the process rulings under the lead's delegation and wrote this record; no person reviewed it. No Gaia archive column is shipped.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4",
+    "epoch astrometry",
+    "eclipsing binaries",
+    "2+2 quadruple stars",
+    "photocentre",
+    "pre-registration",
+    "binding decision",
+    "full-list result",
+    "TGV-62",
+    "TIC 321471064"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The pre-registration (frozen plan v1.6) whose decision rule, frozen code, declared deviation R-1 and Sec. 10 primacy rule this record applies; its README:60 states the decision-line test used in Section 2."
+    },
+    {
+      "target": "sci:sha256:63d506861c806860868d35ad342e54c5a67ec5a6a066116502734b6365672ed2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The first-version record v0.8 (interim outcomes of the minimal-list run). This record supersedes its interim outputs and points to its sections for the method, the primacy readings (S1.2, S1.3) and the H3 conditions (S5.7)."
+    },
+    {
+      "target": "sci:sha256:8338056e033326783b39e5087a1039a0154f1f37807c24887ecbd22799ee2217",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The status note (publication 8) that made the interim binding decision public. Its interim decision is superseded here; its caveats (a)-(i) still apply where they concern the method."
+    },
+    {
+      "target": "sci:sha256:b87a9c0b39a6567262bf1f94097c144799e9940a398fd583edb43a8c5db8f407",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Addendum 1 to the status note: caveat (j), the T1 criterion (d) reading, which applies unchanged to the full-list run."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms, outside the CC BY 4.0 grant of this record. This record follows its terms: it ships identifiers and values computed by the project's frozen code, and no Gaia archive column."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks for the Gaia data this record uses (Acknowledgements)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023, A&A 674, A1), cited as ESA asks for the Gaia DR3 data this record uses (Acknowledgements)."
+    },
+    {
+      "target": "https://www.cosmos.esa.int/web/gaia/dr4-papers",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ESA's Gaia DR4 papers page, which lists the DR4 summary paper that ESA asks to be cited for DR4 data (Acknowledgements); the page gives the paper no DOI or arXiv id."
+    }
+  ]
+}
