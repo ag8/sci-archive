@@ -1,0 +1,126 @@
+{
+  "title": "Euclid VIS data show 3 stellar flares under a frozen two-exposure rule, at least 8 in all; one-exposure flare impostors on hosts fainter than I_E 27.5 below 0.026 per deg² per hour (95%, extrapolated)",
+  "abstract": "We searched the 16 visits of the Euclid self-calibration field in Euclid Data Release 1 for white-light flares on faint stars. Each visit gives about a day of VIS imaging: a 560.52-s exposure about every 20.7 minutes, most followed by an 89.52-s exposure at the same pointing. A flare had to appear in a long exposure and again in the following short one, which a single cosmic ray cannot pass; chance coincidences were measured with time-shifted and dimming pairs. The rule was frozen before the real candidate list was computed, and its strict tier was chosen from those null pairs only. In 474,889 star-visits (46,792 point sources, 4.92 million star-hours) the frozen rule finds 3 flares of 0.83-1.37 mag in the 560-s exposure. A post-hoc criterion adds 4, and the project's independent check found 1 more real flare that the pixel test had lost: at least 8 real flares (0.57-1.37 mag; hosts I_E 19.2-23.2), all re-measured as real from the detector pixels. None reaches the 1.75-mag amplitude a one-exposure impostor needs. The check showed that a +12.5-sigma near-infrared excess claimed for the highest-S/N flare is an artefact; one tier-A flare (and one post-hoc flare) still meets that control. Extrapolating the measured limit on such large flares (none seen) to hosts fainter than I_E 27.5, where no star was monitored, we bound the rate of stellar flares that could pose as one-exposure optical flashes at below 0.026 per square degree per hour (95%), under unverified assumptions; without a host cut the bound is 0.161. The check corrected the bound up from 0.016. Spectral types, distances (except one Gaia parallax) and rates against Galactic height were not measured. AI agents (Claude Code) did the analysis, the check and the writing; no person reviewed them. Euclid and Gaia data are ESA data, so the record ships only identifiers and our own computed values.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    }
+  ],
+  "keywords": [
+    "Euclid",
+    "VIS",
+    "self-calibration field",
+    "stellar flares",
+    "white-light flares",
+    "M dwarf candidates",
+    "cosmic rays",
+    "optical flashes",
+    "impostor rate",
+    "pre-registration"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: ESA data (Gaia; here also Euclid, treated the same way) stay under their providers' terms, outside the CC BY 4.0 grant of this record. This record ships identifiers and the project's own computed values, and no Euclid or Gaia archive column, light curve or image."
+    },
+    {
+      "target": "sci:sha256:b44654a646f3c6b7bd499fbd9ccdf018fea754ab92069b805515e8f8f6ff9102",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The project's Euclid VIS flash search (separate record). This record supplies its stellar-flare impostor bound and describes its probable one-exposure flare W594743 (Sections 4.4 and 6)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202450810",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Euclid mission overview (Euclid Collaboration, Mellier et al. 2025, A&A 697, A1), cited for the Euclid DR1 VIS and NISP data this record uses (Acknowledgements)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks for the Gaia data this record uses (host parallax, known variables)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023, A&A 674, A1), cited as ESA asks for Gaia DR3 data."
+    },
+    {
+      "target": "https://arxiv.org/abs/1612.05560",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Pan-STARRS1 Surveys (Chambers et al. 2016), the source of the host colours (i-z)."
+    },
+    {
+      "target": "doi:10.26131/IRSA551",
+      "relations": [
+        "uses"
+      ],
+      "reason": "CatWISE2020 Catalog at IRSA, joined to the flare hosts (no value used in the claims)."
+    },
+    {
+      "target": "doi:10.1088/0004-637X/797/2/122",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Davenport et al. 2014 (Kepler Flares II), the flare template used for the injection-recovery completeness."
+    },
+    {
+      "target": "https://arxiv.org/abs/2611.21896",
+      "reason": "Nearest prior Euclid DR1 work on stellar activity found by the project (H-alpha activity of M7-L1 dwarfs, not flares); cited in the novelty statement."
+    },
+    {
+      "target": "doi:10.1088/0004-6256/138/2/633",
+      "reason": "Kowalski et al. 2009 (arXiv:0906.2030): flare rates of M dwarfs in SDSS Stripe 82, with the flaring fraction correlated with Galactic height; prior art for faint-star white-light flare rates (Section 7)."
+    },
+    {
+      "target": "https://arxiv.org/abs/1012.0577",
+      "reason": "Hilton et al. 2010, The Galactic M Dwarf Flare Rate: a model of flare rates along a line of sight, including flares that appear as optical transients; prior art (Section 7)."
+    },
+    {
+      "target": "doi:10.1093/mnras/stab1798",
+      "reason": "Webb et al. 2021 (arXiv:2106.13026): stellar flares in fast-cadence DECam imaging of the Deeper, Wider, Faster programme, with flaring fraction against Galactic height; prior art (Section 7)."
+    },
+    {
+      "target": "doi:10.1088/0004-637X/754/1/4",
+      "reason": "Osten et al. 2012 (arXiv:1205.1485): flares on faint stars (V = 20-28) in HST/ACS SWEEPS imaging; prior art for faint-star flares in deep space-based imaging (Section 7)."
+    },
+    {
+      "target": "doi:10.1086/505423",
+      "reason": "Kulkarni & Rau 2006 (arXiv:astro-ph/0604343): M-dwarf flares as the dominant foreground of fast optical transient searches; prior art for the impostor question (Section 7)."
+    },
+    {
+      "target": "doi:10.1088/0004-637X/779/1/18",
+      "reason": "Berger et al. 2013 (arXiv:1307.5324): fast optical transients in Pan-STARRS1 Medium-Deep data, required in consecutive exposures, most identified as M-dwarf flares; prior art for two-exposure confirmation (Section 7)."
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig1_flare_sample.png",
+      "caption": "The flares found in the 16 Euclid self-calibration-field visits. Each point is one flare or flare-like event: its brightening in the 560-s VIS exposure (in magnitudes) against the quiet brightness of its star (I_E). Blue dots are the 3 flares of the frozen rule. Orange squares are the 4 flares added by a post-hoc criterion. The filled green triangle is a real flare that the independent check found after the pixel test had lost it; the open triangle is a flare-like event the check could not confirm. Dashed lines mark the post-hoc and tier-A amplitude cuts and the 1.75-mag amplitude a flare would need to pose as a single-exposure flash. No flare comes near it. Labels give the Euclid visit and the project source number (table in files/flares.csv)."
+    },
+    {
+      "path": "files/fig2_impostor_rate.png",
+      "caption": "The extrapolated 95% upper bound on stellar flares that could pose as single-exposure flashes, per square degree per hour, for hosts fainter than I_E 27.5 (no star that faint was monitored). Grey: the analysis's estimator as run (0.016); its 95% construction was finalized after the real flare list was read. Blue: the corrections made by the independent check, step by step, to the adopted 0.026 (diamond). Below the line: how the adopted value changes with a steeper amplitude weighting, a shallower host veto (I_E 26.8) or a steeper amplitude extrapolation. The dashed line is the placeholder (0.05) that the flash search used before this measurement. Values in files/impostor_rate_ladder.csv."
+    }
+  ]
+}
