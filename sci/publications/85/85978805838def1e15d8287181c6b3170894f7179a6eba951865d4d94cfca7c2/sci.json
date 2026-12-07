@@ -1,0 +1,157 @@
+{
+  "title": "Re-timing eight published 2+2 light-travel-time orbits: consistent for K22-TGV-1 and V597 And, not reproduced for S1 Cas; GSC 01949-01700 follows the published figure, not the table's periastron epoch",
+  "abstract": "In a 2+2 quadruple star, two eclipsing binaries orbit each other, so their eclipses arrive early and late in opposite senses (the light-travel-time effect). We fitted our own eclipse times of eight such systems with the outer orbits published by Kolar et al. 2026 (MNRAS 547, stag417) and Zasche et al. 2024 (A&A 687, A6), scaled by a free factor s (s = 1: published amplitude and phase). This is an exploratory re-analysis, not an independent check: our TESS, ASAS-SN and ZTF times re-measure data both papers used; at most one Gaia DR3 timing per pair (none for V597 And and J2333+6150) is new. Consistent: K22-TGV-1, s = 1.16 ± 0.09 and 1.49 ± 0.13 (1.05 ± 0.21 without TESS sector 86), but only 27% of its 33.5-yr mean period is covered; V597 And, s = 1.01 ± 0.24 and 1.17 ± 0.24, reproduced from the paper's own ASAS-SN data. We correct our pre-registration's \"confirmed by our timing\" for both. GSC 01949-01700 pair A: s = 0.09 ± 0.08 with the published periastron epoch, but the paper's own O-C figure implies an epoch about 2000 d later (probably a table typo), and with that epoch our times fit the published timing model; a free period barely tells it from a line. Not reproduced: S1 Cas, s = -0.07 ± 0.20 and 0.11 ± 0.19, and a sinusoid of any phase at the published 6.05-yr period has 1.8 ± 1.3 and 1.7 ± 2.0 min against the published 9.2 and 10.8 min. For ASASSN-V J233336.79+615012.0 the 7-yr signal is strong in pair A (s = 0.91 ± 0.03); pair B varies too, but about a quarter cycle out of phase rather than as the mirror image an A-B orbit would give (s = -0.16 ± 0.03). Three more systems are inconclusive or only partly testable. The cause of the S1 Cas disagreement is unknown; our own timing may be at fault, and we did not compare with K26's O-C diagram or check blending. Not pre-registered. AI agents (Claude Code) did the analysis, an adversarial AI check, a fact check and the writing; no person reviewed it. Gaia DR3 enters only as derived eclipse times and correlation statistics (CC BY-NC 3.0 IGO).",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    }
+  ],
+  "keywords": [
+    "2+2 quadruple stars",
+    "eclipsing binaries",
+    "eclipse timing variations",
+    "light-travel-time effect",
+    "outer orbits",
+    "re-analysis",
+    "TESS",
+    "ASAS-SN",
+    "ZTF",
+    "Gaia DR3",
+    "V597 And",
+    "S1 Cas",
+    "GSC 01949-01700",
+    "exploratory analysis"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+      "relations": [
+        "uses",
+        "challenges"
+      ],
+      "reason": "The project's pre-registration (frozen plan v1.6). It already quotes four of the scale factors here (S1 Cas s_A, GSC 01949-01700 s_A, V597 And s_A and s_B; its GSC 01949-01700 s_A and registered H2 orbit use Zasche et al. 2024's tabulated periastron epoch, which this record finds is probably a typo, and no registered verdict changes), holds the frozen leave-one-season-out validation levels (rule H8.1) cited in Section 4.5, and had set K26's single-pair J2333+6150 orbit aside as the A-B orbit. This record corrects its descriptive wording that the V597 And and K22-TGV-1 orbits are 'confirmed by our timing' (now 'reproduced from the paper's own ASAS-SN data' and 'consistent with, amplitude not pinned down'). Nothing in this record was registered there."
+    },
+    {
+      "target": "sci:sha256:d93e33c0c2844b97d5ea7ad644cb22cab0570fdb7b2a40d3ec450ac3827d4e3d",
+      "relations": [
+        "uses",
+        "supports"
+      ],
+      "reason": "Addendum to the full-list result: its exploratory note that the 7-yr pair-A timing signal of J2333+6150 cannot be the orbit of the two pairs (argued from Kepler's law at the DR4 separation). This record supports it with a timing argument: pair B does not show the mirror-image signal."
+    },
+    {
+      "target": "sci:sha256:a45851cd7644d23c421f7d77a2ad25339a36277c64c6546415e1046362127682",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The published full-list DR4 result. It lists J2333+6150 as a CLAIM (S/N 5.1; 3.74 in its S1 reml_full variant) and S1 Cas, K22-TGV-1, GSC 01949-01700 and V597 And as not detected (S/N 2.33, 0.11, 0.23 and 4.77); this exploratory timing record does not change any binding category."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms, outside the CC BY 4.0 grant of this record. This record ships Gaia DR3 source identifiers and eclipse times the project derived from DR3 epoch photometry, and no Gaia archive value."
+    },
+    {
+      "target": "doi:10.1093/mnras/stag417",
+      "relations": [
+        "uses",
+        "supports",
+        "challenges"
+      ],
+      "reason": "Kolar et al. 2026, 'Study of doubly eclipsing quadruples - I. Methodology and results for 10 Northern sky systems'. Its outer orbits of K22-TGV-1 (S1 Cam), K22-TGV-3 (S1 Cnc), S1 Cas, S3 Cas and S6 Cyg are re-fitted here. Our re-timing of largely the same survey data is consistent with the S1 Cam orbit (amplitude not pinned down) and with the single-pair treatment of S3 Cas, but does not reproduce the 9-11 min anti-phase signal of S1 Cas; the cause is not known."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202450400",
+      "relations": [
+        "uses",
+        "supports",
+        "challenges"
+      ],
+      "reason": "Zasche et al. 2024 (arXiv:2407.01160), Eight new 2+2 doubly eclipsing quadruple systems detected: the outer orbits of V597 And, GSC 01949-01700 and ZTF J171602.61+273606.5 re-fitted here. Our re-timing reproduces the V597 And model from the same ASAS-SN data; for GSC 01949-01700 pair A our times do not follow the ephemeris of the published table but do follow the orbit drawn in the paper's own O-C figure, which implies a periastron epoch about 2000 d later than the table's (probably a typo); the Gaia DR3 G comparison used the table epoch and is not redone here."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202346848",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Zasche et al. 2023 (arXiv:2306.10849), 'Detection of seven 2+2 doubly eclipsing quadruple systems': the published circular orbit of J1029-5224, which the project did not test; the record reports the adversarial check's exploratory aside on it."
+    },
+    {
+      "target": "doi:10.1117/1.JATIS.1.1.014003",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The TESS mission paper (Ricker et al. 2015), cited for the TESS light curves from which eclipse times were measured."
+    },
+    {
+      "target": "doi:10.1088/0004-637X/788/1/48",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Shappee et al. 2014, cited as ASAS-SN asks for the Sky Patrol light curves from which eclipse times were measured."
+    },
+    {
+      "target": "doi:10.1088/1538-3873/aa80d9",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Kochanek et al. 2017, the ASAS-SN light-curve server paper, cited as ASAS-SN asks."
+    },
+    {
+      "target": "doi:10.1088/1538-3873/aaecbe",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Bellm et al. 2019, the ZTF system overview, cited for the ZTF DR23 light curves from which eclipse times were measured."
+    },
+    {
+      "target": "doi:10.1088/1538-3873/aae8ac",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Masci et al. 2019, ZTF data processing, products and archive, cited for the ZTF light curves."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016), cited as ESA asks for the Gaia DR3 epoch photometry from which one eclipse time per pair was derived."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023), cited as ESA asks for Gaia DR3 data."
+    },
+    {
+      "target": "https://www.cosmos.esa.int/web/gaia/dr4-papers",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ESA's Gaia DR4 papers page, which lists the DR4 summary paper that ESA asks to be cited for DR4 data; this record quotes DR4-derived values from the project's results (Sections 4.3 and 4.5)."
+    },
+    {
+      "target": "sci:sha256:03435b4f9650b0f634f6907f0a7dc4b652d8d6e2a9e9b30f960fb52e31635e85",
+      "reason": "The project's exploratory round-3 DR4 analysis, which reports the DR4 separation quoted here."
+    },
+    {
+      "target": "sci:sha256:65a6d1bac1fc2fd74bf4243ae2506ffffcfd231468e454b8690019b7d39b8774",
+      "reason": "The project's note on the ASAS-SN Sky Patrol time stamps, the source of the +4.17 min correction applied to ASAS-SN times here."
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig_oc_vs_published_ltte.png",
+      "caption": "Our eclipse-time O-C points (TESS, ASAS-SN, ZTF, Gaia DR3; open markers clipped) for both pairs of five 2+2 quadruples, after removing fitted offsets and slope, with the fitted LTTE curve (solid, scale s) and the published curve at s = 1 (dashed). K22-TGV-1 and V597 And follow the published curves; S1 Cas does not; for GSC 01949-01700 pair A both curves use the published elements with the periastron epoch moved 2000 d later, as the paper's own O-C figure implies (the table's epoch is probably a typo; README Section 4.2), and our ground-based points follow them; for J2333+6150 pair B the dashed curve is the mirror image of the pair-A curve, which pair B does not follow. Clipped points far off scale are not drawn (listed in the README)."
+    }
+  ]
+}
