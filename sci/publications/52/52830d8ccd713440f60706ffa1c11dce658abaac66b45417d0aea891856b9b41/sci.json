@@ -1,0 +1,153 @@
+{
+  "title": "No lensed-supernova candidate in transient reports at 24,082 Euclid DR1 strong-lens candidates, but the method had no power: 0 of 167 detectable simulated lensed SNe Ia beat the chance threshold",
+  "abstract": "We matched the 24,082 grade A, B and C strong-lens candidates of the Euclid DR1 ECLIPSE catalogue against public transient reports and alerts: 141,444 Transient Name Server objects (2016 to November 2026), ZTF alerts through the ALeRCE and Fink brokers at 31,108 positions north of Dec -31, and Fink LSST alerts at 53,324 positions (LSST alerts so far cover little of the footprint). Chance rates came from 149,377 control positions (30-arcsec offsets, rejected grade-X candidates and matched Euclid galaxies). A rule frozen before any lens hit was scored gives 0 candidates, but with its control-derived thresholds it could only flag a transient more than 8.2 mag brighter than an SN Ia at the deflector redshift, so this zero carries almost no information. Three of 15,072 grade A/B lenses carry a transient-like hit, against 7 of 120,135 matched galaxies. The best hit, AT 2022faw (S_L 3.80 mag, look-elsewhere p 0.18), is a MASTER report that an independent AI check found spurious or unrelated. Another hit is most likely variability of a known lensed quasar (inferred from its position). The declared injection control failed: none of 167 detectable two-image SN Ia injections exceeded the 95th percentile of control chance hits (S_L 4.12), a margin that rests on the two highest of 9 control hits. Matching lens catalogues to transients and the luminosity-excess statistic are not new (Goldstein & Nugent 2017; Magee et al. 2023). The lens whose quasar the search first called a probable new lensed quasar is already in the ECLIPSE A paper. AI agents (Claude Code) did the search, the check and this record; no person reviewed it. Euclid, Gaia, TNS and broker data stay under their providers' terms; files hold identifiers and our own computed values only.",
+  "categories": [
+    {"scheme": "anzsrc-for-2020", "code": "5101"},
+    {"scheme": "arxiv", "code": "astro-ph.CO"},
+    {"scheme": "arxiv", "code": "astro-ph.HE"}
+  ],
+  "keywords": [
+    "strong gravitational lensing",
+    "lensed supernovae",
+    "Euclid DR1",
+    "ECLIPSE",
+    "transients",
+    "Transient Name Server",
+    "ZTF",
+    "LSST alerts",
+    "null result",
+    "injection test",
+    "chance coincidence",
+    "AT 2022faw"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": ["uses"],
+      "reason": "The hub licence notice. Euclid, Gaia and other ESA data, TNS reports and broker alert data stay under their providers' terms, outside this record's CC BY 4.0 grant; this record ships identifiers and values computed by the project only."
+    },
+    {
+      "target": "doi:10.5281/zenodo.19654904",
+      "relations": ["uses"],
+      "reason": "The ECLIPSE Euclid DR1 strong-lens catalogue, deflector redshifts, lens models and cutout scores (Zenodo record), the target and grade-X control list of this search."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2611.15883",
+      "relations": ["uses"],
+      "reason": "ECLIPSE A (Euclid Collaboration 2026), the strong-lens catalogue paper. Its Fig. 9i already shows lens L006180 as a candidate lensed AGN, so our by-product on that lens is not new."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2611.15886",
+      "relations": ["uses"],
+      "reason": "ECLIPSE B (Euclid Collaboration 2026), the discovery pipeline whose network scores rate the matched control galaxies as non-lenses (median ensemble score 0.0; 829 flagged by the networks; the 1 seen by experts was graded X)."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2611.15877",
+      "relations": ["uses"],
+      "reason": "ECLIPSE D (Euclid Collaboration 2026), source of the deflector photometric redshifts and SIE Einstein radii used for the matching radius and the luminosity excess."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202451082",
+      "relations": ["uses"],
+      "reason": "Townsend et al. 2025, candidate lensed SNe Ia in the ZTF archive; their candidates were placed against the Euclid DR1 footprint (two, ZTF22aadeqlh and ZTF20achutix, lie in it; neither is within an ECLIPSE match radius)."
+    },
+    {
+      "target": "doi:10.1093/mnras/stad2263",
+      "relations": ["uses"],
+      "reason": "Magee et al. 2023, lensed-SN search in ZTF public data. It already crossmatched known and candidate lenses with ZTF transients (three chance coincidences) and tested selections that included absolute magnitude at the host redshift, which gave mostly AGN, bogus detections and unlensed supernovae; prior art for this record's method. Their candidates were also placed against the Euclid DR1 footprint (three lie in it)."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2604.27511",
+      "relations": ["uses"],
+      "reason": "Park et al. 2026, lensed-SN candidates from blended light curves; placed against the Euclid DR1 footprint."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2608.07470",
+      "relations": ["uses"],
+      "reason": "Sheu et al. 2026: J0316-4106 is a triply imaged lensed quasar with z_d 0.686 and z_s 2.647; used to identify the lens hit AT 2022aduq and to rescore it in the check."
+    },
+    {
+      "target": "doi:10.1088/0004-6256/135/2/520",
+      "relations": ["uses"],
+      "reason": "Oguri et al. 2008, discovery of the lensed quasar SDSS J1524+4409, recovered here as a persistent ZTF variable."
+    },
+    {
+      "target": "doi:10.21105/astro.2308.01505",
+      "relations": ["uses"],
+      "reason": "Flesch 2023, the Milliquas v8 quasar catalogue, used for the lensed-AGN positive control."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201833910",
+      "relations": ["uses"],
+      "reason": "Planck 2018 cosmological parameters (Planck18 cosmology) used for the distance modulus in the luminosity excess."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2602.18173",
+      "reason": "Duffy et al. 2026 (preprint), an automated system to match Rubin alerts to Euclid observations: related prior work on transients in Euclid data."
+    },
+    {
+      "target": "doi:10.3847/2041-8213/834/1/L5",
+      "reason": "Goldstein & Nugent 2017 proposed flagging supernovae whose absolute magnitude at the apparent host's photometric redshift is far brighter than an SN Ia; the luminosity excess S_L of this record is that method."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/acd1e4",
+      "reason": "Sheu et al. 2023, a targeted retrospective lensed-supernova search at 5,807 known lenses and candidates in archival DECam data: prior art for searching known lenses for transients."
+    },
+    {
+      "target": "doi:10.1093/mnras/stae2103",
+      "reason": "Craig et al., the Las Cumbres Observatory Lensed Supernova Search, which monitored 114 known galaxy-galaxy lenses for two years and found no plausible lensed supernova: prior art for searching known lenses."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/aad5ea",
+      "reason": "Shu et al. 2018 proposed finding lensed supernovae by monitoring known galaxy-scale strong lenses: prior art for this approach."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2407.04080",
+      "reason": "Sainz de Murieta et al. 2024 forecast lensed transients in galaxy-galaxy lenses and concluded that monitoring Euclid lenses is a plausible alternative to searching the entire LSST alert stream: prior art for this approach."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2406.00052",
+      "reason": "Sagués Carracedo et al. 2024, detectability of strongly lensed supernovae in ZTF with the magnification method: related prior work on what ZTF can detect."
+    },
+    {
+      "target": "https://ui.adsabs.harvard.edu/abs/2022TNSTR.770....1T",
+      "relations": ["uses"],
+      "reason": "MASTER discovery report of AT 2022faw, the best lens hit, which the check found spurious or unrelated."
+    },
+    {
+      "target": "https://ui.adsabs.harvard.edu/abs/2022TNSTR3639....1T",
+      "relations": ["uses"],
+      "reason": "ATLAS discovery report of AT 2022aduq, at the position of the lensed quasar J0316-4106."
+    },
+    {
+      "target": "https://ui.adsabs.harvard.edu/abs/2025TNSTR3927....1H",
+      "relations": ["uses"],
+      "reason": "GW-MMADS discovery report of AT 2025yzr, an unclassified transient consistent with an unlensed supernova in a deflector's outskirts."
+    },
+    {
+      "target": "https://ui.adsabs.harvard.edu/abs/2022TNSAN.124....1G",
+      "reason": "ZTF superluminous supernova candidates AstroNote, which lists ZTF22aadeqlh (AT 2022fwi), the gold lensed-SN Ia candidate of Townsend et al. (2025) that lies inside the Euclid DR1 footprint."
+    },
+    {
+      "target": "https://www.wis-tns.org",
+      "relations": ["uses"],
+      "reason": "The Transient Name Server, source of the public transient reports searched."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": ["uses"],
+      "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016), cited as ESA asks for the Gaia DR3 values the check used."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": ["uses"],
+      "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023), cited as ESA asks for the Gaia DR3 values the check used."
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig1_SL_injection_control.png",
+      "caption": "Why the injection control failed. Horizontal axis: luminosity excess S_L, how much brighter a transient is than a type Ia supernova at the deflector's redshift. Top row: the 167 detectable simulated two-image lensed SNe Ia (vertical jitter only for visibility). Middle row: the 9 transient-like chance hits on control positions; the dashed line is their 95th percentile (S_L 4.12), which the frozen rule required 95% of detectable injections to beat (the injection control). None did. Bottom row: the two scored lens hits (filled) and, open, the check's rescoring of AT 2022aduq, most likely variability of a known lensed quasar, with its published deflector redshift. The rule's tier-2 threshold for lens hits is S_L > 8.21 (dotted), far to the right of every injection and hit."
+    }
+  ]
+}
