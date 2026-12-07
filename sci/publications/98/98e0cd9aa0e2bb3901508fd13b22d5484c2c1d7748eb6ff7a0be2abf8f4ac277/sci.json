@@ -1,0 +1,129 @@
+{
+  "title": "Gaia DR3: nearby RR Lyrae at median G 13.3-13.6 crossing G = 13 have RUWE > 1.4 in 43% (89/207) vs 1% (1/90) for those staying fainter; bright ones that never cross also show raised RUWE; cause open",
+  "abstract": "Gaia changes the way it reads out a star (its window class) at G = 13 in on-board magnitude. In Gaia DR3, RR Lyrae whose brightness swings across this edge often have RUWE > 1.4, the usual flag of a poor single-star astrometric fit. Among RR Lyrae with parallax over error above 10, amplitude above 0.5 mag and median G 13.3-13.6, 89 of 207 whose single-transit magnitudes cross G = 13 have RUWE > 1.4, against 1 of 90 that stay fainter (Fisher p 3.6e-16); in the project's frozen sample the rates are 44.5% of 649 against 6.4% of 609. Crossers have larger amplitudes, but the contrast holds at matched amplitude (20 of 67 against 0 of 22). Crossing itself is not isolated: at median G 12.6-13.0, crossers (21%) do not differ from RR Lyrae that stay brighter than G 13 (8 of 44, 18%; p 0.83), although most of those would cross the on-board edge. Field stars not flagged as variable show no comparable step; classical Cepheids show a weaker one. The cause is open. Eclipsing binaries crossing G = 13 exclude a common window-class offset of 0.25 mas or more (95% limit 0.096 mas at baseline, 0.19 mas in the loosest variant), though some variants support a smaller one. The step is stronger for RR Lyrae with larger colour changes, partly because these have larger amplitudes. AI agents found the step, an independent AI verifier confirmed it, and this record re-ran all 103 of the verifier's counts. The project's pre-registration (de487d9a) already stated the step in summary and registers a DR4 test, PU1, of per-window-class offsets in 649 RR Lyrae crossers; it has not been run. The novelty check was limited to arXiv abstracts. AI agents (Claude Code) did the analysis, the checks and the writing; no person reviewed it. Only Gaia source identifiers and our own counts are shipped; Gaia data stay under ESA's terms.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    }
+  ],
+  "keywords": [
+    "Gaia DR3",
+    "RUWE",
+    "astrometric systematics",
+    "window class",
+    "RR Lyrae stars",
+    "classical Cepheids",
+    "variable stars",
+    "Gaia DR4 epoch astrometry",
+    "pre-registration"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The project's pre-registration (frozen plan v1.6; signed timestamp 2026-12-02T08:58:21Z). Its Appendix K S4.1 registers the DR4 test PU1 described in Section 6 of this record, with the frozen sample and evaluator whose sha256 this record lists. Its plan text first stated publicly, in summary form, the RR Lyrae step, the frozen-sample counts, the colour split and the DR3 eclipsing-binary bound (App. K S4.1, App. G W.2)."
+    },
+    {
+      "target": "sci:sha256:63d506861c806860868d35ad342e54c5a67ec5a6a066116502734b6365672ed2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The project's first-version results record (v0.8), whose status table lists S4 pulsators PU1 as NOT RUN (queue lane not delivered) with deadline T0 + 14 d."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: Gaia data stay under ESA's terms, outside this record's licence. This record ships only Gaia DR3 source identifiers and the project's own counts and labels."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016), cited as ESA asks; the project also cites its Sec. 3.3.6 for the window classes and gates."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023), cited as ESA asks for the DR3 data used here."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202244242",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia DR3 variability processing summary (Eyer et al. 2023): source of the vari_summary per-field-of-view magnitudes used to define crossers."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243964",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia DR3 RR Lyrae sample (Clementini et al. 2023): the vari_rrlyrae table the RR Lyrae sample comes from."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243990",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia DR3 Cepheid sample (Ripepi et al. 2023): the vari_cepheid table the Cepheid sample comes from."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201424018",
+      "reason": "de Bruijne et al. 2015, cited by the project with Gaia Collaboration 2016 for the on-board window classes and their edges at G 13 and 16 (prior art: the edge itself is DPAC's)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202039653",
+      "reason": "Lindegren et al. 2021, EDR3 parallax bias versus magnitude, colour and position (prior art: magnitude-dependent astrometric systematics); abstract read, not the full text."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202140807",
+      "reason": "Cantat-Gaudin and Brandt 2021: a magnitude-dependent proper-motion bias of EDR3 sources brighter than G = 13 (prior art: astrometric behaviour changes near G = 13); abstract read."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202142365",
+      "reason": "Maiz Apellaniz 2022: EDR3 parallax uncertainty factor k is intermediate for 11 < G < 13 and small for G > 13 (prior art: another documented change near G = 13); abstract read."
+    },
+    {
+      "target": "https://arxiv.org/abs/2603.20429",
+      "reason": "Iorio et al. 2026 (A&A 712, A223): RR Lyrae binarity against DR3 RUWE with mocks that include variability-induced and chromatic biases; attributes a trend of high RUWE among high-amplitude short-period RR Lyrae to their colour variation combined with the Gaia scanning law and their selection."
+    },
+    {
+      "target": "https://arxiv.org/abs/2602.21289",
+      "reason": "Nagarajan et al. 2026 (PASP 138, 044205): Gaia tests of stripped-star models including binary RR Lyrae (prior art on RR Lyrae binarity from DR3 astrometry)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2603.28684",
+      "reason": "Salinas et al. 2026 (A&A 711, A102): speckle companions of 10 of 81 RR Lyrae; companions can raise RUWE, a confounder discussed in the Limitations."
+    },
+    {
+      "target": "https://arxiv.org/abs/2611.14690",
+      "reason": "Sivkova et al. 2026: simulated DR4 epoch astrometry of unresolved binaries including variability-induced movers (prior art on variability-linked astrometric effects)."
+    },
+    {
+      "target": "doi:10.3847/2041-8213/abdaad",
+      "reason": "Stassun and Torres 2021 (arXiv:2101.03425): the RUWE of benchmark eclipsing binaries in Gaia EDR3 tracks their light-centre motion (prior art on what RUWE responds to; cited in the project's pre-registration); abstract read."
+    }
+  ],
+  "display": [
+    {
+      "path": "files/wc_step_figure.png",
+      "caption": "Gaia DR3 fraction of stars with RUWE > 1.4. (a) Nearby RR Lyrae (parallax over error above 10, peak-to-peak 0.7-1.1 mag) binned by their brightest single-transit G, with field stars not flagged as variable binned by mean G (dashed). The vertical line is catalogue G = 13; the window class changes at on-board G = 13, near catalogue G 12.83 by the project's fit. (b) At the same median G, stars whose light curve crosses G = 13 against stars that never cross: non-crossers (always fainter than G 13.05) and all-bright stars (always brighter than G 12.95), for RR Lyrae and Milky Way classical Cepheids; classes with no stars in a bin are not drawn. At median G 12.6-13.0, crossers and all-bright RR Lyrae do not differ. Error bars are 95% Jeffreys intervals; labels are counts. Own counts only."
+    }
+  ]
+}
