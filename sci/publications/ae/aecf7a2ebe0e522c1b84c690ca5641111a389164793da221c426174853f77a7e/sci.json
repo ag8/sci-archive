@@ -1,0 +1,114 @@
+{
+  "title": "SPHEREx detected the Galactic nova PRIME26ahygn on 18 March 2026, 9.37 days before its listed discovery date, already saturated at 2.4-3.8 micrometres",
+  "abstract": "NASA's SPHEREx satellite images the whole sky at 0.75 to 5 micrometres. We searched its public images of 56 eruptive objects, mostly Galactic transients of 2025-26, for detections made before each object's earliest reported detection. PRIME26ahygn was not a blind find: an earlier project analysis first noticed it, and it was a known lead when the census rule was declared from random sky positions, injected sources and bright stars. The rule confirms it. SPHEREx's first look at this bulge nova, at 15:06 UTC on 18 March 2026, already shows a bright new source at the nova position, saturated at 2.4 to 3.8 micrometres. That is 9.37 days before the discovery date listed for the nova (28 March 2026, PRIME survey, ATel 17945). Its masked-aperture fluxes there, 1.65 to 4.55 Jy, are at the low end of several estimators. The previous SPHEREx pass (August to September 2025) shows no saturation there. An independent check by a separate AI agent, with its own image cut-outs and photometry, confirmed the detection and places the new source 0.2 and 0.3 arcsec from the nova, against control-star offsets of 0.6 to 0.8 arcsec. It also removed secondary claims of the first write-up (an emission line, a dust temperature and a lead-time statistic); none is in this record. Caveats: the discovery date is given only to the day; ATel 17945 could not be read, so PRIME's own first detection date is unverified, and one of its authors also works on SPHEREx transients; SPHEREx does not date the eruption. Apart from the project's own live-updates posts (27-28 November 2026), ADS and arXiv searches found no publication of these SPHEREx data. The census also recovers the published SPHEREx pre-discovery detection of V572 Vel (ATel 17601). AI agents (Claude Code) did the analysis, the checks and the writing; no person reviewed it. Only values computed from NASA SPHEREx images at IRSA are shipped; ATel, TNS and list entries are cited, not reproduced.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    }
+  ],
+  "keywords": [
+    "classical nova",
+    "PRIME26ahygn",
+    "ZTF26aaudhyz",
+    "Galactic bulge",
+    "SPHEREx",
+    "pre-discovery detection",
+    "near-infrared photometry",
+    "saturation",
+    "frozen detection rule",
+    "independent check",
+    "V572 Vel"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice. This record ships only values computed from NASA SPHEREx images; ATel, CBET, TNS, SIMBAD, VSX, ZTF alerts (through ALeRCE) and the Recent Novae list are cited, with single values quoted in the text."
+    },
+    {
+      "target": "sci:sha256:af7bba5062929c8fa0a6f42a161dd15c00c047ac3cd1aa6fa39399e4c6032a19",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The project's SPHEREx afterglows record. It ships redacted copies of the SPHEREx L2 reader and ePSF fitting library that this census used. It holds no nova result."
+    },
+    {
+      "target": "doi:10.26131/IRSA678",
+      "relations": [
+        "uses"
+      ],
+      "reason": "SPHEREx DR1 Spectral Images at IRSA: Level-2 images measured in this record."
+    },
+    {
+      "target": "doi:10.26131/IRSA662",
+      "relations": [
+        "uses"
+      ],
+      "reason": "SPHEREx Quick Release 3 Spectral Images at IRSA: Level-2 images measured in this record."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ae2be2",
+      "reason": "Bock et al. 2026: the SPHEREx mission."
+    },
+    {
+      "target": "doi:10.26131/IRSA551",
+      "relations": [
+        "uses"
+      ],
+      "reason": "CatWISE2020 at IRSA: neighbours in the census photometry and the counterpart search."
+    },
+    {
+      "target": "doi:10.26131/IRSA2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "2MASS All-Sky Point Source Catalog at IRSA: neighbours in the census photometry and the counterpart search."
+    },
+    {
+      "target": "doi:10.26131/IRSA144",
+      "relations": [
+        "uses"
+      ],
+      "reason": "NEOWISE-R single-exposure source table at IRSA: earlier infrared history at the nova position."
+    },
+    {
+      "target": "https://www.astronomerstelegram.org/?read=17945",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ATel 17945 (Masegian et al.): PRIME discovery of PRIME26ahygn, the source of the listed discovery date; its text could not be read."
+    },
+    {
+      "target": "https://asd.gsfc.nasa.gov/Koji.Mukai/novae/novae.html",
+      "relations": [
+        "uses"
+      ],
+      "reason": "K. Mukai's Recent Novae list (read 2026-11-27): position, discovery date 2026-03-28 and peak H = 11.1 of PRIME26ahygn, and the census nova list."
+    },
+    {
+      "target": "https://www.astronomerstelegram.org/?read=17601",
+      "reason": "ATel 17601 (Banerjee et al.): SPHEREx pre-discovery detection of the Galactic nova V572 Vel, reported earlier. The census recovers it; credit belongs to this ATel."
+    },
+    {
+      "target": "https://www.astronomerstelegram.org/?read=18127",
+      "reason": "ATel 18127 (Banerjee et al.): SPHEREx detection of dust in V572 Vel; prior SPHEREx nova work."
+    },
+    {
+      "target": "doi:10.3847/2041-8213/ae4aa9",
+      "reason": "Karambelkar et al. 2026: SPHEREx classification of Galactic infrared transients including novae; prior SPHEREx nova work."
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig1_prime26ahygn_spherex.png",
+      "caption": "SPHEREx at the position of the nova PRIME26ahygn. (a) The brightest pixel near the position in each SPHEREx exposure, in three survey passes. Blue: detectors D1-D3 (0.75-2.4 micrometres). Orange: D4-D6 (2.4-5 micrometres). Open circles: exposures with saturated (OVERFLOW) pixels at the position. The solid line marks the first exposure of the March 2026 pass (18 March 2026, 15:06 UTC, mid-exposure), which is already saturated. The dashed line marks the listed discovery date, 28 March 2026. In August-September 2025 no exposure has saturated pixels at the position; the two high orange points then are single exposures whose neighbours in time show nothing, probably cosmic rays. (b) The flux above the 2025 level during the March 2026 pass, from the independent check's aperture photometry. For saturated exposures the flux is measured with the saturated pixels masked; these values are probably low. D1 (0.75-1.1 micrometre) points at the mJy level lie within the aperture method's scatter of about 5 mJy in this crowded field, so they are not a secure detection; error bars are formal. One D1 sample that the check identified as a single-pixel artefact is left out."
+    }
+  ]
+}
