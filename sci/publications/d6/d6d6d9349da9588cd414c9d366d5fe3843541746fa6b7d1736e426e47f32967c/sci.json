@@ -1,0 +1,154 @@
+{
+ "title": "No excess of 10-ms UV flashes in 390 random GALEX eclipses: 90% limit 0.94 per deg² per day at mean NUV fluence 0.17 Jy ms (0.78 for ≥5 detected NUV photons); gPhoton time is UTC to a few seconds",
+ "abstract": "GALEX recorded every ultraviolet photon to 5 ms in two detectors (far-UV and near-UV) that watched the same field. We searched 390 random GALEX eclipses from 2003-2009 (445,031 s, about 5.15 deg² day) for photons in both detectors in one 8 arcsec, 20 ms cell, and measured the chance background by shifting the far-UV times. Satellites and debris caused all of the raw excess; a track veto removed it. After the veto nothing is in excess (3+1 photons: 2 seen, 1.10 expected; 4+1: 0 seen). For 10-ms flat-spectrum flashes with at least 5, 6 or 8 detected near-UV photons (0.17, 0.20, 0.27 Jy ms), the 90% rate limits are 0.78, 0.59 and 0.51 per deg² per day; for a Poisson photon count with that mean, 0.94, 0.74 and 0.59. The area has a 20% systematic. The limits assume that far-UV and near-UV photon times agree to well under 20 ms; this was not tested (a satellite-track timing test failed), and a larger offset would make the limits too strong. This is 3.7% of the archive; the 4+1 level was chosen after the planned 3+1 level failed its background gate, the track veto cannot be shown to predate the first results, and no one re-ran the search independently. Second, GALEX photon times in the gPhoton convention are UTC to within a few seconds. The AE Aqr spin pulse against the simultaneous Chandra pulse gives +1.58 ± 0.66 s (far-UV) and +0.97 ± 1.25 s (near-UV), after a window correction found by an independent check; errors are statistical, values hold modulo 33.08 s, and they assume the UV and X-ray pulses align. An alignment-free HU Aqr eclipse gives +0.87 ± 6.23 s, which rules out TAI and TT clocks but disfavours GPS time only at about 1.7-3.1 sigma; a DP Leo eclipse (2008), taken at face value, fits GPS time better than UTC, with systematics of several seconds. AI agents (Claude Code) did all the work; no person reviewed it. A gamma-ray check of the two surviving events used INTEGRAL SPI-ACS; the three quoted values derived from it stay under ESA terms.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.HE"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.IM"
+  }
+ ],
+ "keywords": [
+  "GALEX",
+  "gPhoton",
+  "photon events",
+  "millisecond ultraviolet flashes",
+  "fast transients",
+  "rate upper limit",
+  "time slides",
+  "coincidence search",
+  "satellite glints",
+  "injection recovery",
+  "clock calibration",
+  "leap seconds",
+  "AE Aqr",
+  "HU Aqr",
+  "DP Leo",
+  "Chandra",
+  "adversarial check"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Hub licence notice: three single derived values from INTEGRAL SPI-ACS (ESA) at one time are quoted and stay under ESA terms; MAST (GALEX) terms and the MAST acknowledgement sentence as given there."
+  },
+  {
+   "target": "doi:10.3847/1538-4357/833/2/292",
+   "relations": [
+    "uses"
+   ],
+   "reason": "gPhoton (Million et al. 2016): the GALEX photon-list database and the time convention UNIX = t + 315964800 that this record calibrates."
+  },
+  {
+   "target": "doi:10.1111/j.1365-2966.2006.10447.x",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Mauche 2006: Chandra pulse phase of AE Aqr (Table 2), reproduced by the check and used as the X-ray reference for the clock."
+  },
+  {
+   "target": "https://arxiv.org/abs/1111.1190",
+   "reason": "Mauche et al. 2012: called the GALEX clock offset uncertain without giving a number; the 2005 AE Aqr campaign."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/201015942",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Beuermann et al. 2011: DP Leo ephemeris and eccentric light-travel-time model used for the DP Leo clock test."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/201323192",
+   "reason": "Beuermann et al. 2014: DP Leo spot longitude history, a systematic of the DP Leo test."
+  },
+  {
+   "target": "doi:10.1093/mnras/stu1879",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Bours et al. 2014: HU Aqr egress timings for the alignment-free clock reference."
+  },
+  {
+   "target": "doi:10.1111/j.1365-2966.2012.21341.x",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Gozdziewski et al. 2012: HU Aqr egress timings for the alignment-free clock reference."
+  },
+  {
+   "target": "https://arxiv.org/abs/1403.4160",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Schwope & Thinius 2014: HU Aqr eclipse length 581.1 +- 3.7 s used to turn the ingress time into a clock offset."
+  },
+  {
+   "target": "doi:10.1051/0004-6361:20065304",
+   "reason": "Welsh et al. 2006: targeted sub-0.01-s analysis of GALEX time-tagged photons of flare stars; prior photon-level work."
+  },
+  {
+   "target": "doi:10.1086/516640",
+   "reason": "Welsh et al. 2007: photon-level variability search in 1,802 GALEX images on scales up to 500 s; prior art."
+  },
+  {
+   "target": "doi:10.3847/1538-4357/ab3df8",
+   "reason": "Brasseur et al. 2019: 10-s GALEX light curves of short flares; prior time-domain work with longer bins."
+  },
+  {
+   "target": "https://arxiv.org/abs/2306.16345",
+   "reason": "GFCAT (Million et al. 2023): whole-archive GALEX variability search at 30-s resolution; prior art."
+  },
+  {
+   "target": "doi:10.3847/1538-4365/aaddf5",
+   "reason": "de la Vega & Bianchi 2018: catalogue of gPhoton artefacts."
+  },
+  {
+   "target": "doi:10.3847/1538-4357/ac5037",
+   "reason": "Fleming et al. 2022: gPhoton multi-band flare work, searched by the check for clock statements (none found)."
+  },
+  {
+   "target": "doi:10.3847/1538-4357/acab59",
+   "reason": "Brasseur et al. 2023: GALEX and Kepler simultaneous flares, searched by the check for clock statements (none found)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2006.04550",
+   "reason": "Tohuvavohu et al. 2020: targeted Swift UV follow-up of a millisecond radio transient; related but not a blind rate limit."
+  },
+  {
+   "target": "doi:10.1086/520512",
+   "reason": "Morrissey et al. 2007: GALEX calibration and data products; the record's photon-to-fluence conversion was not checked against it."
+  },
+  {
+   "target": "doi:10.1086/444608",
+   "reason": "Robinson et al. 2005: simultaneous GALEX NUV and FUV time-tagged photometry at better than 0.1 s of a flare on GJ 3685A; targeted prior two-band fast work."
+  },
+  {
+   "target": "doi:10.1093/mnras/stx3297",
+   "reason": "Tucker et al. (arXiv:1712.07146): gPhoton white-dwarf pulsators, with a joint fit of WD 1401-147 in GALEX and nearly concurrent Whole Earth Telescope data; its abstract states no clock offset and its full text was not checked."
+  },
+  {
+   "target": "doi:10.3847/2041-8213/abbee5",
+   "reason": "Corbett et al. 2020: orbital glints as a foreground for ultra-short transients, prior art for the satellite-track result."
+  }
+ ],
+ "display": [
+  {
+   "path": "files/fig1_flash_limits.png",
+   "caption": "Panel a: the fraction of synthetic 10-ms flashes that the search recovers, against the number of detected near-UV photons in the flash (top axis: the matching fluence at 2316 angstroms). Lines are the mean of 4 GALEX eclipses; bands show the range between eclipses. A level such as 4+1 means at least 4 near-UV and 1 far-UV photon in one 8 arcsec, 20 ms cell. Panel b: the 90% upper limit on the rate of such flashes from 390 random eclipses (5.15 square-degree days) at the 4+1 level, where no event was seen. Blue: flashes with exactly that photon count. Orange: flashes whose photon count is Poisson with that mean. The 20% area systematic is not shown."
+  },
+  {
+   "path": "files/fig2_clock_offsets.png",
+   "caption": "GALEX photon time (gPhoton convention) minus UTC, from the AE Aqr 33-s spin pulse against the simultaneous Chandra X-ray pulse (2005) and from a HU Aqr eclipse ingress (2011). Blue: adopted values after the independent check's window correction (circles assume the UV and X-ray pulses align; the diamond does not). Grey: superseded raw values and variants. Orange ticks: where a GPS-time clock would put each point (13 s in 2005, 15 s in 2011). Error bars are statistical. AE Aqr values are defined only modulo 33.08 s. DP Leo (2008) is not plotted because it gives no single offset; taken at face value it fits a GPS-time clock better than UTC (section 4.3 of the README)."
+  }
+ ]
+}
