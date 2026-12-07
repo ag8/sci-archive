@@ -1,0 +1,114 @@
+{
+  "title": "2 of 14 Fermi-LAT antistar candidates of 2021 still pass their cuts in the 16-year list (1 marginal); none of the 3 is counted as refuted; disk limit 2.15e-6 vs 2.5e-6 (95%, 2021 paper's convention)",
+  "abstract": "Dupourqué, Tibaldo and von Ballmoos (2021) listed 14 unassociated sources of the 10-year Fermi-LAT catalogue whose spectra allow proton-antiproton annihilation, as expected from antistars, and set a 95% limit of 2.5e-6 on the antistar fraction near the Sun. We re-tested the list under a rule frozen before the selection was run. With the same cuts, only 2 of the 14 still pass in the Fermi-LAT 16-year Source List (FL16Y) and 1 is marginal; 3 have catalogue TS above 1 GeV of 9 or more in two or more releases, 5 faded and 3 dropped out for other reasons. The class picked by the cuts turns over almost completely between releases (28 members in 4FGL-DR4, 17 in FL16Y, 5 in both). An 18-year likelihood analysis against an annihilation template refutes 2 newly selected sources and none of the 3 remaining originals, under criteria tightened after an interim result and an independent AI review (2 originals had met the frozen spectral kill against Poisson-only nulls). The interim result gave 1.98e-6; on the review's evidence the project withdrew one refutation, and the other failed robustness tests declared before they ran. The revised disk limit is 2.15e-6 in the 2021 paper's convention, 14% tighter; that convention is not a classical limit, and a classical rescaling gives 4.94e-6. Caveats: the limit rescales the published simulation; one refutation is only 0.2-0.3 above its threshold (without it 2.32e-6); neither was tested against a real-data null (without both 2.49e-6, no gain); the recipe's normalisation choice moves the limit as much (1.32e-6 to 2.12e-6 at stage 1); the interstellar emission model is the main systematic. A second AI review found no blocking problems. AI agents (Claude Code) did the analysis, reviews and writing; no person reviewed it. Gamma-ray data are public NASA data; no row of the restricted counterpart catalogues is included.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "510106"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.HE"
+    }
+  ],
+  "keywords": [
+    "antistars",
+    "antimatter",
+    "Fermi-LAT",
+    "unassociated gamma-ray sources",
+    "FL16Y",
+    "4FGL",
+    "proton-antiproton annihilation",
+    "upper limit",
+    "re-test",
+    "pre-registration"
+  ],
+  "citations": [
+    {
+      "target": "doi:10.1103/PhysRevD.103.083016",
+      "relations": [
+        "uses",
+        "challenges"
+      ],
+      "reason": "Dupourqué, Tibaldo & von Ballmoos 2021: the 14 antistar candidates, the four selection cuts and the 2.5e-6 disk limit that this record re-tests and rescales. Only 2 of the 14 still pass the cuts in FL16Y (1 marginal); none of the 3 remaining is counted as refuted."
+    },
+    {
+      "target": "https://arxiv.org/abs/2602.22148",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Fermi-LAT 16-year Source List (FL16Y) document: the primary catalogue of the re-test (gll_psc_v41), its flags, band fits and cross-match criterion."
+    },
+    {
+      "target": "https://fermi.gsfc.nasa.gov/ssc/data/access/lat/fl16y/",
+      "relations": [
+        "uses"
+      ],
+      "reason": "FSSC page serving the FL16Y catalogue files, the 16-year detection-threshold map and the gll_iem_uw1216_v13 interstellar emission model (model B)."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/ab6bcb",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The 4FGL catalogue paper (ApJS 247, 33), for the catalogue columns used by the cuts."
+    },
+    {
+      "target": "https://arxiv.org/abs/2005.11208",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The 4FGL-DR2 document: the 10-year release (gll_psc_v23 and v27) in which the candidates were selected."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/ac6751",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The 4FGL-DR3 paper (ApJS 260, 53): the 12-year release (gll_psc_v31), its flag definitions, and the deletion of 4FGL J1112.0+1021."
+    },
+    {
+      "target": "https://arxiv.org/abs/2307.12546",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The 4FGL-DR4 document: the 14-year release (gll_psc_v35)."
+    },
+    {
+      "target": "doi:10.1016/j.physrep.2005.03.002",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Klempt, Batty & Richard 2005: the pion multiplicities used to build the annihilation template."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ae74d3",
+      "reason": "Acero et al. 2026 (ApJ 1006, 188): cited for the plausible (not established) interstellar-model origin of soft unassociated LAT sources at |b| < 10 deg; most of the class here lies at |b| > 10 deg."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice. The counterpart step queried VizieR-served catalogues (including Gaia DR3 and eRASS1) and HEASARC tables; this record ships none of their rows and quotes only spectral indices computed by the project and match counts. The column copied from the 2021 paper's Table I is not shipped; the same quantities recomputed from the public 4FGL-DR2 catalogue are included."
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig1_candidates_ts_gt1gev.png",
+      "caption": "The 14 antistar candidates of Dupourqué et al. (2021) in three Fermi-LAT catalogue releases. Each row is one candidate. The horizontal position is the catalogue TS summed over the energy bands above 1 GeV: blue circles for 4FGL-DR2 (10 years, the release used in 2021), green diamonds for 4FGL-DR4 (14 years), orange squares for the 16-year list FL16Y. A missing marker means the source is not in that release. The dashed line is the selection's hard cut: a candidate needs a value below 9. The right column gives the verdict under the frozen rule; 'TS>1 GeV >= 9 in 2+ releases' means a catalogue TS above 1 GeV of 9 or more (above 3 sigma) in the latest catalogue and one more release, although releases share most of their data and J1806.2's values come from flagged entries. 4FGL-DR3 values are not plotted, although the verdicts of J0548.6 (DR3 18.9) and J1806.2 (DR3 11.6) rest on them. Only J1710.8+1135 and J1759.0-0107 still pass in FL16Y; J1756.3+0236 is marginal."
+    },
+    {
+      "path": "files/fig2_stage2_a1.png",
+      "caption": "Stage 2, frozen test (a1). For each analysed source, the TS above 1 GeV from an 18-year likelihood fit of 1-100 GeV photons with the source as a power law, under two interstellar emission models (blue circles: model A; orange squares: model B). An annihilation spectrum has no flux above 1 GeV, so a value of 9 or more under both models refutes the source, if its simulated control also passes. Two new class members (J2150.6+7106 and J2046.0+5936) are refuted; J2046.0 is only just above 9. The three original candidates (top three rows) are not refuted by (a1). Five controls of known pulsars and blazars all exceed the threshold. Five new members were fitted only under model A."
+    },
+    {
+      "path": "files/fig3_f_antistar.png",
+      "caption": "Revised 95% upper limit on the fraction of antistars in the Galactic disk, rescaled from the 2021 limit (dashed line, 2.5e-6) with the frozen recipe, against the number N of FL16Y class members still counted. Blue circles use the 2021 paper's Poisson convention (D); orange squares use the classical Poisson ratio (C), which assumes the published 2.5e-6 was itself a classical limit, so C is not a classical limit under the reading that D uses. The y-axis starts at zero. The primary result is N = 15 (2.15e-6 in convention D). N = 16 is the fallback if either refutation is not accepted; N = 17 is the stage-1 value; N = 14 was an interim result withdrawn after review; N = 11 applies the declared radio-counterpart criterion (kill c) as frozen; not applying it is a departure from the frozen recipe, which would apply it."
+    }
+  ]
+}
