@@ -1,0 +1,110 @@
+{
+  "title": "TESS upper limits on bright fast optical flashes: R < 3.6e-3 /deg²/day (90%) above 3,510 Jy ms for flashes much shorter than 2 s (20-s data); R < 3.1-3.6 /deg²/day (95%) in 40-s windows at T <= 14",
+  "abstract": "TESS's onboard cosmic-ray mitigation removes light that falls in a single 2-s read from its 2-min and full-frame products, so only its untrimmed 20-s target pixel files can show a flash much shorter than 2 s. AI agents (Claude Code) searched all 127,750 20-s files of sectors 56-108. They followed up 25,201 bright single-cadence events in raw pixels; 11,182 could be decided, and 95% of these were single-read particle hits. Four passed every point-source cut, and none needs an astrophysical origin: one is a particle hit, one (a few seconds long) is probably a glint of the derelict satellite GOES 8, and two are probable glints of unidentified Earth-orbiting objects. Counting those two as possible signal, the 90% upper limit for flashes much shorter than 2 s above 3,510 Jy ms (T about 7.9 if spread over 2 s) is 3.6e-3 per square degree per day on sectors 68-108 (3,348 square-degree days, efficiency 0.44), with two caveats. First, these sectors leave out the cut-tuning sectors 56-67 but include sector 108, the pilot and development sector, so they are not independent; on the independent sectors 68-107 the limit is 3.7e-3. Second, N = 2 rests on a post-hoc removal: a third event, a bleed-column particle hit that passed every automated cut, was removed at vetting, and the project's automated bleed-column test flags it only after its column limit was widened from 3 to 4 px to fit it; counting it (N = 3) gives 4.5e-3 (4.7e-3 on sectors 68-107). The limit is 3.0e-3 with all sectors and 1.3e-3 to 1.6e-3 if neither glint is counted. For 40-s windows built from 2-min stamps (87 CCD-days, away from stars), the 95% limit at window-averaged T <= 14 is 3.1-3.6 per square degree per day; an internal check corrected the first value, 2.1. Where 20-s data overlap, almost all bright isolated flashes in the 40-120-s windows are particle charge that leaked through the onboard mitigation; flashes shorter than 2 s are not usefully constrained by the 40-s limits. Caveats: the limits apply only to very bright flashes; the cuts were tuned on sectors 56-67; some efficiencies are assumed to be 1; the 20-s pipeline was not re-run by an independent check agent; the 40-s decisive test was not run as first defined; the project made no formal comparison with ground-based limits. No person reviewed the work. Only identifiers and the project's own values are shipped.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.HE"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    }
+  ],
+  "keywords": [
+    "TESS",
+    "fast optical transients",
+    "optical flashes",
+    "20-s cadence",
+    "target pixel files",
+    "onboard cosmic-ray mitigation",
+    "event rate upper limit",
+    "satellite glints",
+    "geostationary belt",
+    "GOES 8",
+    "cosmic rays",
+    "injection-recovery",
+    "null result",
+    "internal adversarial check"
+  ],
+  "display": [
+    {
+      "path": "files/fig1_flash_limits.png",
+      "caption": "Upper limits on the sky rate of bright optical flashes from TESS. Panel (a): flashes much shorter than 2 s, from all 20-s target pixel files of sectors 56-108. The horizontal axis is the flash fluence threshold in the TESS band; the vertical axis is the 90% upper limit per square degree per day. Orange squares: the headline variant, on sectors 68-108, which leave out the cut-tuning sectors 56-67 (but include the pilot sector 108), counting the two unidentified glints as possible signal (N = 2). Blue circles: all sectors, N = 2. Green diamonds: sectors 68-108, counting neither glint (N = 0). Not plotted (values in files/fast20_limits.csv): at 3,510 Jy ms the independent sectors 68-107 give 3.7e-3 (N = 2), and counting the post-hoc-removed bleed-column event S86 (N = 3) gives 4.5e-3 on sectors 68-108 and 4.7e-3 on sectors 68-107. Panel (b): flashes that fill 40-, 80- or 120-s windows built from 2-min stamps, away from stars, at window-averaged T <= 14, 95% upper limits. Open grey circles are the limits as first computed, with injections wider than the real point-spread function; blue bars are the range after the internal check's correction (factor 1.48-1.70). Flashes of 3-19 s need more fluence to reach these limits; flashes shorter than 2 s are not constrained by panel (b)."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: Gaia, VizieR-sourced data, GCN Circulars and the trigger and element-set lists used for vetting keep their own terms. This record ships only identifiers and the project's own computed values."
+    },
+    {
+      "target": "doi:10.1117/1.JATIS.1.1.014003",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Ricker et al. 2015: the TESS mission, source of all pixel data."
+    },
+    {
+      "target": "doi:10.1117/12.2233418",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Jenkins et al. 2016: the SPOC pipeline, whose 20-s target pixel files and cosmic-ray tables the 20-s search reads."
+    },
+    {
+      "target": "https://registry.opendata.aws/tess/",
+      "relations": [
+        "uses"
+      ],
+      "reason": "TESS data (MAST/STScI) read anonymously from the AWS Open Data copy, by byte ranges."
+    },
+    {
+      "target": "https://archive.stsci.edu/files/live/sites/mast/files/home/missions-and-data/active-missions/tess/_documents/TESS_Instrument_Handbook_v0.1.pdf",
+      "reason": "TESS Instrument Handbook v0.1 (Vanderspek et al. 2018), section 9.2: onboard cosmic-ray mitigation, its coupling to pointing jitter and its possible effect on short events were anticipated there."
+    },
+    {
+      "target": "https://arxiv.org/abs/1906.09673",
+      "reason": "Tingay & Yang 2019: TESS full-frame-image search for an optical counterpart of FRB 181228; discusses the loss of short transients to cosmic-ray mitigation."
+    },
+    {
+      "target": "https://arxiv.org/abs/2308.05148",
+      "reason": "Jayaraman et al. 2024 (ApJ 972, 162): TESS GRB prompt-emission limits with a model-based correction for cosmic-ray mitigation."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/ac3000",
+      "reason": "Huber et al. 2022: 20-s versus 2-min TESS precision, attributed partly to the different cosmic-ray rejection."
+    },
+    {
+      "target": "doi:10.5281/zenodo.5131140",
+      "reason": "Zenodo record showing that onboard cosmic-ray mitigation chops the streaks of fast-moving objects (as summarised in the project's check; not re-read for this record)."
+    },
+    {
+      "target": "doi:10.1093/mnras/staf1561",
+      "reason": "Goode et al. 2025 (Deeper, Wider, Faster): sub-minute optical transient rate at about 0.44 Jy ms; used only in an arithmetic extrapolation (section 4.4), not a formal comparison."
+    },
+    {
+      "target": "https://arxiv.org/abs/2509.25947",
+      "reason": "Tomo-e Gozen census of sub-second satellite glints; a rough extrapolation in the project's notes is quoted in section 4.4."
+    },
+    {
+      "target": "https://arxiv.org/abs/2310.10066",
+      "reason": "Tomo-e Gozen fast optical transient search; a ground-based comparison that was not made (section 7)."
+    },
+    {
+      "target": "doi:10.1093/mnras/stab1437",
+      "reason": "Nir et al. 2021 (W-FAST): sub-second flares from geosynchronous satellites; prior art for the glint foreground (section 7); not compared."
+    },
+    {
+      "target": "doi:10.3847/2041-8213/abbee5",
+      "reason": "Corbett et al. 2020 (ApJL): satellite glints as a foreground for ultra-short optical transients; prior art for reading the glint-like events as Earth-orbiting objects (section 7)."
+    }
+  ]
+}
