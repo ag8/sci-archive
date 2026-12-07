@@ -1,0 +1,155 @@
+{
+  "title": "Audit of a pre-DR4 catalogue of eclipsing binaries with close companions: 446 of 485 pass; on Gaia DR4 its raw amplitude scale (0.77, 95 % 0.17-1.28) is 3.5-5x less precise than registered mocks",
+  "abstract": "Before Gaia's fourth data release (DR4), our project froze a calibration catalogue for eclipse-locked light-centre shifts: eclipsing binaries with a Gaia DR3 id and a catalogued double-star companion at 8.5 to 550 mas at epoch 2017.4; 457 of its 485 entries carry a frozen predicted DR4 shift. This record audits the catalogue and reports how it did on DR4. The entries cover 480 distinct pairs; only 180 are in the Gaia DR3 eclipsing-binary table. The project's association audit keeps 446 (26 are resolved by Gaia, 12 belong to another source, 1 is ambiguous); 422 of these have a frozen prediction, and only 62 have the eclipsing star fixed by the eclipse depths. Companion positions are weaker than claimed: 84 rest on the rounded WDS summary entry, 70 to 71 only on 1991 Hipparcos/Tycho measures (depending on the matching rule), and for 146 the nearest measure is over 10 years from 2017.4. On DR4 the frozen estimator gives a raw amplitude scale of 0.770 (95 %: 0.168 to 1.275) from 11 calibrators: close to the registered prior median, but 3.5 to 5 times less precise than the registered simulations, and dropping one star moves it to 1.06. The registered calibration test is SUPPORTED, with the scale not calibrated. Axes agree: all 11 detected close calibrators lie within 15 degrees of the catalogued axis. Amplitude predictions at 170 to 350 mas fail, as the registered test expected: none of 11 strong forecasts there was seen. Predictions beyond 350 mas were not tested. The post-DR4 recounts are exploratory. AI agents (Claude Code) did the work; no person reviewed it. Gaia, VSX and catalogue values are not shipped; the tables hold identifiers and our own flags and counts.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4",
+    "Gaia DR3",
+    "eclipsing binaries",
+    "visual double stars",
+    "speckle interferometry",
+    "Washington Double Star Catalog",
+    "epoch astrometry",
+    "photocentre",
+    "calibration",
+    "catalogue audit",
+    "pre-registration"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The pre-registration (frozen plan v1.6) whose manifest binds the catalogue, its frozen predictions, the association audit, the estimator code and the registered H9 calibration test audited here."
+    },
+    {
+      "target": "sci:sha256:a45851cd7644d23c421f7d77a2ad25339a36277c64c6546415e1046362127682",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The binding full-list DR4 result: T7 PASS and the binding amplitude scale c_ref 0.725 from this catalogue's calibrators (Sections 4.5 and 4.6)."
+    },
+    {
+      "target": "sci:sha256:63d506861c806860868d35ad342e54c5a67ec5a6a066116502734b6365672ed2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "First-version record v0.8: its Section S2.5 and caveat (k) give the catalogue's own frozen T7 line (INCONCLUSIVE, FIN 381 at 0.186) beside the binding T7 PASS, and the c_ref 68 % interval quoted here."
+    },
+    {
+      "target": "sci:sha256:d93e33c0c2844b97d5ea7ad644cb22cab0570fdb7b2a40d3ec450ac3827d4e3d",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Addendum 1 to the full-list result, which listed H9 as not yet run and gave an exploratory size factor of 1.25 to 1.35; with H9 not calibrating c, that factor stays exploratory (Section 7)."
+    },
+    {
+      "target": "sci:sha256:699bbb2270be50ca7903e2e3348fc223c2e147bce424bb3de84b2ac2262a0755",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Correction 1 to the pre-registration: the corrected statement of the App. G N.2 prior-art search and the overlaps on eclipse light-centre astrometry quoted in Section 7."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: Gaia data stay under CC BY-NC 3.0 IGO and VSX under its non-commercial terms, outside this record's CC BY 4.0 grant. This record ships only identifiers and its own flags and counts."
+    },
+    {
+      "target": "doi:10.1086/323920",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Mason et al. 2001: the Washington Double Star Catalog, source of the companion pairs (no values shipped)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361:20011822",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Fabricius et al. 2002, the Tycho double star catalogue: source of the Tycho double-star measures that enter the catalogue through INT4 (reference TYC2002) and help decide the Hipparcos/Tycho-only flag (Acknowledgements; no values shipped)."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/ac324a",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Prsa et al. 2022, TESS Eclipsing Binary Stars I: one of the eclipsing-binary lists of the catalogue (no values shipped)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2605.01487",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Tokovinin et al. 2026, Speckle Interferometry at SOAR in 2024 and 2025: one of the SOAR speckle sources of the companion measures (no values shipped)."
+    },
+    {
+      "target": "doi:10.1088/0004-6256/138/2/664",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Zasche et al. 2009, a catalog of visual double and multiple stars with eclipsing components: prior art for cross-matching eclipsing binaries with visual doubles (Section 7)."
+    },
+    {
+      "target": "doi:10.1093/mnras/stad2759",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Czavalinga et al. 2023: eclipse-driven jumps in Gaia DR3 photocentre orbits, prior art listed in Correction 1 (Section 7)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201219815",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Cagas & Pejcha 2012: centroid positions as a function of flux for a double eclipsing binary, an overlap listed in Correction 1 (Section 7)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks for the Gaia data this record uses (Acknowledgements)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023, A&A 674, A1), cited as ESA asks for the Gaia DR3 data this record uses (Acknowledgements)."
+    },
+    {
+      "target": "https://www.cosmos.esa.int/web/gaia/dr4-papers",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ESA's Gaia DR4 papers page, which lists the DR4 summary paper that ESA asks to be cited for DR4 data (Acknowledgements)."
+    },
+    {
+      "target": "sci:sha256:a6fa2ef84ac69eab732e8e4372d13ccf98a99e78f58380d681f26eaccb331271",
+      "reason": "The project's addendum 2 to its full-list result, which reports the official H9 run and its outcome."
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig_calibset_audit.png",
+      "caption": "Audit of the pre-DR4 calibration catalogue. (a) Association audit of the 485 entries. (b) Source of the companion geometry at epoch 2017.4 for the 446 association-OK systems: linear fits split into local fits around 2017.4 and global fits over all measures, and single measures split by technique (ground-based, HST Fine Guidance Sensor, a 1991 Hipparcos measure nearest although ground measures exist, and 1991 Hipparcos/Tycho measures only). (c) Time between 2017.4 and the nearest measure. (d) How the eclipsing star (host) is set, and the source of the companion light fraction. Counts from files/calibset_audit_counts.csv."
+    }
+  ]
+}
