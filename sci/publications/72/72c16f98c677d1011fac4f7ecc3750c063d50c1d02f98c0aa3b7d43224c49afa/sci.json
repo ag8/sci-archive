@@ -1,0 +1,237 @@
+{
+  "title": "Two new 2+2 quadruple-star candidates from a TESS and K2 second-clock search of Gaia DR3 VIM and eclipsing-binary sources: Gaia DR3 3604289756839555712 (EPIC 212302722) and 4597062243198259968",
+  "abstract": "We searched the TESS light curves of 765 of the 870 Gaia DR3 sources with variability-induced-mover (VIM) solutions (643 archive light curves, 122 own TESScut photometry) and of 2,091 of 2,353 Gaia DR3 eclipsing binaries with non-single-star solutions for a second periodic signal. An independent AI verifier re-checked every find with its own code and downloads. The search was exploratory, not pre-registered, and ran on 21 November 2026, before Gaia DR4. Two new 2+2 quadruple candidates result; for each, the verifier reproduced both signals and placed them on one star. Gaia DR3 3604289756839555712 = EPIC 212302722 is a 0.783788-d eclipsing binary plus a 3% double wave at 0.545935 d, seen in all three K2 reductions and in 7 of 7 TESS light curves; K2 pixels put both signals on the same star (0.56 +- 0.96 arcsec). Gaia DR3 4597062243198259968 is a 0.342716-d contact binary plus eclipses of 3-6% at 0.536 d or twice that; its second-clock pixel map equals the first in three TESS sectors. Gaia DR3 3245247778139738880 (TIC 425158713) is plausible: its second period, about 2.766 d, is consistent with its Gaia DR3 spectroscopic orbit. None is shown to be bound, and the second signal of EPIC 212302722 is not shown to eclipse. Local arXiv metadata and the project's catalogue copies, including the 250 Kostov et al. candidates, hold no earlier report; SIMBAD was not checked. A float64 TIC cross-match bug put 12 of 643 and 57 of 2,091 archive light-curve searches on the wrong star; 631 and 2,034 ran on the right star. A parallel search of bright catalogues is not a discovery: all 73 two-clock systems are in published lists and four have 2+2 papers; pixel tests keep both clocks on the target in 14 of 16 tested (one marginally), including LZ Lib. AI agents (Claude Code) did the work; no person reviewed it. Gaia data (CC BY-NC) are used only for selection and tests; the tables ship identifiers and own TESS and K2 values.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    }
+  ],
+  "keywords": [
+    "2+2 quadruple stars",
+    "doubly eclipsing binaries",
+    "TESS",
+    "K2",
+    "Gaia DR3",
+    "variability-induced mover",
+    "pixel-level localisation",
+    "EPIC 212302722",
+    "LZ Lib",
+    "exploratory search"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The project's Gaia DR4 pre-registration. It registered DR4 two-clock fits of these hunt systems as exploratory item X4 (run on 7 December 2026 in stage 09; its outputs are not used here) and named TIC 425158713 and seven tier-A catalogue systems there; this record gives the pre-DR4 evidence and reads no DR4 data."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms and VSX under its non-commercial terms, outside the CC BY 4.0 grant of this record. This record ships only identifiers and values computed from TESS and K2 data."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016), cited as ESA asks for the Gaia data used for selection and tests."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023), cited as ESA asks for the Gaia DR3 tables searched (nss_vim_fl, eclipsing binaries, NSS solutions)."
+    },
+    {
+      "target": "doi:10.1117/1.JATIS.1.1.014003",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The TESS mission (Ricker et al. 2015), whose light curves and full-frame images are the main data."
+    },
+    {
+      "target": "doi:10.1086/676406",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The K2 mission (Howell et al.), for the Campaign 6 light curves and pixels of EPIC 212302722."
+    },
+    {
+      "target": "doi:10.17909/t9-r086-e880",
+      "relations": [
+        "uses"
+      ],
+      "reason": "QLP light curves (Huang et al., arXiv:2011.06459)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2011.05495",
+      "relations": [
+        "uses"
+      ],
+      "reason": "TESS-SPOC full-frame-image light curves (Caldwell et al.)."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/acaaa7",
+      "relations": [
+        "uses"
+      ],
+      "reason": "TGLC PSF light curves (Han & Brandt 2023)."
+    },
+    {
+      "target": "doi:10.1088/1538-3873/ab291c",
+      "relations": [
+        "uses"
+      ],
+      "reason": "eleanor light curves (Feinstein et al.), used by the verifier."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/ac09f1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "TASOC light curves (Handberg et al.), used by the verifier."
+    },
+    {
+      "target": "doi:10.3847/0004-6256/152/4/100",
+      "relations": [
+        "uses"
+      ],
+      "reason": "EVEREST K2 light curves (Luger et al.)."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/aad230",
+      "relations": [
+        "uses"
+      ],
+      "reason": "EVEREST 2.0 update (Luger et al.)."
+    },
+    {
+      "target": "doi:10.1093/mnras/stw706",
+      "relations": [
+        "uses"
+      ],
+      "reason": "K2SC K2 light curves (Aigrain et al.)."
+    },
+    {
+      "target": "doi:10.1086/678764",
+      "relations": [
+        "uses"
+      ],
+      "reason": "K2SFF K2 light curves (Vanderburg & Johnson 2014)."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/ac5458",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Kostov et al. 2022, 97 TESS quadruple candidates: part of the project's master list used for the novelty cross-match."
+    },
+    {
+      "target": "https://arxiv.org/abs/2309.14200",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Kostov et al. 2024, 101 TESS quadruple candidates: part of the novelty cross-match."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/ae1b8a",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Kostov et al. 2026 (AJ 171, 29; arXiv:2510.27470), 52 TESS quadruple candidates: part of the novelty cross-match (none of the new candidates is among them)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243723",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Zasche, Henzl & Masek 2022, TESS multiply eclipsing candidates: a source pool of the bright-catalogue search and of the novelty cross-match."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202348451",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Vaessen & van Roestel 2024, ZTF double eclipsing binaries: a source pool and novelty cross-match list."
+    },
+    {
+      "target": "doi:10.1093/mnras/stad021",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Rowan et al. 2023, ASAS-SN extra-physics eclipsing binaries: a source pool and novelty cross-match list."
+    },
+    {
+      "target": "doi:10.1093/mnrasl/slaf104",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Zasche 2025 (MNRAS 544, L174): 76 blends among the Rowan et al. systems, removed from the bright-catalogue queue."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/aaa1a5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Tokovinin's Multiple Star Catalog: a source pool (systems with two eclipsing subsystems) and novelty cross-match list."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/ac324a",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Prsa et al. 2022, TESS eclipsing binary catalogue (sectors 1-26): checked for two-ephemeris entries and cross-matched with the six VIM and EB x NSS systems (none is in it)."
+    },
+    {
+      "target": "doi:10.26093/cds/vizier",
+      "relations": [
+        "uses"
+      ],
+      "reason": "VizieR, through which catalogue tables were read."
+    },
+    {
+      "target": "doi:10.1093/mnras/stw1745",
+      "reason": "Rappaport et al. 2016: EPIC 212651213 is a published system with both eclipsing binaries resolved at 0.09 arcsec, so it is not new."
+    },
+    {
+      "target": "doi:10.1093/mnras/sty1386",
+      "reason": "Borkovits et al. 2018: EPIC 219217635 is a published bound doubly eclipsing quadruple, so it is not new."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201118298",
+      "reason": "Lehmann et al. 2012: KIC 4247791 is a published quadruple-lined system with two eclipsing binaries, so it is not new."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202142771",
+      "reason": "Zasche, Henzl & Kara 2022: CzeV2647 (WDS 20141+3823) is a published doubly eclipsing system with a mutual orbit from eclipse timing, so it is not new."
+    },
+    {
+      "target": "sci:sha256:c298c631d7185d19abb90437592ed3d0f45c9e33a0b2bbb1a8598e2c6c1fa5c2",
+      "reason": "Related record of the same project (gaia-ztf-twoclock-census-229), drafted in parallel and published on 7 December 2026."
+    },
+    {
+      "target": "sci:sha256:fe177d1c90108b4d8a7660284973a0c9a76fcf708582711dcd419d8e8d669722",
+      "reason": "Related record of the same project (gaia-kepler-centroid-twoclock), drafted in parallel and published on 7 December 2026."
+    },
+    {
+      "target": "sci:sha256:84d690f96713a34a7682a80ce2cf28df1fa03bdad160e148981bab53ca3886d6",
+      "reason": "Related record of the same project (gaia-aligned-outer-orbits-dr3), drafted in parallel and published on 7 December 2026."
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig_folds_new_candidates.png",
+      "caption": "TESS light curves of the two new 2+2 candidates. Left: flux folded at the first eclipse clock. Right: residual after the first clock was removed, folded at the second clock (for Gaia DR3 4597062243198259968 at twice its period, so both eclipses of a 1.072-d orbit would show). Grey: single cadences; blue: means in 100 phase bins."
+    }
+  ]
+}
