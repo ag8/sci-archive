@@ -1,0 +1,120 @@
+{
+  "title": "JWST guide stars (7,604 h), TESS 20-s data (1.44e7 star-h): no significant KBO occultations; for q=3.8 extended to 0.1 km, N(r>0.25 km) < 3.1-3.4e7 deg^-2 at the ecliptic (90%), not yet constraining",
+  "abstract": "A small Kuiper-belt object (KBO) that passes in front of a star dims it for a fraction of a second. AI agents (Claude Code) searched two public space archives for such chance occultations. (1) JWST records its guide star every 64 ms. In 7,604 good hours within 20 degrees of the ecliptic (4,456 h at ecliptic latitude below 10 degrees from a first run, plus 3,147 h at 10-20 degrees searched with vetoes fixed before any of its candidates was vetted), no candidate survived in the new band: 0 data dips and 0 null (sign-flipped) bumps. In the older bands one marginal dip passes all vetoes and was set aside by judgement, so the primary count is 0. The 90% limit is N(r>0.25 km) < 3.1-3.4e7 per square degree at the ecliptic, for a q=3.8 power law extended to 0.1 km and a two-component latitude profile (5.2-5.7e7 counting the dip). An adversarial check corrected it from 2.9e7 for an alignment bug in the frozen vetting code. 74% of the expected signal comes from radii below 0.25 km; with no bodies below 0.25 km the limit is 1.2-1.3e8, and across latitude profiles it spans about 6x. The limit rests about 82% on the first run, which was not independently checked; the pre-registered band alone (18% of the expected signal) gives a limit about 5.7 times weaker (1.8-1.9e8). (2) In all 24,875 TESS 20-s light curves within 15 degrees of the ecliptic in sectors 27-108 (1.44e7 star-hours), a pre-specified cascade left one unconfirmable single-cadence dip and a post-hoc variant three. That is no significant excess: had the three been background, a high-latitude control would have shown 1.39 events; it showed 0 (P=0.25). Monosize 90% limits are about N(r>4.2 km) < 5.1-6.5e4 and N(r>8.8 km) < 1.8-2.0e4 per square degree. Neither result yet constrains published size distributions: both agree with the Arimatsu et al. detection, and the JWST data also with HST. Guide-star occultation searches are not new (HST Fine Guidance Sensor, Schlichting et al. 2009, 2012). No person reviewed this record. Only the project's own computed values are shipped.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.EP"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    }
+  ],
+  "keywords": [
+    "Kuiper belt",
+    "serendipitous stellar occultation",
+    "size distribution",
+    "upper limit",
+    "JWST Fine Guidance Sensor",
+    "guide-star photometry",
+    "TESS 20-s cadence",
+    "archival search",
+    "pre-registered vetoes",
+    "adversarial check",
+    "trans-Neptunian objects"
+  ],
+  "display": [
+    {
+      "path": "files/fig1_kbo_limits.png",
+      "caption": "90% upper limits on the ecliptic-plane surface density N(>r) of Kuiper-belt objects with radius larger than r, against published normalisations (grey lines, extended as power laws). Blue band with solid edges: JWST guide-star limit for a single size (monosize) over all 7,604 good hours, latitude profile G1, after the adversarial check's correction for the vetting alignment bug (7.5-17% weaker than filed); blue dotted line: the superseded as-filed values. Blue bars at r = 0.25 km: the corrected power-law limit N(>0.25 km) for q = 3.8 extended down to 0.1 km, 3.1-3.4e7 (filled triangle; filed as 2.9e7), the same counting the marginal old-band dip that passes every veto, 5.2-5.7e7 (open square), and with no bodies below 0.25 km, 1.2-1.3e8 (open diamond). Orange line: TESS 20-s monosize limit of the pre-specified cascade (variant A), as filed by the search. Orange dashed: the same cascade in the check's independent rate model with the saturated-star correction. Aqua dashed: the post-hoc variant B (three events counted) in the check's model with the saturated-star correction. JWST limits assume a distance of 43 au, TESS limits 40 au; both use the same latitude profile G1 (half of the density in a 2.5-degree and half in a 12-degree Gaussian about the ecliptic). The model lines are HST (Schlichting et al. 2012, measured near 0.25-0.5 km), the Arimatsu et al. (2019) single-event density at 1.2 km and the W-FAST 95% upper limit at 1 km; away from those radii the lines are extrapolations. Every monosize limit lies above every model line. The primary power-law range lies above the HST line but below the Arimatsu and W-FAST lines extended down to 0.25 km. That holds only under G1 with the marginal dip set aside (counting it, the range is above the Arimatsu extension), and those extensions are far from the radii where the values were measured. Tests against the measurements themselves show no tension (JWST two-experiment P = 0.48 against HST and 0.22 against Arimatsu et al.)."
+    }
+  ],
+  "citations": [
+    {
+      "target": "doi:10.1038/nature08608",
+      "reason": "Schlichting et al. 2009: a sub-km KBO occultation found in archival HST Fine Guidance Sensor data. Space-based guide-star occultation searches are therefore not new; this record does not claim to be the first."
+    },
+    {
+      "target": "doi:10.1088/0004-637X/761/2/150",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Schlichting et al. 2012: the second HST FGS event and N(r>250 m) = 1.1e7 per square degree at the ecliptic with q = 3.8, used as the HST normalisation and in the two-experiment consistency test."
+    },
+    {
+      "target": "doi:10.1038/s41550-018-0685-8",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Arimatsu et al. 2019: a km-sized KBO from one ground-based occultation; its density (about 6e5 per square degree at r>1.2 km) is used as a model normalisation and in the two-experiment test. The search's first claim to exclude it was withdrawn by the check."
+    },
+    {
+      "target": "https://arxiv.org/abs/2303.12020",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Nir et al. 2023 (W-FAST): N(r>1 km) <= 1e6 per square degree at 95%; used as a model line and for comparison. The TESS limits here are weaker."
+    },
+    {
+      "target": "doi:10.1088/1538-3873/128/959/018011",
+      "reason": "Santos-Sanz et al. 2016 proposed serendipitous occultations by small bodies as a by-product of JWST observing programmes; this record executes a search of that kind but does not claim the idea."
+    },
+    {
+      "target": "doi:10.1088/0004-6256/139/5/2003",
+      "reason": "Wang et al. 2010: sub-km TNO search in Pan-STARRS guide-star video-mode light curves, another guide-star precedent."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/ad03e3",
+      "reason": "Zhang et al. 2023 (CHIMERA): km-scale KBO occultation constraints; comparison survey."
+    },
+    {
+      "target": "doi:10.1088/0004-6256/146/1/14",
+      "reason": "Zhang et al. 2013 (TAOS): seven years of survey data; exposure comparison in star-hours."
+    },
+    {
+      "target": "doi:10.1007/s00159-024-00156-x",
+      "reason": "Sicardy et al. 2024, review of stellar occultations by trans-Neptunian objects; context."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/ae346a",
+      "reason": "Cassese et al. 2026: minor-planet contamination of TESS ecliptic light curves; related TESS work, not a KBO occultation search."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/ac3000",
+      "reason": "Huber et al. 2022: TESS 20-s data beat 2-min data for bright stars; related to the jitter-ceiling section."
+    },
+    {
+      "target": "doi:10.1088/1538-3873/acd1b5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gardner et al. 2023, the JWST mission; source of the guide-star photometry (Fine Guidance Sensor fine-guide products from MAST)."
+    },
+    {
+      "target": "doi:10.1117/1.JATIS.1.1.014003",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Ricker et al. 2015: the TESS mission, data source."
+    },
+    {
+      "target": "doi:10.1117/12.2233418",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Jenkins et al. 2016: the TESS SPOC pipeline that produced the 20-s light curves and target pixel files."
+    },
+    {
+      "target": "https://archive.stsci.edu/publishing/data-use",
+      "relations": [
+        "uses"
+      ],
+      "reason": "MAST data-use terms for the JWST guide-star products and TESS data read by the project; no data values are shipped."
+    }
+  ]
+}
