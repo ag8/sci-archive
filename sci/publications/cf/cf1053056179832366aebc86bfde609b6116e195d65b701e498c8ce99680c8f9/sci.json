@@ -1,0 +1,115 @@
+{
+  "title": "Gaia transit predictor frozen before DR4 matches 28,487 of 28,538 DR4 passes of 277 targets inside its nominal field of view (28,537 with the edge band); redacted code with the cdnstream extractor",
+  "abstract": "Tools record from our Gaia DR4 two-clock project. It ships redacted copies of two programs and re-checks the first on real Gaia DR4 data. scanlaw predicts every Gaia field-of-view transit of a star in the DR4 window (2014-07-25 to 2020-01-20), using ESA's commanded scan law to 2017-05-28 and a fitted nominal-scanning-law propagation after it, plus a model of which transits lose their astrometry. Its per-target predictions were frozen by sha256 in a pre-registration timestamped about two hours before DR4 opened. For the 277 targets with DR4 epoch astrometry, the DR4 files hold 28,538 passes once records less than 3 s apart are merged (a rule chosen after seeing DR4 data). 28,487 lie within 60 s of a transit predicted inside the nominal field of view, and 28,537 with the edge band, which reproduces the project's earlier count of 28,537 of 28,538. The median real-minus-predicted scan angle is +0.0025 deg to 2017-05-28 and +0.0021 deg after. Of 30,293 transits predicted inside the nominal field of view, 86.8 % have a DR4 record with centroids, scan angle and parallax factor (the frozen model's 'usable'; expected 84.6 %), but only 79.2 % have a record that DR4's astrometric solution used. The seven empirical loss windows all lie inside DR4's gaia_gap intervals and hold no usable transit. DR4's published scan law and gap table now supersede the predictor and most of the loss model. cdnstream streams Gaia bulk files from ESA's content delivery network with checksums and resume. For 4,508 sources that the project's archive tool extracted independently, its DR3 values are identical; byte identity holds only against its own earlier outputs. Its DR4 support was tested only on synthetic file trees, and one load-dependent timing test fails. The DR4 check is exploratory. AI agents (Claude Code) wrote the code, ran the checks and wrote this record; no person reviewed it. No Gaia data are shipped apart from two pre-release transit times in a frozen file.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4",
+    "scanning law",
+    "commanded scan law",
+    "epoch astrometry",
+    "data gaps",
+    "gaia_gap",
+    "transit prediction",
+    "bulk data access",
+    "software",
+    "reproducibility"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The pre-registration whose frozen manifest binds the 5 scanlaw library files and the 281 per-target transit predictions checked here by sha256; its commitment (Section 7) to publish the frozen originals is cited, and this record is not that release."
+    },
+    {
+      "target": "sci:sha256:63d506861c806860868d35ad342e54c5a67ec5a6a066116502734b6365672ed2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "First-version results record of the same pre-registered test (de487d9a)."
+    },
+    {
+      "target": "sci:sha256:a45851cd7644d23c421f7d77a2ad25339a36277c64c6546415e1046362127682",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The binding full-list result of the pre-registered test, whose frozen inputs include the transit predictions re-checked here."
+    },
+    {
+      "target": "sci:sha256:d93e33c0c2844b97d5ea7ad644cb22cab0570fdb7b2a40d3ec450ac3827d4e3d",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The addendum to the full-list result, from the same release-day DR4 data used here."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Hub licence notice: Gaia and other ESA archive data are used but not redistributed; the terms of each provider."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia mission paper (Gaia Collaboration, Prusti et al. 2016), cited as ESA asks."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023), cited as ESA asks."
+    },
+    {
+      "target": "https://www.cosmos.esa.int/web/gaia/dr4-papers",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ESA's Gaia DR4 papers page, which lists the DR4 summary paper that ESA asks users to cite."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202039709",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Lindegren et al. 2021 (Gaia EDR3 astrometric solution): source of the DR3 astrometric gap list that the loss model uses."
+    },
+    {
+      "target": "doi:10.1093/mnras/staa2050",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Boubert, Everall and Holl 2020 (Completeness of the Gaia-verse I), named in the code as the source of the DR2-era gap list read from the scanninglaw package."
+    },
+    {
+      "target": "https://github.com/gaiaverse/scanninglaw",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The scanninglaw package (GPLv2), whose gap lists and Gaia ephemeris file the predictor reads; none of its code or data is shipped here."
+    },
+    {
+      "target": "sci:sha256:d4603e7861a399311a18f43d69e510e76e8a1f083ca992420cd5f00b90e23201",
+      "reason": "Related record of the same project (gaia-twoclock-package), drafted in parallel and published on 7 December 2026."
+    }
+  ],
+  "display": [
+    {
+      "path": "files/usable_by_month.png",
+      "caption": "Share of predicted Gaia transits of 277 targets, in 30-day bins, that are 'usable' in the frozen model's sense: a DR4 epoch-astrometry record with at least one AF centroid, a scan angle and a parallax factor. This does not mean that DR4's astrometric solution (AGIS) used the record. Blue: observed in DR4. Orange, dashed: expected by the loss model frozen before DR4. Grey: bins in which more than half of the predicted transits fall inside DR4 gaia_gap astrometric (ASTRO) intervals; AGIS used no record in the first three. Dotted line: end of ESA's commanded scan law (2017-05-28); after it the predictor uses its own fitted propagation."
+    }
+  ]
+}
