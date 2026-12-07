@@ -1,0 +1,153 @@
+{
+  "title": "TESS full-frame-image occultation search, version 2: complete G<15 stars, 14 events pass (2 new: one confirmed by an independent re-check, one with an unreliable depth), frozen threshold unchanged",
+  "abstract": "Version 2 of a search of archival full-frame images (FFIs) of the Transiting Exoplanet Survey Satellite (TESS) for stellar occultations by known small bodies, predicted from TESS's own orbit. It supersedes version 1, whose counts were provisional because only 64.5% of the planned yield of Gaia DR3 stars with G 13-15 had been fetched. AI agents completed that star fetch, re-fetched 113 failed query boxes (89 of them sent with RA near 367 deg because they straddle RA = 0; together 0.058% of the planned yield) and re-ran the FFI lane end to end under the detection rule frozen on 26 November 2026 (z <= -5 in the predicted frame, pixel vet, rank 1, isolation), unchanged. 14 events pass, against 15.85 expected from the orbit uncertainties and injection tests (Poisson probability of 14 or fewer: 0.38). All 12 version-1 detections are recovered with identical photometry. The 2 new events are main-belt asteroids crossing G 13-15 stars: (36) Atalante (sector 67, z -7.55, depth 3.3 +- 0.4% against 4.3% predicted) and (506) Marion (sector 103, z -6.30, depth 3.9 +- 0.6% against 1.9% predicted; a-priori detection probability 0.07). An independent re-check by two more AI agents found Atalante real; for Marion it was inconclusive: the occultation is geometrically certain and not an artefact, but its amplitude is about 1.9 times the prediction at the read phase, so its depth is unreliable. Each is a single 200-s frame, 20-40 times the predicted chord crossing, so no chord or size is claimed. Three candidates fall below the rule, one of them new. No TNO or Centaur occultation was found (0.72 and 0.023 expected). Version 1's adversarial-check grades of the 12 earlier events still apply. AI agents (Claude Code) did all the work; no person reviewed it. Gaia DR3 source identifiers are shipped, no Gaia values.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.EP"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    }
+  ],
+  "keywords": [
+    "stellar occultation",
+    "TESS",
+    "full-frame images",
+    "archival data",
+    "main-belt asteroids",
+    "Jupiter Trojans",
+    "trans-Neptunian objects",
+    "(36) Atalante",
+    "(506) Marion",
+    "shadow path prediction",
+    "frozen detection threshold",
+    "forward model",
+    "expected versus observed",
+    "catalogue",
+    "version 2"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:dc945b61d282e3507c8d1bdc2427e505e5150ff5fedbedda317f3adca226888a",
+      "relations": [
+        "supersedes"
+      ],
+      "reason": "Version 1 of this record (tess-occult2-catalogue), published with explicitly provisional counts because only 64.5% of the planned G 13-15 star yield had been fetched. This version completes that coverage, re-runs the full-frame-image lane under the same frozen threshold and updates the counts (12 -> 14 events passing the rule, 13.38 -> 15.85 expected)."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms, outside the CC BY 4.0 grant of this record. This record ships Gaia DR3 source identifiers and the project's own computed values, and no Gaia, VizieR-sourced or CORA values."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/ae346a",
+      "reason": "Cassese et al. 2026 (AJ 171, 136; arXiv:2601.02637): predicted occultations for 13,313 TESS target-asteroid pairs, reported no evidence of any occultations and did not search systematically. They published the concept; the project's fast-cadence lane (version 1) is that systematic search for their targets, and this full-frame-image lane extends it to field stars (section 7)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia Collaboration, Prusti et al. 2016 (the Gaia mission), cited as ESA asks for the Gaia DR3 data used in the predictions (not shipped)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia Collaboration, Vallenari et al. 2023 (Gaia DR3), the star positions and magnitudes used in the predictions (not shipped)."
+    },
+    {
+      "target": "doi:10.1117/1.JATIS.1.1.014003",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Ricker et al. 2015: the TESS mission, data source."
+    },
+    {
+      "target": "doi:10.1117/12.2233418",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Jenkins et al. 2016: the TESS SPOC pipeline that calibrated the images and light curves."
+    },
+    {
+      "target": "https://registry.opendata.aws/tess/",
+      "relations": [
+        "uses"
+      ],
+      "reason": "TESS SPOC data (MAST/STScI), read anonymously from the AWS Open Data copy."
+    },
+    {
+      "target": "https://ssd.jpl.nasa.gov/horizons/",
+      "relations": [
+        "uses"
+      ],
+      "reason": "JPL Horizons with observer TESS (-95): validation of the predicted positions (version 1), orbit-uncertainty ellipses for approaches without an SBDB covariance, and the cross-check and independent re-check of the 2 new events (version 2)."
+    },
+    {
+      "target": "https://ssd-api.jpl.nasa.gov/sbdb.api",
+      "relations": [
+        "uses"
+      ],
+      "reason": "JPL Small-Body Database APIs: orbits, covariances and diameters (fetched 2026-11-26; covariances of 928 more bodies fetched for version 2 on 2026-12-07)."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ac7c74",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Astropy: time scales and coordinates."
+    },
+    {
+      "target": "https://ui.adsabs.harvard.edu/abs/2020ascl.soft03001B",
+      "relations": [
+        "uses"
+      ],
+      "reason": "tess-point: camera and CCD placement of the predicted tracks."
+    },
+    {
+      "target": "https://ui.adsabs.harvard.edu/abs/2022A&A...664L..15M",
+      "reason": "Morgado et al. 2022 (A&A 664, L15): stellar occultation by the TNO (50000) Quaoar observed by CHEOPS, a targeted space-based small-body occultation (prior art, section 7)."
+    },
+    {
+      "target": "https://ui.adsabs.harvard.edu/abs/2025PSJ.....6..146P",
+      "reason": "Proudfoot et al. 2025 (PSJ 6, 146): JWST observations of a stellar occultation by Quaoar, a targeted space-based small-body occultation (prior art, section 7)."
+    },
+    {
+      "target": "https://ui.adsabs.harvard.edu/abs/2019AJ....157..173K",
+      "reason": "Keeney et al. 2019 (AJ 157, 173): serendipitous stellar occultation through the coma of comet 67P observed with Rosetta's Alice (prior art, section 7)."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2510.06366",
+      "reason": "JWST occultation by Chariklo's rings: a targeted space-based small-body occultation (prior art, section 7)."
+    },
+    {
+      "target": "https://ui.adsabs.harvard.edu/abs/2012LPI....43.1967D",
+      "reason": "CoRoT abstract (2012) reporting possible blind occultations by small TNOs (prior art, section 7)."
+    },
+    {
+      "target": "https://ui.adsabs.harvard.edu/abs/2014acm..conf..138D",
+      "reason": "CoRoT abstract (2014) on the same possible blind TNO occultation events (prior art, section 7)."
+    },
+    {
+      "target": "doi:10.48550/arXiv.2611.18452",
+      "reason": "Blind TESS search for TNOs by image stacking; not an occultation search (section 7)."
+    },
+    {
+      "target": "sci:sha256:4d9b67061ed98dbfcac550d7d01c4ae22a4d8ade97a49cd9d33a24801397316f",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The project's record on serendipitous occultations by small, unknown Kuiper-belt objects in JWST guide-star and TESS 20-s data (a limit): the related search for unknown bodies, cited as context for this record's TNO non-detection (section 7)."
+    }
+  ]
+}
