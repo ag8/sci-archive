@@ -1,0 +1,178 @@
+{
+  "title": "Gaia DR2-to-DR3 shifts of 430 radio AGN along their VLBI-Gaia offsets follow the flux change (Kendall tau = 0.17, z = 4.4), with the amplitude largely in 60 proper-motion-significant sources",
+  "abstract": "Optical (Gaia) and radio (VLBI) positions of many radio-loud AGN differ by milliarcseconds. If steady light is displaced from a variable component, the optical centroid should move along the offset as the source varies. For 430 Radio Fundamental Catalog AGN with offsets detected at more than 5 sigma and smaller than 20 mas, we compare the change of the Gaia catalogue position from DR2 to DR3, projected on the offset, with the flux change between the two data windows from DR3 epoch photometry. The rank correlation is Kendall tau = 0.17 (z = 4.4 against sign flips, none of 2,000 reaching it, p <= 5e-4; z = 4.6 against random projection axes), with tau = -0.004 across the offset. The slope is 0.314 +- 0.091 of the offset per unit fractional flux change. In a post hoc split, red sources (BP-RP >= 1) give tau = 0.33 and blue ones -0.03 (z = 4.7 by colour-label shuffles; p <= 0.005 after a trials factor of 15). The effect is known: Plavin (2026) found it in 74 jet-aligned blazars. The 60 sources here with significant DR3 proper motions hold 35% of the leverage; without them the slope is 0.06 +- 0.04 and the pooled rank correlation falls to tau = 0.08 (p = 0.04), while red sources still respond in rank (tau 0.20, about 3 sigma, post hoc). Sources without significant offsets also respond, for reasons not yet known (possibly instrumental), so that control is not null. Along MOJAVE jets the result is only about 2 sigma. Only sources with DR3 epoch photometry enter. The DR3 analysis was not pre-registered. DR4 predictions built on it were registered before Gaia DR4 as test S1 of the project's pre-registration (public timestamp 2 December 2026, 08:58 UTC: before the DR4 release, after the plan's own 1 December deadline), after superseded drafts with other ranges; S1 has not yet been evaluated. AI agents did the analysis, an independent re-computation, AI referee rounds and the writing; no person reviewed it. Only Gaia source_id values, RFC names and the project's own statistics are shipped; Gaia data stay under ESA's terms.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.GA"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.HE"
+    }
+  ],
+  "keywords": [
+    "Gaia DR3",
+    "Gaia DR2",
+    "VLBI",
+    "Radio Fundamental Catalog",
+    "VLBI-Gaia offsets",
+    "active galactic nuclei",
+    "blazars",
+    "astrometry",
+    "variability",
+    "pre-registration"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The project's pre-registration (plan v1.6, Sec. 22.8), which registers the DR4 predictions file shipped here, pinned by its sha256 cc810036..., as secondary test S1. This record states that S1 has not yet been evaluated."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms, outside the CC BY 4.0 grant of this record. This record ships only Gaia source_id values, RFC source names and the project's own statistics."
+    },
+    {
+      "target": "doi:10.3847/2041-8213/ae84d1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Plavin (2026, ApJL 1006, L27) detected the brightness-position response in 74 jet-aligned blazars with significant Gaia DR3 proper motions; this record rebuilds his two samples from his public code and data and shows that the amplitude found here sits largely in that class."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/ad8c36",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Radio Fundamental Catalog (Petrov & Kovalev 2025, ApJS 276, 38), release 2025a, source of the VLBI positions; cited as the catalogue file asks."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks for the Gaia data this record uses."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201833051",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR2 summary paper (Gaia Collaboration, Brown et al. 2018, A&A 616, A1), cited as ESA asks for the Gaia DR2 positions this record uses."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023, A&A 674, A1), cited as ESA asks for the Gaia DR3 positions and epoch photometry this record uses."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202140652",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Lambert et al. (2021, A&A 651, A64): the compilation of MOJAVE 15 GHz jet directions used for the jet-axis test (VizieR J/A+A/651/A64); not shipped."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ac230f",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Lister et al. (2021, ApJ 923, 30): the MOJAVE kinematics data behind the jet directions used for the jet-axis test."
+    },
+    {
+      "target": "doi:10.1093/mnras/stx1747",
+      "relations": [],
+      "reason": "Prior art: Petrov & Kovalev (2017b) predicted that optical structure plus variability makes the Gaia centroid move (flare-driven jitter)."
+    },
+    {
+      "target": "doi:10.1093/mnras/sty2807",
+      "relations": [],
+      "reason": "Prior art: Petrov et al. (2019) found DR2 proper motions of sources with significant proper motion parallel to the jet about three times more often than average and attributed them to flare-driven jitter."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/aaf650",
+      "relations": [],
+      "reason": "Prior art: Plavin et al. (2019) used Gaia colour to separate jet- and disk-dominated VLBI-Gaia offsets; the colour dependence of the response is the variability counterpart this picture expects."
+    },
+    {
+      "target": "doi:10.1093/mnrasl/slaa008",
+      "relations": [],
+      "reason": "Prior art: Kovalev et al. (2020) on optical polarization of AGN with significant VLBI-Gaia offsets, supporting the jet/disk separation by colour of Plavin et al. (2019)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201630031",
+      "relations": [],
+      "reason": "Prior art: Kovalev et al. (2017) showed that VLBI-Gaia offsets favour the parsec-scale jet direction."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243969",
+      "relations": [],
+      "reason": "Prior art: Gaia DR3 variability-induced-mover (VIM) solutions (Halbwachs et al. 2023), the Gaia implementation of the VIM relation of Wielen (1996); none of the 5,419 main and control sources has one."
+    },
+    {
+      "target": "doi:10.3847/2041-8213/ab4b54",
+      "relations": [],
+      "reason": "Prior art: varstrometry (Shen et al. 2019), which rests on the same variability-centroid relation."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ac7047",
+      "relations": [],
+      "reason": "Makarov & Secrest (2022): some quasars with significant proper motions are double or lensed, relevant because the amplitude sits in proper-motion-significant sources."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202453551",
+      "relations": [],
+      "reason": "Related work: Lambert et al. (2025) on long-term optical colour variability of radio-loud quasars and their VLBI-Gaia offsets."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202348842",
+      "relations": [],
+      "reason": "Related work: Lambert & Secrest (2024), VLBI position variability inversely correlated with photometric variability."
+    },
+    {
+      "target": "doi:10.3847/2041-8213/ac8d5d",
+      "relations": [],
+      "reason": "Related work: Secrest (2022), optical-radio position offsets inversely correlated with AGN photometric variability."
+    },
+    {
+      "target": "https://github.com/aplavin/gaia_agn_motion",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Plavin's public code and bundled data, used to rebuild his 773- and 74-source samples for the overlap tests; the repository states an MIT licence; nothing from it is shipped."
+    },
+    {
+      "target": "sci:sha256:63d506861c806860868d35ad342e54c5a67ec5a6a066116502734b6365672ed2",
+      "relations": [],
+      "reason": "The project's published first-version record: lists S1 as NOT RUN with deadline T0+14 d and states the RFC 3161 timestamp of de487d9a (before the DR4 release, after the plan's deposit deadline)."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/ac6352",
+      "relations": [],
+      "reason": "Plavin, Kovalev & Pushkarev (2022, ApJS 260, 4): parsec-scale jet directions (VizieR J/ApJS/260/4), used by the rebuilt Plavin (2026) selection and for the jet-angle split of red sources outside his 773; not shipped."
+    },
+    {
+      "target": "https://arxiv.org/abs/2601.15381",
+      "relations": [],
+      "reason": "Related work: Secrest & Lambert (2026) use AGN photometric variability to weight the optical-radio frame link."
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig_rank_tests.png",
+      "caption": "(a) Kendall tau between the Gaia DR2-to-DR3 position shift along the VLBI-Gaia offset and the offset size times the flux change, for the main sample and subsets; grey bars show plus or minus two standard deviations of each subset's sign-flip null. All subsets shown, including the red/blue split, were chosen after the pooled result: the colour split is one of 19 subsets examined (trials factor in the text), and the proper-motion and Plavin-class subsets were added later, at revision (the red < 2 sigma and 2-3 sigma rows in the second review round, after the registration), with no trials factor. (b) The red-minus-blue difference of tau with shuffled colour labels (3,000 shuffles) and the observed value. Only the project's own statistics are plotted."
+    }
+  ]
+}
