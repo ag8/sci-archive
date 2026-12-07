@@ -1,0 +1,194 @@
+{
+ "title": "Psyche-Fermi timing narrows the IPN boxes of GRB 250920A and GRB 250821B to 3-sigma regions of 3.7-6.8 and 5.7 arcmin² (at most 11.4 and 8.1 at the 95% upper timing scatter), 15-45 times smaller",
+ "abstract": "A gamma-ray burst seen by two spacecraft at different times lies on a thin ring on the sky. NASA's Psyche spacecraft was 1,112 to 1,244 light-seconds from Fermi when it recorded GRB 250821B and GRB 250920A with the anticoincidence shield of its gamma-ray spectrometer (GRNS); the data are public at NASA's Planetary Data System about five months later. We timed Psyche against Fermi GBM and crossed the rings with the public interplanetary-network (IPN) boxes of GCN Circulars 41940 and 41498, which were made without Psyche. The 3-sigma regions are 3.7 to 6.8 square arcminutes for GRB 250920A (over three energy bands) and 5.7 for GRB 250821B (the union of three energy bands; 3.6 in the BGO band alone, which misses a 25-arcsec band shift); the boxes are 168 and 127. The timing systematic is the leave-one-out scatter of 10 bursts with arcsecond positions: 0.031 s in the BGO band and 0.046-0.061 s in the NaI bands. With the systematic multiplied by its chi-square 95% upper factor, the regions grow to at most 11.4 and 8.1 square arcminutes. Two pipelines with independent code agree on the rings to within 1.2 arcsec, and a third reproduces the lags to 1-2 ms. Blind tests (4 of 4 IPN boxes crossed, two of them the target boxes; a Fermi-LAT position 0.065 deg from its ring) check the timing only at the 1 to 10 s level. The method is not new: the IPN team already uses Psyche GRNS (GCN 45208 and 46159; arXiv:2509.22792) and may publish better regions. As of checks on 2026-11-21 (GCN Circulars re-checked on 2026-12-07, up to number 46414) no Psyche-refined region for these bursts was public, and no afterglow is reported for either. AI agents (Claude Code) did all of the work, including two adversarial checks; no person reviewed it. GCN Circulars and Ioffe IPN maps are cited, not shipped.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.HE"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.IM"
+  }
+ ],
+ "keywords": [
+  "gamma-ray bursts",
+  "burst localisation",
+  "interplanetary network",
+  "IPN triangulation",
+  "Psyche GRNS",
+  "Fermi GBM",
+  "timing",
+  "GRB 250920A",
+  "GRB 250821B",
+  "spacecraft clock",
+  "public data",
+  "independent check"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The hub licence notice: GCN Circulars and Ioffe IPN material have no redistribution licence. This record cites them and ships only identifiers and values computed by the project."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/41940",
+   "relations": [
+    "uses"
+   ],
+   "reason": "IPN triangulation of GRB 250920A (HEND/Mars Odyssey, Konus-Wind, Fermi GBM; no Psyche): the box the Psyche ring is crossed with."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/41498",
+   "relations": [
+    "uses"
+   ],
+   "reason": "IPN triangulation of GRB 250821B (no Psyche): the box the Psyche ring is crossed with."
+  },
+  {
+   "target": "doi:10.48550/arXiv.2509.22792",
+   "reason": "Neights, Burns, Fryer et al. 2025 (GRB 250702B; MNRAS, doi:10.1093/mnras/staf2019): the IPN team uses the Psyche GRNS anticoincidence shield as an IPN instrument. Prior art for the method."
+  },
+  {
+   "target": "doi:10.1093/mnras/staf2019",
+   "reason": "Journal version (MNRAS) of arXiv:2509.22792, Neights, Burns, Fryer et al. 2025. Prior art for the method."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/45208",
+   "reason": "IPN triangulation of GRB 260706B with Psyche co-authors, noting that Psyche (GRNS) timing would be analysed. Prior art."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/46159",
+   "reason": "IPN triangulation of GRB 261029C with Psyche co-authors. Prior art."
+  },
+  {
+   "target": "https://ui.adsabs.harvard.edu/abs/2025HEAD...2211416N",
+   "reason": "Conference abstract on GRB 250702B listing Psyche GRNS among the IPN instruments. Prior art."
+  },
+  {
+   "target": "https://ui.adsabs.harvard.edu/abs/2026AAS...24831302N",
+   "reason": "Conference abstract on GRB 250702B listing Psyche GRNS among the IPN instruments. Prior art."
+  },
+  {
+   "target": "https://ui.adsabs.harvard.edu/abs/2026cosp...46.1663F",
+   "reason": "The modernised IPN and its public GDT-IPN toolkit. Prior art."
+  },
+  {
+   "target": "https://sbnarchive.psi.edu/pds4/psyche/psyche.grs/",
+   "relations": [
+    "uses"
+   ],
+   "reason": "NASA PDS Small Bodies Node: Psyche GRNS raw burst buffers (product grs_scil0gburst), the Psyche data used."
+  },
+  {
+   "target": "https://fermi.gsfc.nasa.gov/ssc/",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Fermi GBM time-tagged events, trigger data, position history, HEALPix maps and burst catalogue (served by HEASARC)."
+  },
+  {
+   "target": "https://ssd.jpl.nasa.gov/horizons/",
+   "relations": [
+    "uses"
+   ],
+   "reason": "JPL Horizons vectors of the Psyche spacecraft (target -255), retrieved on 2026-11-21."
+  },
+  {
+   "target": "https://naif.jpl.nasa.gov/pub/naif/PSYCHE/kernels/sclk/PSYC_255_SCLKSCET.00154.tsc",
+   "relations": [
+    "uses"
+   ],
+   "reason": "NAIF Psyche spacecraft-clock kernel used to convert trigger times."
+  },
+  {
+   "target": "http://www.ioffe.ru/LEA/",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Ioffe Institute IPN pages: headers of the IPN HEALPix maps of both bursts (instrument list and annuli) were read; nothing is shipped."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/37296",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Arcsecond position of GRB 240825A, a timing calibrator (position not shipped)."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/40116",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Arcsecond position of GRB 250407A, a timing calibrator (position not shipped)."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/41885",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Arcsecond position of GRB 250919A, a timing calibrator (position not shipped)."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/41915",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Arcsecond position of GRB 250920B, a timing calibrator (position not shipped)."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/41920",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Arcsecond position of GRB 250920C, a timing calibrator (position not shipped)."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/42141",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Arcsecond position of GRB 251006B, a timing calibrator (position not shipped)."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/42786",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Arcsecond position of GRB 251118A, a timing calibrator (position not shipped)."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/43412",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Arcsecond position of GRB 260114A, a timing calibrator (position not shipped)."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/43659",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Arcsecond position of GRB 260208B, a timing calibrator (position not shipped)."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/43952",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Arcsecond position of GRB 260208A, a timing calibrator (position not shipped)."
+  }
+ ],
+ "display": [
+  {
+   "path": "files/fig_regions.png",
+   "caption": "The Psyche regions of GRB 250920A (left) and GRB 250821B (right), in arcminutes from the plot centre (east to the left). Grey lines are edges of the public IPN box. Coloured outlines are the parts of the box within 3 sigma of the Psyche ring in three Fermi GBM energy bands; the BGO band (blue) is filled. The dashed outline is the union of the three bands with the timing systematic multiplied by its chi-square 95% upper factor (1.83); it is the conservative region."
+  }
+ ]
+}
