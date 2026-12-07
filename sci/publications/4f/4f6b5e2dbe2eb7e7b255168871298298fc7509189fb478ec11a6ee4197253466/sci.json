@@ -1,0 +1,66 @@
+{
+  "title": "Addendum 2 to tess-ip-spins: an erratum to addendum 1 (ten minor corrections) and a Gaia DR4 eclipsing-binary null for the parent bundle's five main sources; no science result or label changes",
+  "abstract": "This is addendum 2 to our signed bundle tess-ip-spins (sci:sha256:fa5738f3...217aa). It is an erratum to addendum 1 (sci:sha256:18fe43e7...16d21, signed 2026-12-03): it folds in the ten minor corrections raised in addendum 1's review and adds one new note. No science result, label, count or verdict of addendum 1 changes, and no files are shipped -- the code, data and figures are those of addendum 1, unchanged, referenced by hash. New note: the sibling gaia project checked its own Gaia DR4 TAP export (read-only, 3 December 2026) and finds that none of the parent bundle's five main sources -- SWIFT J1857.6-0748, IGR J14298-6715, SWIFT J0407.9-7913, 1eRASS J165019.4-555334 and 3eRASS J071955.2-290935 -- has a Gaia DR4 eclipsing-binary period under its DR3 source id; the DR3-to-DR4 neighbourhood cross-match was not run, so a row under a different DR4 id is not excluded. This is credited to the gaia project; only the five DR3 identifiers are shipped, no Gaia values. The ten corrections are detailed in section 2, each with its location in addendum 1 and the old and new text: they refine the sector-110 re-read accounting (the changed archive frames affect every CCD of cameras 1-3, so 22 of 26 other candidates.csv rows, and at least 31 rows in all, depend on sector 110), label the off-target null pairs and the six XMM-Newton controls' names and dates, correct a stale change-log line about folder permissions, and reword one ambiguous citation phrase. For the carried science -- the probable-IP label for 1eRASS J075023.4-481033 and the unchanged labels of 1eRASS J103302.8-670141 and 1eRASS J090802.4-382811 -- read addendum 1.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "510109"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    }
+  ],
+  "keywords": [
+    "intermediate polar",
+    "magnetic cataclysmic variable",
+    "white dwarf spin period",
+    "TESS",
+    "pre-registered test",
+    "eROSITA",
+    "X-ray timing",
+    "addendum",
+    "erratum",
+    "addendum 2",
+    "Gaia DR4",
+    "eclipsing binary",
+    "1eRASS J075023.4-481033",
+    "1eRASS J103302.8-670141",
+    "1eRASS J090802.4-382811"
+  ],
+  "display": [],
+  "citations": [
+    {
+      "target": "sci:sha256:18fe43e7ff0af3e936538f83f71086a644068e84d593e35a336462a039e16d21",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Addendum 1 to tess-ip-spins (signed 2026-12-03). This erratum revises addendum 1 with the ten minor corrections carried from its v4 review (coordinator's decisions of 2026-12-03) and adds a Gaia DR4 eclipsing-binary null for the parent bundle's five main sources (section 1). It changes no frozen verdict, label, count or result number of addendum 1. All science results, code, data and figures are carried from addendum 1 unchanged and are not re-shipped here; section 2 gives each correction's location in addendum 1 and its old and new text."
+    },
+    {
+      "target": "sci:sha256:fa5738f399886e2ae3d08630ce1ba7c07cedde3d82b548e9286f08e4fe2217aa",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The parent bundle (tess-ip-spins, signed 2 December 2026): the original signed result that addendum 1 extends and this erratum references. Its section 5.5 lists the three weaker candidates re-tested in addendum 1. The parent bundle's two surveys -- its blind orbit search and its targeted spin re-test -- supply the sector-110 light curves whose re-read accounting is corrected here (section 2, items 1-3, 7, 10). The section-1 Gaia DR4 eclipsing-binary null updates the parent bundle's 'Gaia DR4 not checked' for its five main sources. This erratum changes no parent result and ships no parent data."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The SCI hub's licence notice of 3 December 2026, whose restated provider terms (Gaia CC BY-NC 3.0 IGO; VSX non-commercial; SIMBAD ODbL beyond insubstantial parts) govern the referenced data as shipped in addendum 1 and the parent bundle. This erratum ships no provider data -- only the five Gaia DR3 identifiers of section 1 and its own text -- so those terms are not re-triggered here; section 3 states this."
+    },
+    {
+      "target": "https://www.cosmos.esa.int/web/gaia/dr4-papers",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ESA's Gaia DR4 papers page, which lists the DR4 summary paper that ESA asks to be cited for DR4 data; the section-1 null rests on Gaia DR4 tables (vari_eclipsing_binary and the DR3-eclipsing-binary to DR4 identifier map)."
+    }
+  ]
+}
