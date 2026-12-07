@@ -1,0 +1,101 @@
+{
+  "title": "Gaia DR4 two-clock test, registered count S: 20 targets in CLAIM or TENTATIVE, inside the forecast of 18.25 (68 % range 15.3-21.2; systematic range 6.3-25.3) made for amplitude scale c = 1",
+  "abstract": "Registered secondary check (pre-registration de487d9a, Sec. 8.4) of our Gaia DR4 two-clock test of 267 known or candidate 2+2 quadruple stars: the sample count S, the number of targets that end in CLAIM or TENTATIVE. The binding full-list run (record a45851cd; deviation R-1) gives 20 (11 CLAIM + 9 TENTATIVE). The registered forecast, made for amplitude scale c = 1, was 18.25 (68 % range 15.3-21.2; systematic range 6.3-25.3); the frozen evaluator reports the count as within the systematic range. By tier, 4, 11, 5 and 0 targets were counted in tiers A, B, C and X, against 4.62, 8.96, 4.67 and 0 expected. Caveats: the forecast predicts what the project's own pipeline does on simulated DR4 data, not the astrophysics. The value of c for the targets is not settled. The binding c_ref is 0.725 (68 % 0.654-0.804) and exploratory checks give 0.75-0.80, both from calibration binaries; the registered H9 gives 0.80 (68 % 0.71-1.23), not calibrated under the plan, so nothing is rescaled. Exploratory, with c chosen after the result: at c = 0.70-0.80 the same forecast expects 11.0-14.7, but the plan says the transfer of c to the targets is not shown, and the targets' own S/N does not show a reduced amplitude. Two counted targets had 0 of 6 mocks detected (forecast median S/N 2.4 and 0.8), and the target with the second-highest central probability was missed, so the count match does not validate the forecast's model of each target. Pre-DR4 mock validation: 0 of 1,637 null mocks detected; 95 % interval coverage short for bright mocks (0.915) and true shifts of 30-150 mas (0.884); outer-orbit intervals not calibrated. AI agents (Claude Code) did the work and wrote this record; no person reviewed it. No Gaia archive value is shipped (Gaia data are under CC BY-NC 3.0 IGO).",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4",
+    "epoch astrometry",
+    "eclipsing binaries",
+    "2+2 quadruple stars",
+    "pre-registration",
+    "forecast check",
+    "mock data",
+    "amplitude scale",
+    "detection count",
+    "registered secondary test"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The pre-registration (plan v1.6). Its Sec. 8.4 registers the count S and its forecast (18.25; 68 % 15.3-21.2; systematic 6.3-25.3); its App. E X.1 gives the forecast as a function of the amplitude scale c; its deposit holds targets_frozen.csv, from which this record recomputes the per-tier expectations."
+    },
+    {
+      "target": "sci:sha256:a45851cd7644d23c421f7d77a2ad25339a36277c64c6546415e1046362127682",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The full-list binding result: the categories of the 267 targets (CLAIM 11, TENTATIVE 9), the run under deviation R-1 and the process departures (Sections 2 and 6 there), the binding c_ref from its cited go_nogo_v15.json, and the evaluator file h1_prereg.json whose sample block this record reports; it gives the categories but does not set N_det against the registered forecast."
+    },
+    {
+      "target": "sci:sha256:63d506861c806860868d35ad342e54c5a67ec5a6a066116502734b6365672ed2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The first-version record v0.8: the interim S (17) in S7, and in S1.7 the rule, fixed on 3 December after the interim GO was read, that the first complete full-list run gives the result of record; this record supplies that value."
+    },
+    {
+      "target": "sci:sha256:d93e33c0c2844b97d5ea7ad644cb22cab0570fdb7b2a40d3ec450ac3827d4e3d",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The exploratory addendum to the full-list result: the exploratory amplitude scale of about 0.75-0.80, the post-hoc ratings of the 20 detections, their alignment with the DR4 image-stretch axis, the expected false alarms among them, and the TGV-14 third-star finding with its open host quadrant, which this record cites as context for the count."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms, outside the CC BY 4.0 grant of this record. This record ships Gaia DR3 identifiers and values computed by the project, and no Gaia archive column."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks for the Gaia data behind the forecast inputs and the outcome (Acknowledgements)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023, A&A 674, A1), cited as ESA asks for the Gaia DR3 data behind the forecast inputs (Acknowledgements)."
+    },
+    {
+      "target": "https://www.cosmos.esa.int/web/gaia/dr4-papers",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ESA's Gaia DR4 papers page, which lists the DR4 summary paper that ESA asks to be cited for DR4 data (Acknowledgements); the page gives the paper no DOI or arXiv id."
+    },
+    {
+      "target": "sci:sha256:a6fa2ef84ac69eab732e8e4372d13ccf98a99e78f58380d681f26eaccb331271",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The project's addendum 2 to its full-list result, which reports the official H9 run whose c_H9 this record compares with the forecasts."
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig_s_forecast_vs_outcome.png",
+      "caption": "(a) The forecast number of targets in CLAIM or TENTATIVE against the amplitude scale c (DR4 shift over modelled shift), for the plan's primary (blue) and conservative (orange) rescaling, with the central 68 % range of the count (shaded). The open circle is the registered 18.25 (15.3-21.2) at c = 1; dotted lines mark the registered systematic range, 6.3-25.3; the black line is the observed 20 (11 CLAIM + 9 TENTATIVE). The grey bars at the bottom are values of c measured on calibration binaries, not on the targets, with their 68 % ranges: the binding c_ref, 0.725 (0.654-0.804), and the registered H9 value, 0.80 (0.71-1.23), which the plan does not count as calibrated. (b) Expected and observed counts per tier: registered c = 1 (open circles, plus or minus one standard deviation), c = 0.75 (diamonds; filled: primary, open: conservative) and observed (black squares). Tier X has weight 0. Only values computed by the project are plotted."
+    }
+  ]
+}
