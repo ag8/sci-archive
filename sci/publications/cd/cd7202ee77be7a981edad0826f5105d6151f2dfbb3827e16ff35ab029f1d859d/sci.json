@@ -1,0 +1,198 @@
+{
+  "title": "EXPLORATORY: Gaia DR4 orbits of 51 of 83 known or candidate 2+2 quadruples agree on average with the eclipse-timing phase (z 4.68 planned, about 4.1-4.4 realistic); sizes of all 83: 0.82 of predicted",
+  "abstract": "EXPLORATORY and non-binding: not part of the pre-registration (de487d9a); changes no registered verdict. We asked whether Gaia DR4 epoch astrometry of 83 known or candidate 2+2 quadruples shows their outer orbits at the phase predicted before DR4 from eclipse timing (light-travel-time effect): the same argument of periastron mod 180 deg. Plan, code and system list were frozen (read-only, sha256) by 20:32:06 UTC on 7 Dec 2026, before any fit of real DR4 positions with the templates. The planner had seen DR4 times, scan angles and errors, its own fit of one system's DR4 positions (2.007 mas; 1.81 predicted) and a sibling test of the same predictions against that orbit and DR4 accelerations of 11 of the 83 (most in aggregate); without these 12, mean phase agreement 0.348, z 4.16 (post hoc). The frozen run found an orbit in 51 systems (63 if right). Their mean phase agreement S is 0.336 (0 if unrelated, 0.50 if right): PHASE CONFIRMED, z 4.68 (p at the 1e-6 Monte Carlo floor). Post hoc, a skeptic found S near 0 with other systems' predictions, S 0.36 without Gaia astrometric weights and a swap null 1.13 times wider than analytic: a realistic z is about 4.1-4.4. At half, twice and 4/3 the period S is -0.00, 0.07, 0.21 (p 0.001: confirmed by the planned rule); a post hoc fact-check simulation of correct predictions gives 0.03, 0.11, 0.21 (3/4: 0.21; seen 0.12). Limits: orbits are 0.82 of predicted size (SIZE OVERPREDICTED); each half of the DR4 window alone is marginal (p 0.054, 0.080); 15-20 systems carry the evidence; a stricter eclipse mask gives z 3.5, still PHASE CONFIRMED by the planned rule. A post-run 3-D size follow-up read 3-D INCONSISTENT (14 of 18 pass), a wording its audit found rests on two compromised priors; per-system sizes are unconfirmed; one clean system is ~5 times below prediction. AI agents (Claude Code) did all the work; no person reviewed it. Of Gaia data (CC BY-NC 3.0 IGO) we ship only identifiers, one DR4 solution type and a DR4-solution flag.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4",
+    "epoch astrometry",
+    "light-travel-time effect",
+    "eclipse timing",
+    "2+2 quadruple stars",
+    "outer orbits",
+    "argument of periastron",
+    "exploratory analysis",
+    "frozen analysis plan"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The pre-registration (frozen plan). This test uses its frozen pre-DR4 outer-orbit constraints and posterior weights (in its manifest) and the prior draws behind them (wp_pma outputs written on 21 November 2026, before its 2 December cutoff, but not in its manifest) as the predictions. This record is not part of the pre-registration and changes none of its verdicts."
+    },
+    {
+      "target": "sci:sha256:a45851cd7644d23c421f7d77a2ad25339a36277c64c6546415e1046362127682",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The full-list binding result record (GO, with caveats). This test uses the DR4 epoch astrometry rows, registered errors, robust weights and eclipse flags of its registered per-target runs; its decision is not touched."
+    },
+    {
+      "target": "sci:sha256:f6db1885b74e2e4201f77f12799895778fbdef2dabed489b254f62136ce79883",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR2-DR3 proper-motion forward model that produced the frozen prior draws, their DR3 RUWE resampling weight and the DR2/DR3 proper-motion posterior weights used in the orbit templates (Section 3.2)."
+    },
+    {
+      "target": "sci:sha256:03b845c147325920b1e3735a2320b9233c1209ccc95ead7496256e6f80a6f88d",
+      "relations": [],
+      "reason": "Addendum 5 (registered secondary test H7). Its H7c verdict PRIORS_OVERPREDICT, its H7a verdict ORBIT_REJECTED for K24-TGV-119 and its exploratory finding that many targets have DR4 acceleration solutions are compared with this test's size result and its DR4 catalogue-solution subsets in Section 8. Nothing here changes an H7 verdict."
+    },
+    {
+      "target": "sci:sha256:a6fa2ef84ac69eab732e8e4372d13ccf98a99e78f58380d681f26eaccb331271",
+      "relations": [],
+      "reason": "Addendum 2. Its registered H8 test compares the astrometric and eclipse-timing arguments of periastron per system (omega consistency), and its TK1 test fits DR4 epoch astrometry of one binary pulsar with P, e and Tp fixed by pulsar timing; for CzeV1254 and Z25-J1435-7214 its detection outcomes differ from this test's (Section 8). Nothing here changes an H8 or TK1 outcome."
+    },
+    {
+      "target": "sci:sha256:0ea199b3813781c133258d9910905bb0d538133f6fef069f7281881cbc8eb0bf",
+      "relations": [],
+      "reason": "The eclipse-ephemeris catalogue record, which left out the outer-orbit table of the same eclipse-timing package as 'indicative only and overconfident'; the eclipse-timing outer-orbit posteriors behind this test's templates come from that grid fit, in an older data version of the package than the one the record documents (Sections 6 and 10)."
+    },
+    {
+      "target": "sci:sha256:1b14a0f42e943fc4aefc73df0767f05b622538a798bc81f4fc79cbf6ac5789ce",
+      "relations": [],
+      "reason": "Season-level timing record in which no outer orbit is constrained (0 of 38 fits); a different, coarser fit from the eclipse-timing posteriors tested here (Section 8)."
+    },
+    {
+      "target": "sci:sha256:84d690f96713a34a7682a80ce2cf28df1fa03bdad160e148981bab53ca3886d6",
+      "relations": [],
+      "reason": "Gaia DR3 record estimating that about half of 477 eclipsing binaries with astrometric outer orbits have outer orbits aligned with the eclipsing inner orbit before selection; compared with this test's descriptive excess of edge-on DR4 orbits (Sections 4.5 and 8)."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms, outside the CC BY 4.0 grant of this record, which ships only code, identifiers, the project's own computed values and two kinds of DR4 catalogue fact (one system's solution type and a per-system flag for a DR4 acceleration or long-period multiple-orbit solution)."
+    },
+    {
+      "target": "doi:10.1086/145604",
+      "relations": [],
+      "reason": "Irwin (1952), the light-travel-time effect in eclipsing binaries: the timing model whose argument of periastron is predicted here."
+    },
+    {
+      "target": "doi:10.1086/339560",
+      "relations": [],
+      "reason": "Ribas, Arenou & Guinan (2002): combined Hipparcos astrometry with eclipse timing for one eclipsing binary's third-body orbit; prior art for joint astrometric and light-travel-time orbits of single systems."
+    },
+    {
+      "target": "doi:10.1002/asna.200710828",
+      "relations": [],
+      "reason": "Zasche & Wolf (2007): combined the eclipse times and the astrometric orbits of three eclipsing systems (VW Cep, zeta Phe, HT Vir) in one solution each; prior art for single systems."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202245300",
+      "relations": [],
+      "reason": "Czavalinga et al. (2023): found Gaia DR3 orbital solutions of eclipsing binaries that are likely outer orbits, built light-travel-time models from TESS eclipse timing for 22 of them and compared the outer-orbit parameters with the Gaia solutions (period most reliable, other parameters to be used with caution); one of the closest prior comparisons of Gaia orbits with eclipse timing (see also Mitnyan et al. 2024), made after the Gaia release and system by system."
+    },
+    {
+      "target": "https://arxiv.org/abs/2402.01486",
+      "relations": [],
+      "reason": "Mitnyan et al. (2024): TESS eclipse-timing (LTTE) solutions of hierarchical triple candidates, checked against Gaia DR3 non-single-star orbital solutions for the systems that have both; prior art for post-release, system-by-system comparisons of eclipse timing with Gaia orbits."
+    },
+    {
+      "target": "https://arxiv.org/abs/2309.01639",
+      "relations": [],
+      "reason": "Czavalinga et al. (2023b): photodynamical outer orbits of four triply eclipsing triples compared with their Gaia DR3 non-single-star solutions; prior art for post-release, system-by-system comparisons."
+    },
+    {
+      "target": "https://arxiv.org/abs/2512.20087",
+      "relations": [],
+      "reason": "Xiao et al. (2025): joint fit of eclipse timing variations with Hipparcos and/or Gaia astrometry for two eclipsing binaries (V Pup, CY Ari); prior art for joint timing and Gaia-astrometry orbits of single systems."
+    },
+    {
+      "target": "https://arxiv.org/abs/2611.09551",
+      "relations": [],
+      "reason": "Akar & Baştürk (2026): joint ground-based astrometric, eclipse-timing and radial-velocity orbit of one hierarchical triple (V819 Her), with one outer-orbit geometry fitting all three; prior art for single systems."
+    },
+    {
+      "target": "https://arxiv.org/abs/2612.05617",
+      "relations": [],
+      "reason": "El-Badry (2026), Gaia BH27: astrometry from Gaia (with ground-based data) and light-travel time of a white-dwarf spin clock give orbit sizes that agree within a few percent; prior art for checking a Gaia-era astrometric orbit against light-travel time in one system."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243969",
+      "relations": [],
+      "reason": "Halbwachs et al. (2023): Gaia DR3 astrometric binary processing, Thiele-Innes conventions."
+    },
+    {
+      "target": "https://arxiv.org/abs/2612.04623",
+      "relations": [],
+      "reason": "Arenou et al. (2026): Gaia DR4 astrometric binary processing; DR4 orbit and acceleration solutions referred to in Sections 5.6 and 7."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/ac5458",
+      "relations": [],
+      "reason": "Kostov et al. (2022): TESS 2+2 quadruple candidates (K22 systems)."
+    },
+    {
+      "target": "doi:10.1093/mnras/stad2947",
+      "relations": [],
+      "reason": "Kostov et al. (2024, MNRAS 527, 3995; arXiv:2309.14200): TESS 2+2 quadruple candidates (K24 systems)."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/ae1b8a",
+      "relations": [],
+      "reason": "Kostov et al. (2025, AJ 171, 29; arXiv:2510.27470): TESS 2+2 quadruple candidates (K25 systems); two of them have Gaia astrometric outer-orbit solutions."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202346848",
+      "relations": [],
+      "reason": "Zasche et al. (2023): doubly eclipsing systems with published light-travel-time orbits (Z23 systems)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202554792",
+      "relations": [],
+      "reason": "Zasche et al. (2025): doubly eclipsing systems with published light-travel-time orbits (Z25 systems)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks for the Gaia data this record uses (Acknowledgements)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201833051",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR2 summary paper (Gaia Collaboration, Brown et al. 2018, A&A 616, A1), cited as ESA asks for the Gaia DR2 data behind the frozen prior weights (Acknowledgements)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023, A&A 674, A1), cited as ESA asks for the Gaia DR3 data behind the frozen templates (the prior weights and the DR3 G-band eclipse-timing anchors in the eclipse-timing fits) and the DR3 identifiers (Acknowledgements)."
+    },
+    {
+      "target": "https://www.cosmos.esa.int/web/gaia/dr4-papers",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ESA's Gaia DR4 papers page, which lists the DR4 summary paper that ESA asks to be cited for DR4 data (Acknowledgements)."
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig_ltte_phase.png",
+      "caption": "EXPLORATORY, non-binding. A: fitted minus predicted argument of periastron (mod 180 deg) for the 51 systems with a detected DR4 orbit in the planned run; blue, the 21 with a sharply measured phase (|m| > 0.8); dashed, the level expected with no phase relation. B: the mean phase agreement S of the same 51 systems in the planned run (0.336), as expected from simulations made before the freeze (0.496 if the predictions are right, -0.007 for real orbits with random phases), and in post hoc refits of the real data by the skeptic agent (templates without Gaia astrometric weights, w_dr3 undone approximately; swap null with other systems' templates, mean and sd over 20 rounds; periastron time shifted by a quarter period; periods scaled). Own computed values only."
+    }
+  ]
+}
