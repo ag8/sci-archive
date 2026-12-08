@@ -1,0 +1,204 @@
+{
+ "title": "Gamma archaeology at the onsets of 21 of 27 archival fast X-ray transients, and a magnetar-giant-flare population test frozen in advance that kills its own arm (addendum to tess-xrt200515-v1)",
+ "abstract": "This exploratory addendum to our published record on the fast X-ray transient (FXT) XRT 200515 (sci:sha256:6840d324...) reports the broader gamma-archaeology program XRT 200515 seeded. (1) A magnetar-giant-flare (MGF) population test, frozen in advance in project files (unsigned, no hash): an INTEGRAL SPI-ACS x Fermi-GBM delay-locked arrival-time annulus host test. Of two well-localised extragalactic giant flares, M82/GRB 231115A (Mereghetti et al. 2024) passes (host p<0.01) but NGC 253/GRB 200415A (Svinkin et al. 2021) fails (best p 0.0255), so the frozen criterion is not met and the arm is KILLED. Post-hoc rescues fail; only a true-lag oracle passes (0.0025/0.0095). The main cause is a spectral-template lag offset of -7.2 ms: 5.8 sigma vs the bootstrap alone (1.25 ms) but 2.6 sigma vs the test's own 2.8-ms sigma_lag; a check re-measured -8.3+/-0.95 ms (HOLDS). (2) An archival gamma passport: onsets from the public event files of 20 Chandra FXTs (Quirola-Vasquez et al. 2022/2023), 7 XMM FXTs (Eappachen et al. 2024) and the control, SPI-ACS searched at 21 of 27 (4 skipped, 2 failed) and GBM CTTE at 8, plus the control. Two of the 27 (XRT 191223, XRT 140811) are likely Galactic stellar flares per the literature, kept. No SPI-ACS excess at any onset (smallest look-elsewhere p 0.007); the only low GBM value is the parent's known, unconfirmed XRT 200515 hint (per-width p 0.0056, ~0.04 after 7 widths). For a hard spectrum and the median SPI-ACS calibration, 3-sigma E_iso limits for the two nearby candidate hosts XRT 071203 (6.9 Mpc) <1.3e45 and XRT 080331 (8.1 Mpc) <1.1e45 erg (0.1 s) exclude MGF spikes above ~1-2e45 erg if those hosts hold (known MGFs ~1.2e44-5.3e46 erg); XRT 110621 (z=0.0928) <2.4e48 erg. XRT 200515 lay in Swift-BAT's partially coded field (~61%), which saw nothing. Own-computed values only: no raw SPI-ACS (ESA) data, z0MGS (VizieR) or FXT catalogues redistributed; no Gaia. AI-only; independently checked only on the KILL arm, not peer-reviewed.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.HE"
+  }
+ ],
+ "keywords": [
+  "fast X-ray transients",
+  "magnetar giant flares",
+  "INTEGRAL SPI-ACS",
+  "Fermi GBM",
+  "gamma-ray upper limits",
+  "arrival-time triangulation",
+  "Chandra",
+  "XMM-Newton",
+  "frozen-rule test",
+  "non-detection"
+ ],
+ "display": [
+  {
+   "path": "files/figs/fig1_gokill.png",
+   "caption": "EXPLORATORY; own-computed. The GO/KILL test (frozen in advance in project files) of the magnetar-giant-flare population arm: SFR-weighted host p for the two extragalactic MGF controls, GBM-only versus multiplied by the SPI-ACS delay annulus, with the p=0.01 criterion. M82/GRB 231115A passes (all annulus p<0.01); NGC 253/GRB 200415A fails (the frozen rule and the post-hoc rescues stay above 0.01; only the oracle, true-lag variant falls below 0.01, to 0.0025 header and 0.0095 HEALPix), because its measured SPI-ACS x GBM lag misses the host by -7.2 ms (5.8 sigma vs the bootstrap error alone, 2.6 sigma vs the test's 2.8-ms sigma_lag; a spectral-template effect). Verdict: KILL the population arm."
+  },
+  {
+   "path": "files/figs/fig2_fxt_null.png",
+   "caption": "EXPLORATORY; own-computed. Best INTEGRAL SPI-ACS look-elsewhere p at the event-file onset of the 21 of 27 FXTs with a searchable onset window (22 with the XRT 200515 control; -log10 p; larger = more significant). No onset is significant: the smallest p is 0.007 (XRT 110103), unremarkable after about 22x6x2 trials. 3-sigma fluence limits are typically 1.0-1.4e-7 erg/cm2 in 0.1 s. No SPI-ACS excess at any FXT onset."
+  },
+  {
+   "path": "files/figs/fig3_eiso.png",
+   "caption": "EXPLORATORY; own-computed. 3-sigma isotropic-equivalent gamma-ray energy upper limits at FXT onsets (0.1 s and 2 s boxcars), for a hard spectrum and the median SPI-ACS calibration (scaling x0.69-1.68), versus the luminosity distance of the candidate host; the shaded band is the E_iso range of known giant flares in Trigg et al. (2026) Table 2 (1.2e44-5.3e46 erg; treating these as initial-spike energies is our own reasoning). For the two nearby candidate hosts, XRT 071203 (6.9 Mpc) and XRT 080331 (8.1 Mpc), the 0.1-s limit cuts into that band: MGF spikes above ~1-2e45 erg are excluded at the onset IF those (offset, candidate) host associations hold. CDF-S XT2 (XRT 150322) is shown at its revised JWST redshift z=3.4598 (Quirola-Vasquez et al. 2025), far above the band."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:6840d3245a722c9010dddd4445ea9288a5e4c1c72c7804e0230cbcc9d0d617db",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Parent record (tess-xrt200515-v1): the XRT 200515 time-system result and its single SPI-ACS onset limit. XRT 200515 is the control that seeded the gamma-archaeology program reported here, which reuses the parent's SPI-ACS search method and calibration; this addendum changes nothing in the parent."
+  },
+  {
+   "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The hub licence notice summarising provider terms for the third-party data used: ESA archives (incl. XMM-Newton), HEASARC (Fermi GBM, Swift-BAT) and VizieR (z0MGS, used not redistributed); the SPI-ACS/MMODA licence is not stated there. Only own-computed values are shipped."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202243047",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Quirola-Vasquez et al. 2022 (A&A 663, A168; arXiv:2201.07773): the Chandra fast-X-ray-transient sample (FXTs 3-14) and the nearby candidate hosts of XRT 071203 and XRT 080331, whose onsets are searched and limited here."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202345912",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Quirola-Vasquez et al. 2023 (arXiv:2304.13795): the Chandra fast-X-ray-transient sample (FXTs 15-22, including CDF-S XT2 / XRT 150322) and the light-curve-fit T0 values compared with the event-file onsets here."
+  },
+  {
+   "target": "https://arxiv.org/abs/2312.10786",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Eappachen et al. 2024 (arXiv:2312.10786): the 7 XMM-Newton fast X-ray transients (one, XRT 140811, identified there as likely a Galactic K-star flare) and the candidate-host redshifts of five, whose onsets are searched and limited here."
+  },
+  {
+   "target": "doi:10.1093/mnras/stae2808",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Dillmann et al. 2025 (MNRAS 537, 931; arXiv:2412.01150): discovery of XRT 200515, the control FXT; its onset is re-derived and used as the SPI-ACS / GBM / BAT control for the passport."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202037850",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Neronov et al. 2021 (A&A 651, A97): the MMODA / online-data-analysis system through which the INTEGRAL SPI-ACS rates were obtained; only own-computed S/N, p-values and limits are shipped."
+  },
+  {
+   "target": "https://www.astro.unige.ch/mmoda/",
+   "relations": [
+    "uses"
+   ],
+   "reason": "MMODA service (University of Geneva): the INTEGRAL SPI-ACS 50-ms rates at the FXT onsets and the MGF controls."
+  },
+  {
+   "target": "doi:10.1088/0004-637X/702/1/791",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Meegan et al. 2009: the Fermi GBM instrument, source of the CTTE data searched at the onsets (HEASARC, public)."
+  },
+  {
+   "target": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/daily",
+   "relations": [
+    "uses"
+   ],
+   "reason": "HEASARC: Fermi GBM CTTE and position-history files used for the GBM onset searches and detector selection."
+  },
+  {
+   "target": "https://cxc.cfa.harvard.edu/cdaftp/byobsid/",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Chandra Data Archive: the level-2 event and orbit files of the Chandra FXT observations, from which the onset times were re-derived."
+  },
+  {
+   "target": "https://nxsa.esac.esa.int/nxsa-web/",
+   "relations": [
+    "uses"
+   ],
+   "reason": "XMM-Newton Science Archive (nxsa): the PPS PIEVLI event lists of the XMM FXT observations, from which the onset times were re-derived."
+  },
+  {
+   "target": "doi:10.3847/1538-4365/ab3925",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Leroy et al. 2019 (z0MGS; VizieR J/ApJS/244/24): the SFR-weighted local-galaxy sample for the host statistic; used, not redistributed (only own-computed host p-values and galaxy names appear here)."
+  },
+  {
+   "target": "doi:10.1093/mnras/stag1592",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Perera, Zackay & Venumadhav 2026: the untriggered Fermi-GBM catalogue whose spike positions would seed the (killed) population scan; used, not redistributed."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202558217",
+   "reason": "Trigg et al. 2026 (A&A 710, A139; arXiv:2510.23367): the isotropic-equivalent energies of known giant flares (~1.2e44-5.3e46 erg), the band the two nearby-host E_iso limits test."
+  },
+  {
+   "target": "https://arxiv.org/abs/2312.14645",
+   "reason": "Mereghetti et al. 2024: the M82 giant flare (GRB 231115A), one of the two extragalactic MGF controls; context for the population test."
+  },
+  {
+   "target": "https://arxiv.org/abs/2401.01415",
+   "reason": "Quirola-Vasquez et al. 2024 (arXiv:2401.01415): a binary-neutron-star-merger millisecond-magnetar (spin-down) model for nine Chandra FXTs, with a possible short-GRB association; context for searching for gamma-rays at FXT onsets, distinct from the magnetar-giant-flare reading, which is this project's own test hypothesis (for XRT 200515, Dillmann et al. 2025)."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202451825",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Quirola-Vasquez et al. 2025 (A&A 695, A279; arXiv:2410.10015): the JWST NIRSpec redshift z=3.4598 of CDF-S XT2 (XRT 150322), used for its E_iso limit and superseding z=0.738 (Xue et al. 2019 / Quirola-Vasquez et al. 2023)."
+  },
+  {
+   "target": "doi:10.1038/s41586-020-03076-9",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Svinkin et al. 2021 (Nature 589, 211; arXiv:2101.05104): the IPN localisation of GRB 200415A to NGC 253, the host used as the second GO/KILL control, and the band-matched instrument pairing that avoids the GBM x SPI-ACS mismatch diagnosed here."
+  },
+  {
+   "target": "doi:10.3847/1538-4357/ac4fc6",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Lin et al. 2022 (ApJ 927, 211; arXiv:2201.06754): discovery of three candidate magnetar-powered Chandra FXTs (XRT 170901, 030511, 110919) whose onsets are searched here."
+  },
+  {
+   "target": "https://arxiv.org/abs/2606.27048",
+   "reason": "van Hoof et al. 2026 (arXiv:2606.27048): re-identifies XRT 191223, a member of the searched FXT sample, as a Galactic M-star flare, and notes that for XRT 140507 and XRT 151121 a Galactic stellar-flare origin could not be ruled out in the literature."
+  },
+  {
+   "target": "doi:10.1088/0067-0049/207/2/39",
+   "reason": "Hurley et al. 2013 (ApJS 207, 39): the Interplanetary Network triangulation method (arrival-time annuli), prior art for the section-1 method."
+  },
+  {
+   "target": "doi:10.3847/2041-8213/abd8c8",
+   "reason": "Burns et al. 2021 (ApJL 907, L28; arXiv:2101.05144): the local sample of extragalactic magnetar giant flares identified by association with nearby star-forming galaxies, prior art for the SFR-weighted host statistic."
+  },
+  {
+   "target": "https://arxiv.org/abs/2411.03235",
+   "reason": "Pacholski et al. 2024 (arXiv:2411.03235): an INTEGRAL search for magnetar giant flares in nearby high-SFR galaxies, prior art for the section-1 method."
+  },
+  {
+   "target": "https://arxiv.org/abs/2506.05920",
+   "reason": "Zhang et al. 2025 (arXiv:2506.05920): a multi-instrument search for gamma-ray counterparts of EP/WXT X-ray transients, prior art for gamma-ray searches at FXT onsets."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202662045",
+   "reason": "Ravasio et al. 2026 (A&A; arXiv:2610.28734): a systematic search (GBM, LAT, Konus-Wind) for the missing gamma-ray counterparts of Einstein Probe FXTs, prior art."
+  },
+  {
+   "target": "doi:10.5281/zenodo.20430377",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Perera, Zackay & Venumadhav 2026 untriggered-GBM catalogue dataset (Zenodo 10.5281/zenodo.20430377): the untriggered-spike positions for the (killed) population scan; used, not redistributed (licence not read)."
+  }
+ ]
+}
