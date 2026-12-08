@@ -1,0 +1,151 @@
+{
+ "title": "Hipparcos addendum: V994 Her's eclipse shift is 0.55-0.78 of the first-harmonic model (0.55 ± 0.14 at the preset 2016 separation, 0.72-0.78 at 1991's); 2+2 thresholds 36-86 mas per unit flux deficit",
+ "abstract": "Addendum to sci:sha256:8cd664fe37baa2e9e18507b8cce18007344b62e6b16e07a90c2db7f7b379af5b (Hipparcos clock-indexed astrometry). It adds two side results of the project's first, targeted Hipparcos analysis (21 November 2026) and of its independent verifier. (a) V994 Her has a companion 1.1 arcsec away, and both its eclipsing pairs are in the bright star. Its eclipses shift the Hip2 along-scan residuals as the first-harmonic part of Hipparcos's double-star signal model predicts, at 0.55-0.78 of the predicted amplitude (expectation 1), with moderate direction selectivity: 0.55 +- 0.14 at the 2016 Gaia DR3 separation fixed beforehand (verifier, formal z 4.0; first analysis 0.61 +- 0.14), and 0.72-0.78 at the 1991 Hipparcos separation, which the later scans slightly prefer (delta chi-square 1.4-1.9). A linear photocentre model fails. With a phase template (0.53 +- 0.15) the calibrated null gives p = 0.0033, its floor, or about 0.04 after the 11 systems searched. In the population run of 8cd664fe its grid test gives 0.67 +- 0.27 (amplitude from the run's files; random-clock p = 0.0083) and its blind test p = 0.071; neither is significant after 1459 tests. (b) For 11 doubly eclipsing (2+2) systems with Hipparcos data, the smallest eclipse-indexed shift detectable at 3 sigma is 36-86 mas per unit flux deficit in the four systems the verifier rechecked, 3 to 16 times the expected signal in three of them. For one other system (TGV-69) the forecast offset, at the DR4 epoch, exceeds its threshold; its null cannot be read as a small offset and was not examined further. These are detection thresholds, not upper limits on the offset Delta between the two pairs. Nothing was pre-registered, and the planned Algol calibration was underpowered. AI agents (Claude Code) did all the work, and no person reviewed it. Only identifiers and project-computed values are shipped; Hipparcos and Gaia data stay under ESA's terms.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.IM"
+  }
+ ],
+ "keywords": [
+  "Hipparcos",
+  "intermediate astrometric data",
+  "eclipsing binaries",
+  "V994 Her",
+  "doubly eclipsing quadruples",
+  "2+2 systems",
+  "double-star signal model",
+  "photocentre shifts",
+  "detection threshold"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:8cd664fe37baa2e9e18507b8cce18007344b62e6b16e07a90c2db7f7b379af5b",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The parent record (Hipparcos clock-indexed astrometry of 1200 stars) that this addendum extends; nothing in it changes. Its per-star table gives V994 Her's grid and blind p values (0.0083, 0.071); the amplitude 0.67 +- 0.27 comes from the project's per-star file of the same run. Its population amplitudes are quoted for comparison."
+  },
+  {
+   "target": "sci:sha256:f8b33dc5734bcfa51294c3a2184957561c7f68f844818a679e33b17ad15c05f0",
+   "reason": "Reports the third result of the same Hipparcos lane, TGV-22's clock-B shift, which this addendum does not repeat (Section 4.2)."
+  },
+  {
+   "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+   "reason": "The project's Gaia DR4 pre-registration: it measures the two-clock offset Delta that result (b) shows Hipparcos cannot measure, and lists V994 Her as the diagnostic control LIT-V994Her (Section 8); its Section 10 is the basis of the model disclosure for the lane, the verifier and the population analysis (Section 11)."
+  },
+  {
+   "target": "sci:sha256:a45851cd7644d23c421f7d77a2ad25339a36277c64c6546415e1046362127682",
+   "reason": "The project's Gaia DR4 full-list result, named to separate it from this Hipparcos-only record, which makes no DR4 claim."
+  },
+  {
+   "target": "sci:sha256:a6fa2ef84ac69eab732e8e4372d13ccf98a99e78f58380d681f26eaccb331271",
+   "reason": "Addendum 2 to the DR4 result, which reports the Gaia amplitude estimate c_H9 = 0.802 (not calibrated under the plan's rule); named because the Hipparcos amplitudes here are not comparable with it (Section 8)."
+  },
+  {
+   "target": "sci:sha256:0ea199b3813781c133258d9910905bb0d538133f6fef069f7281881cbc8eb0bf",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The project's TGV eclipse ephemerides (wp_ephem2), which the lane's two-clock fits propagated back to the Hipparcos epochs, outside their validated 2015.0-2019.5 range (Sections 2 and 6)."
+  },
+  {
+   "target": "sci:sha256:11a3861233cb153634db7bb62737e9283228017be2454ef9b0f4d395d81f85df",
+   "reason": "The project's pre-DR4 nulls and limits; its Part D finds that TESS centroids cannot measure two-clock separations of the predicted size, a related negative result for another instrument (Section 8)."
+  },
+  {
+   "target": "sci:sha256:562b26cb5d9d98cbabaffbc886d44649b61de98b1f6431184c9d296fc7e784ab",
+   "reason": "Registered eclipse-clock test in Hipparcos epoch astrometry, which found GM Dra too imprecise to test (related record, Section 7)."
+  },
+  {
+   "target": "sci:sha256:699bbb2270be50ca7903e2e3348fc223c2e147bce424bb3de84b2ac2262a0755",
+   "reason": "Correction 1 to the project's pre-registration; its overlap list is the source of the Zasche & Uhlar 2016 reference and names the related SCI records of Section 7."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/201628153",
+   "reason": "Zasche & Uhlar 2016 (arXiv:1604.01204): eclipse-timing prediction that pairs A and B of V994 Her are about 17 mas apart (prior art, Sections 4.2, 6 and 7)."
+  },
+  {
+   "target": "doi:10.1088/0004-637X/752/1/20",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Baron et al. 2012 (arXiv:1205.0754): the orbit of Algol C used in the lane's planned Algol calibration (Sections 3 and 5)."
+  },
+  {
+   "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The hub licence notice: Hipparcos and Gaia data stay under ESA's CC BY-NC 3.0 IGO terms, outside this record's CC BY 4.0 grant. This record ships only identifiers and values computed by the project."
+  },
+  {
+   "target": "doi:10.1051/0004-6361:20078357",
+   "relations": [
+    "uses"
+   ],
+   "reason": "van Leeuwen 2007: the Hip2 reduction whose intermediate astrometric data are fitted."
+  },
+  {
+   "target": "doi:10.1093/mnras/stad328",
+   "reason": "Zasche et al. 2023 (arXiv:2301.13521): V994 Her as a (2+2)+2 sextuple with both inner pairs in the bright star and an eclipsing companion binary; prior art for the component assignment and the reason for Limitation 4."
+  },
+  {
+   "target": "doi:10.1093/mnras/stad2015",
+   "reason": "Pribulla et al. 2023 (arXiv:2307.01521): BU CMi's outer period of about 121 days, the reason a fixed-offset fit recovers only part of its Delta over the Hipparcos mission (Limitation 5)."
+  },
+  {
+   "target": "doi:10.1051/aas:1999277",
+   "reason": "Quist & Lindegren 1999: Hipparcos double-star modelling with time-variable photometry (prior art, Section 7)."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/201629272",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Gaia mission paper, cited as ESA asks for the Gaia DR3 companion values used in the V994 Her model."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202243940",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Gaia DR3 summary paper, cited as ESA asks for the same Gaia DR3 values."
+  },
+  {
+   "target": "doi:10.3847/1538-4365/ac5458",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Kostov et al. 2022: TESS 2+2 catalogue, source of TGV identifiers and ephemeris starting values (no rows shipped)."
+  },
+  {
+   "target": "doi:10.1093/mnras/stad2947",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Kostov et al. 2024: TESS 2+2 catalogue, source of TGV identifiers and ephemeris starting values (no rows shipped)."
+  },
+  {
+   "target": "doi:10.3847/1538-3881/ae1b8a",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Kostov et al. 2025: TESS 2+2 catalogue, source of TGV identifiers and ephemeris starting values (no rows shipped)."
+  }
+ ],
+ "display": [
+  {
+   "path": "files/fig_v994her_scans.png",
+   "caption": "V994 Her: chi-square improvement of the first-harmonic Hipparcos grid-response fit (a) against trial position angle of the companion at 1090 mas (the Gaia DR3 separation), showing only angles where the bright star dims (positive amplitude), and (b) against trial separation at PA 359 deg (the Gaia DR3 PA); open circles: negative amplitude. Blue: the project's first analysis (measured flux deficit). Orange: its independent verifier (panel a: phase-template regressor; panel b: measured flux deficit). Dashed lines: the Gaia DR3 (2016) and Hipparcos (1991.25) separations. The true position angle is 359-1 deg."
+  }
+ ]
+}
