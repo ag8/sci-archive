@@ -1,0 +1,228 @@
+{
+ "title": "EXPLORATORY Gaia DR4 X2, X4, X7: 4 of 25 pass the frozen two-clock rule; post hoc 1 robust (ASASSN-V J113426.06-632004.8, raw 37.5 mas), 3 fragile; unconfirmed outside Gaia; X2, X7 limits uncalibrated",
+ "abstract": "Exploratory results of three runners of a search for eclipse-indexed light-centre shifts in Gaia DR4 epoch astrometry. Listed before DR4 as exploratory, not as tests, they ran on 7 December 2026, after the plan's first-version deadline, with code frozen before DR4. X4 ran the frozen two-clock fit on 25 systems (23 fitted); 4 pass the frozen detection rule: ASASSN-V J113426.06-632004.8 (S/N 22.71, 37.5 mas), TIC 384707815 (8.69), V674 Pup (6.78) and the 2+2 candidate EPIC 212302722 (6.58). The project's post hoc deep dive reproduced all four and found one robust: J113426's offset survives every split tried and its per-clock shifts point in opposite directions, as two light centres in two places would, though it passes the rule only via the orbit mode's wobble check. Three are fragile: TIC 384707815's offset changes with time, V674 Pup's vanishes when each clock is fitted separately, and EPIC 212302722's mission halves, fitted alone post hoc (formal S/N 5.9, 2.6), disagree in angle, with about 69% of its clock-A in-eclipse information on CCDs that Gaia's solution rejected (a fit without them keeps the signal). Three of the four are published 2+2 candidates, none resolved. Nothing is claimed beyond Gaia until resolved imaging; a post hoc prediction: a speckle companion of J113426 at about 37 mas (raw). Sizes are raw; boundness is not shown. X2 fitted the hosts of TOI-319.01 and TOI-2203.01: S/N 0.31 and 1.44, 95% limits 55.05 and 84.66 mas; TOI-2203.01's noise-level shift matches J113426's X4 vector to 0.37 mas, by chance (post hoc check). X2's S/N is not the host-discrimination S/N of an earlier unregistered estimate; no host call is made. X7 fitted three 'strictly dark' watch-list binaries: S/N 0.41-0.60, 95% limits 2.92-3.48 mas. X2 and X7 errors are formal x 1.2 without scramble calibration; limits are optimistic. AI agents (Claude Code) did the analysis and wrote this record. Gaia data are under CC BY-NC 3.0 IGO; only identifiers and computed values are shipped.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.IM"
+  }
+ ],
+ "keywords": [
+  "Gaia DR4",
+  "epoch astrometry",
+  "eclipse-indexed astrometry",
+  "eclipsing binaries",
+  "2+2 quadruple stars",
+  "ASASSN-V J113426.06-632004.8",
+  "EPIC 212302722",
+  "transit host identification",
+  "dark companions",
+  "speckle imaging prediction",
+  "upper limits",
+  "exploratory analysis"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The project's Gaia DR4 pre-registration. Its Sec. 8.10 lists X1-X7 as exploratory, non-confirmatory items before DR4; its frozen manifest holds the runner code and the two-clock detection rule used here; its plan text gives the reporting deadlines and the AGIS, drift and R1 rules cited as plan l.N; its Sec. 10 states the models that built the code and the human approval of deviation R-1."
+  },
+  {
+   "target": "sci:sha256:a6fa2ef84ac69eab732e8e4372d13ccf98a99e78f58380d681f26eaccb331271",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Addendum 2 of the full-list result: describes the stage-09 copy run (fetch, R-1 split, second pass) and its folder deviation, records the owner's instruction of 7 December to proceed, and says that the X2, X3, X4 and X7 results are not reported there; this record reports them. Also the source of the H9 statement that the amplitude scale is not calibrated."
+  },
+  {
+   "target": "sci:sha256:72c16f98c677d1011fac4f7ecc3750c063d50c1d02f98c0aa3b7d43224c49afa",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The new 2+2 candidates EPIC 212302722 and Gaia DR3 4597062243198259968, the vetting and pixel-level clock verdicts of the catalogue systems fitted by X4 (TIC 384707815 not tested). It reports nothing from X4; this record gives the X4 outputs for its systems and notes that five, not six, of its VIM and EB x NSS systems have a fit."
+  },
+  {
+   "target": "sci:sha256:22930c6b405a9af14420414ded86d10e6372e7af54b8a7921fb5f80a7ad9b734",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Methods notes: the darkness-test physics (D = l rho), the three 'strictly dark' watch-list systems of X7, whose outcome it says will be reported separately, and its statement that the registered screen expects the watch target to be luminous; also its statement that X3 had 0 sources to search."
+  },
+  {
+   "target": "sci:sha256:11a3861233cb153634db7bb62737e9283228017be2454ef9b0f4d395d81f85df",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Pre-DR4 nulls and limits, Part F: the estimate that TOI-319 stays at S/N >= 10, a host-discrimination S/N. This record finds that X2's S/N (shift against zero) is a different quantity, that the estimate was not registered, and that at X2's delivered precision even the full companion offset gives S/N about 5; no host call is made. Also the source of the VizieR and NASA Exoplanet Archive acknowledgements."
+  },
+  {
+   "target": "sci:sha256:fe177d1c90108b4d8a7660284973a0c9a76fcf708582711dcd419d8e8d669722",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Kepler centroid two-clock record: the Kepler-pixel separation of KIC 3832716, the K2 centroid errors for EPIC 212302722, the stage-09 H5a and X5 statuses, and its caveat that X5's NOT_RUN reflects missing DR4 rows (a second DR4 source within 1 arcsec of KIC 3832716); also the source of the Kepler/MAST acknowledgement."
+  },
+  {
+   "target": "sci:sha256:63d506861c806860868d35ad342e54c5a67ec5a6a066116502734b6365672ed2",
+   "reason": "The first-version record, which listed X1-X7 as not yet run at its time of writing, and whose controls table lists V994 Her (LIT-V994Her) as a binding-run control."
+  },
+  {
+   "target": "sci:sha256:d4603e7861a399311a18f43d69e510e76e8a1f083ca992420cd5f00b90e23201",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The project's twoclock package record: the frozen package that X4 ran (fit, calibration, detection rule and flags)."
+  },
+  {
+   "target": "sci:sha256:38583d5b9328e10712a06e689dc2e7b56b3e7d4c8e2b89898434d30a04385e0d",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The LSF blend-response model: its stated validity up to about 150 mas and the falling response for faint companions, used to read the KIC 3832716 limit and the TOI-319.01 comparison."
+  },
+  {
+   "target": "sci:sha256:c298c631d7185d19abb90437592ed3d0f45c9e33a0b2bbb1a8598e2c6c1fa5c2",
+   "reason": "The project's ZTF two-clock census: 8 of the 25 X4 systems are in it (6 ZTF non-detections, 2 not analysed), none of the X4 detections, so there is no conflict; it points to the stage-09 results for X5, which was not run."
+  },
+  {
+   "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms, outside the CC BY 4.0 grant of this record. This record ships identifiers and values computed by the project's frozen code, and no Gaia archive column or per-epoch value."
+  },
+  {
+   "target": "sci:sha256:65a6d1bac1fc2fd74bf4243ae2506ffffcfd231468e454b8690019b7d39b8774",
+   "reason": "The project's ASAS-SN time-stamp note, whose acknowledgement section quotes the citations that ASAS-SN asks for."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/201629272",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016), cited as ESA asks for the Gaia data used."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202243940",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023), cited as ESA asks for the DR3 identifiers and timing anchors used."
+  },
+  {
+   "target": "https://www.cosmos.esa.int/web/gaia/dr4-papers",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ESA's Gaia DR4 papers page, which lists the DR4 summary paper that ESA asks to be cited for DR4 data; the page gives the paper no DOI or arXiv id."
+  },
+  {
+   "target": "doi:10.1117/1.JATIS.1.1.014003",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The TESS mission (Ricker et al. 2015), whose light curves entered the project's pre-DR4 ephemerides."
+  },
+  {
+   "target": "doi:10.1088/0004-637X/788/1/48",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ASAS-SN (Shappee et al. 2014), cited as ASAS-SN asks; its light curves entered the project's ephemerides."
+  },
+  {
+   "target": "doi:10.1088/1538-3873/aa80d9",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ASAS-SN light curves (Kochanek et al. 2017), cited as ASAS-SN asks."
+  },
+  {
+   "target": "doi:10.1088/1538-3873/aaecbe",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Zwicky Transient Facility (Bellm et al. 2019), whose public light curves entered the project's ephemerides."
+  },
+  {
+   "target": "doi:10.26093/cds/vizier.51620192",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Ziegler et al. (2021), SOAR TESS survey II, VizieR catalogue J/AJ/162/192: the separation and position angle of TOI-319.01's companion, read by the project's transit-clock lane and quoted in prose."
+  },
+  {
+   "target": "doi:10.26093/cds/vizier",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The VizieR catalogue service, through which the project's lane read the high-resolution imaging table."
+  },
+  {
+   "target": "doi:10.3847/PSJ/ade3c2",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Christiansen et al. (2025, PSJ), the paper the NASA Exoplanet Archive asks users to cite; the TOI table behind the X2 ephemerides came from the archive and ExoFOP."
+  },
+  {
+   "target": "doi:10.26134/ExoFOP5",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ExoFOP, whose TOI table supplied the periods and epochs of TOI-319.01 and TOI-2203.01 used in the project's X2 ephemerides."
+  },
+  {
+   "target": "doi:10.1086/323920",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Washington Double Star Catalog (Mason et al. 2001): the project's context reader searched a copy of it and found no entry for the four X4 detections; the 'WDS'-style labels of two of them (TIC 384707815, V674 Pup) in the project's target table are Multiple Star Catalog codes, not WDS designations."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202243723",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Zasche, Henzl and Mašek (2022, A&A 664, A96; arXiv:2205.03934), 'Multiply eclipsing candidates from the TESS satellite': it lists three of the four X4 detections (ASASSN-V J113426.06-632004.8, TIC 384707815, V674 Pup) as 2+2 candidates, as the project's post hoc context reader found (Section 4.2)."
+  },
+  {
+   "target": "doi:10.3847/1538-4365/aaa1a5",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Tokovinin (2018, ApJS 235, 6; arXiv:1712.04750), The Updated Multiple Star Catalog, read by the project's context reader (VizieR J/ApJS/235/6): the 'WDS'-style labels of TIC 384707815 and V674 Pup are its system codes; it links J113426's two pairs only as an unresolved astrometric binary; its estimated masses enter the context reader's period estimate in words only (Section 4.2)."
+  },
+  {
+   "target": "doi:10.3847/1538-3881/abd806",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Bailer-Jones et al. (2021, AJ 161, 147; arXiv:2012.05220): the newer Gaia-based distance that the project's context reader used for its au and outer-period estimate for J113426 (Section 4.2); the distance value itself is not quoted."
+  },
+  {
+   "target": "https://astro.physics.muni.cz/download/documents/mgr/dprichterkova.pdf",
+   "relations": [
+    "uses"
+   ],
+   "reason": "A. Richterková (2025), 'Study of multiple stellar systems', Mgr. (master's) thesis, Masaryk University (not peer reviewed): its eclipse-timing evidence and preliminary light-travel-time fits for V674 Pup, read by the project's context reader (Section 4.2); no value from it is quoted. Its Masaryk University record handle, https://is.muni.cz/th/npg5a/, is attested only through a citation in J. Kolář's 2025 PhD thesis at Masaryk University and was not opened."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202245330",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Mowlavi et al. (2023, A&A 674, A16; arXiv:2211.00929), the Gaia DR3 eclipsing-binary catalogue and its two-Gaussian model: the clock of the X7 system DR3 4476037933179174144, which has no TESS light curve, and the source of the DR3 periods of clock A of the six VIM and EB x NSS systems."
+  }
+ ]
+}
