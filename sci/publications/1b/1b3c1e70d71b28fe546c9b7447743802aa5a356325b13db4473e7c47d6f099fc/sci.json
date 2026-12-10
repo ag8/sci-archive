@@ -1,0 +1,238 @@
+{
+ "title": "Addendum 2 to post hoc checks of the binding Gaia DR4 two-clock detections: scan-flag count matched only by bright-star planted signals with kappa errors (soft); two known-pair checks not testable",
+ "abstract": "Binding v1.6 result: GO (deviation R-1, with caveats), 11 CLAIM, 9 TENTATIVE (a45851cd). A post hoc, non-binding route check with one consistent kappa zero level (hub record 30f34aaf) finds that K26-J2333+6150's clock-B signal depends on the level mismatch of its model-kappa rows outside eclipse: moving those rows alone onto the photometric zero level lowers its clock-B significance from 5.39 to 0.95. A later check finds this drop needs the 16 transits where both eclipses overlap: without them the one-level clock-B value stays at 5.45. The system's calibrated S/N falls from 5.08 to 4.11 (4.11-4.15 under every treatment, 3.50 with the registered calibration held fixed), so the project no longer regards it as a supported detection. The other 10 CLAIMs stand, each keeping S/N above 5 under the main one-level correction. Registered counts unchanged; nothing here re-categorises any system. Three exploratory, post hoc, non-binding checks: (A) 13 of the other 19 detections fail the scan-angle sector test (no-signal fits: about 1 in 3). By a frozen rule, 1,423 existing fits (1,172 with plants) give LOOK-ALIKE ONLY WITH KAPPA ERRORS, soft (bright route differs): P(13+ flags) is 0.0087 (90% band to 0.33) for idealised target-like plants, 0.020 (to 0.40, logistic), and 0.69 (0.28-0.96) adding the extra flag rate of bright-star plants with kappa errors. Which the targets resemble is unknown; the skeptic sees mainly a fit-scatter gap (unaudited). Per system: 14 TYPICAL (15.35 expected by chance; no doubt cleared), 5 IN BETWEEN, 0 RARE; the skeptic sees K24-TGV-115's doubt sharpened. (B) A known-pairs test of the image-stretch law is NOT TESTABLE for K22-TGV-35 and K25-TGV-231 (R1 added no adequate pair: 1 and 0 in all, 8 needed), as known before its freeze: its 12 INT4 \"candidate\" stars have only non-resolution rows. (C) Published known pairs are too few: NOT TESTABLE, no plan built. AI agents (Claude Code) did all the work; no person reviewed it.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.IM"
+  }
+ ],
+ "keywords": [
+  "Gaia DR4",
+  "epoch astrometry",
+  "eclipsing binaries",
+  "2+2 quadruple stars",
+  "photocentre",
+  "null test",
+  "planted signals",
+  "injection and recovery",
+  "scan angle",
+  "image stretch",
+  "double stars",
+  "exploratory analysis",
+  "frozen analysis plan"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:30f34aafd8fc3e61886c096c953c0bb49b28e9f9c6f4f64f3b37c25b1e459546",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The parent record (post hoc checks of the 20 binding detections of the pre-registered Gaia DR4 two-clock test); this record is its Addendum 2. It uses the parent's kappa zero-level finding for K26-J2333+6150 (the standard sentence), its scorecard, whose 'scan-angle sectors' vote is unchanged, and its short-stretch check (Section 3.6), whose E5 reading (NOT TESTABLE, 1 and 0 adequate calibrators) this record's Parts B and C leave standing. The parent does not repeat the short-pair check's 11 / 1 / 1 INT4 candidate count corrected here and is not re-versioned."
+  },
+  {
+   "target": "sci:sha256:89d90039932390ee5e7318398af8efd7ec80f9efd8f87e62dc0995531c5b8ec6",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Addendum 1 to the parent: the source of the overlap clause of the standard K26-J2333+6150 sentence (the one-level drop of its clock-B significance needs the 16 transits in which both eclipses overlap; without them it stays at 5.45), and the proposal of the overlap closure-and-split test (Addendum 1, Section 8; named as next in this record's Section 11). It does not repeat the corrected INT4 count and is not re-versioned."
+  },
+  {
+   "target": "sci:sha256:a45851cd7644d23c421f7d77a2ad25339a36277c64c6546415e1046362127682",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The full-list binding v1.6 result record, quoted in the status box with the standard K26-J2333+6150 sentence. Its registered result and counts are unchanged; this record re-categorises no system and changes no vote."
+  },
+  {
+   "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The pre-registration (plan v1.6) of the two-clock test: the method, the categories CLAIM and TENTATIVE and the claim threshold of 5.0 that the terms here refer to. None of the three checks reported here is part of it."
+  },
+  {
+   "target": "sci:sha256:dd62d48d6745fad41a66eef391a45f6508c456e962a5ffec18745946ce262454",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The hub's record of exploratory follow-ups of late addendum L5. Part A re-reads the planted-signal fits that record reports: the injection re-forecast of its Section 3.3 (342 fits in the 114 L5 non-detection hosts), the two-place plants whose shift follows the measured light (with zero-shift copies) of the one-location test of its Section 3.5 and of the bright milliarcsecond grid of its Section 3.9. That record reported their detection outcomes (and, for the detected two-place fits, the one-location misfit) but no null-test value; as far as the project's pre-freeze checks show, their null-test values are read here for the first time. The bright S4r plants are its two-place positive controls whose planted shift follows the measured light (212 and 348 route-detected), as the earlier tests' input manifests and reports state."
+  },
+  {
+   "target": "sci:sha256:d4603e7861a399311a18f43d69e510e76e8a1f083ca992420cd5f00b90e23201",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The project's twoclock package record: the route whose scan-angle, time-split, jackknife and leave-one-out null tests produced every value Part A reads."
+  },
+  {
+   "target": "sci:sha256:0ea199b3813781c133258d9910905bb0d538133f6fef069f7281881cbc8eb0bf",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The project's calibrated eclipse ephemerides: the eclipse clocks of the 16 TGV systems among the 20 detections whose null-test values form the observed side of Part A (Section 16)."
+  },
+  {
+   "target": "sci:sha256:c298c631d7185d19abb90437592ed3d0f45c9e33a0b2bbb1a8598e2c6c1fa5c2",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The project's ZTF census of 2+2 candidates: the source of the L5 hosts and their eclipse ephemerides, into whose Gaia DR4 data the target-like planted signals of Part A were put (Section 16)."
+  },
+  {
+   "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms, outside the CC BY 4.0 grant of this record, which ships only identifiers and the project's own computed statistics; it also gives the WDS acknowledgement text."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/201629272",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks for the Gaia data behind every fit re-read here (Section 16)."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202243940",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023, A&A 674, A1), cited as ESA asks for the Gaia DR3 magnitudes and parallaxes that stood in for DR4 in the R1b count (RUWE and multi-peak values as diagnostics; Section 16)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.06191",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Gaia DR4 summary paper (Gaia Collaboration 2026, Gaia Data Release 4. Content and Properties), cited as ESA asks for the Gaia DR4 epoch astrometry and photometry behind every fit re-read here (Section 16)."
+  },
+  {
+   "target": "https://www.cosmos.esa.int/web/gaia/dr4-papers",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ESA's Gaia DR4 papers page, which lists the DR4 summary paper that ESA asks to be cited for DR4 data (Section 16)."
+  },
+  {
+   "target": "doi:10.26093/cds/vizier",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The VizieR catalogue access tool (CDS), through a mirror of which the R1b count made its catalogue look-ups (Section 9); its acknowledgement is in Section 16."
+  },
+  {
+   "target": "doi:10.1051/aas:2000169",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Ochsenbein et al. 2000 (A&AS 143, 23), the original description of the VizieR service, cited as VizieR asks (Section 16)."
+  },
+  {
+   "target": "doi:10.3847/0067-0049/224/1/2",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Huber et al. 2016 (ApJS 224, 2), the K2 Ecliptic Plane Input Catalog, one table of which the R1b count read through a VizieR mirror (Sections 9 and 16); no value is quoted or shipped."
+  },
+  {
+   "target": "doi:10.1086/323920",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Mason et al. 2001 (AJ 122, 3466), the Washington Double Star Catalog, a source of the known pairs and of the snapshot used by the R1 and R1b checks (Sections 8, 9 and 16); no value is shipped."
+  },
+  {
+   "target": "doi:10.1117/1.JATIS.1.1.014003",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Ricker et al. 2015 (JATIS 1, 014003), the TESS mission: the eclipse clocks of the 20 detections were derived by the project from TESS light curves (Section 16); no TESS data are shipped."
+  },
+  {
+   "target": "doi:10.1088/1538-3873/aaecbe",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Bellm et al. 2019 (PASP 131, 018002), the Zwicky Transient Facility: the L5 hosts' eclipse clocks were derived by the project from ZTF data (Section 16); no ZTF value is shipped."
+  },
+  {
+   "target": "doi:10.1088/1538-3873/aae8ac",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Masci et al. 2019 (PASP 131, 018003), the ZTF science data system, cited with the ZTF acknowledgement (Section 16)."
+  },
+  {
+   "target": "doi:10.1086/323921",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Hartkopf, Mason & Worley 2001 (AJ 122, 3472), the catalogue of orbits of visual binary stars maintained at USNO (ORB6), whose orbits and current files the R1b count used (Sections 9 and 16); no value is shipped."
+  },
+  {
+   "target": "doi:10.3847/1538-3881/aad906",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Tokovinin & Briceño 2018 (AJ), speckle measures of Upper Scorpius stars, one of the published tables fetched for the R1b count (Sections 9 and 16); no value is quoted or shipped."
+  },
+  {
+   "target": "doi:10.3847/1538-3881/ab5525",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Tokovinin & Briceño 2020 (AJ), binary stars in Upper Scorpius, one of the published speckle tables fetched for the R1b count (Sections 9 and 16); no value is quoted or shipped."
+  },
+  {
+   "target": "doi:10.3847/1538-3881/aac778",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Matson et al. 2018 (AJ), speckle measures of stellar companions of K2 exoplanet hosts, one of the published tables fetched for the R1b count (Sections 9 and 16); no value is quoted or shipped."
+  },
+  {
+   "target": "doi:10.3847/1538-3881/ac78e7",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Tokovinin et al. 2022, Speckle Interferometry at SOAR in 2021 (AJ 164, 58), one of the SOAR speckle seasons that YIELD.txt names as in the pool of the R1b count (Sections 9 and 16); no value is quoted or shipped."
+  },
+  {
+   "target": "doi:10.3847/1538-3881/acedaf",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Mason et al. 2023, Speckle Interferometry at SOAR in 2022 (AJ 166, 139), one of the SOAR speckle seasons that YIELD.txt names as in the pool of the R1b count (Sections 9 and 16); no value is quoted or shipped."
+  },
+  {
+   "target": "doi:10.3847/1538-3881/ad4d56",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Tokovinin et al. 2024, Speckle Interferometry at SOAR in 2023 (AJ 168, 28), one of the SOAR speckle seasons that YIELD.txt names as in the pool of the R1b count (Sections 9 and 16); no value is quoted or shipped."
+  },
+  {
+   "target": "https://arxiv.org/abs/2605.01487",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Tokovinin et al. 2026, Speckle Interferometry at SOAR in 2024 and 2025 (AJ 172, 8), whose measures and orbit table the R1b count used (Sections 9 and 16); no value is quoted or shipped."
+  },
+  {
+   "target": "doi:10.3847/1538-3881/ae3b40",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Vrijmoet et al. 2026 (AJ), orbits of M-dwarf multiples from speckle interferometry at SOAR, used by the R1b reconciler to settle candidate pairs (Sections 9 and 16); no value is quoted or shipped."
+  }
+ ]
+}
