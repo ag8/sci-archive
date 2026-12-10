@@ -1,0 +1,263 @@
+{
+  "title": "Post hoc checks of the 20 binding detections of a pre-registered Gaia DR4 two-clock test: one kappa zero level drops CLAIM K26-J2333+6150 from S/N 5.08 to 4.11; the other 10 CLAIMs stay above 5",
+  "abstract": "Seven exploratory, post hoc, non-binding checks (9-10 December 2026) of the 20 binding detections of our pre-registered Gaia DR4 two-clock test of 2+2 quadruples. The binding v1.6 result, as registered: GO (deviation R-1, with caveats), 11 CLAIM, 9 TENTATIVE (a45851cd). A post hoc, non-binding route check with one consistent kappa zero level finds that the clock-B signal of K26-J2333+6150 depends on the level mismatch of its model-kappa rows outside eclipse: moving those rows alone onto the zero level of the photometric rows lowers its clock-B significance from 5.39 to 0.95. The calibrated signal to noise of the system falls from 5.08 to 4.11 (4.11 to 4.15 under every treatment, 3.50 with the registered calibration held fixed), so the project no longer regards it as a supported detection. The other 10 CLAIMs stand: each keeps a signal to noise above 5 under the main one-level correction. Registered counts unchanged. The route mixes measured (in-eclipse) and model dimming with no common zero level. On one level, 4 of the 20 meet the locked MATERIAL rule (8 under a biased first re-calibration), but only J2333 changes in substance; the other three keep S/N >= 11.3 under every treatment. The key transit of lead system TGV-62 passes a frozen CCD-level test, but pair B rests on that one transit. An image-stretch size law is INCONCLUSIVE as declared; post hoc, the calibrators prefer a bent law. TGV-35 and TGV-231, with too little stretch, read UNEXPLAINED (a word in effect fixed before the run; TGV-35's shortfall is law-dependent). With model-only kappa (used by the 20 outside eclipse) the route's fake-clock S/N rises (median 0.51 to 2.52, 189 stars; predictions not blind). A descriptive scorecard: 2 of the 20 clean, 6 with one weak point, 12 with more. A J2333 fake-clock null follows in an addendum. No check was chosen blind to the results. AI agents (Claude Code) did all the work; no person reviewed it. Gaia data CC BY-NC 3.0 IGO: target names and own values only.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4",
+    "epoch astrometry",
+    "eclipsing binaries",
+    "2+2 quadruple stars",
+    "light-centre shifts",
+    "photocentre",
+    "sensitivity analysis",
+    "image shape",
+    "exploratory analysis",
+    "pre-registration"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:a45851cd7644d23c421f7d77a2ad25339a36277c64c6546415e1046362127682",
+      "relations": [
+        "challenges"
+      ],
+      "reason": "The full-list binding v1.6 result record (registered: \"GO (deviation R-1, with caveats), 11 CLAIM, 9 TENTATIVE\"). A post hoc, non-binding route check with one consistent kappa zero level finds that the clock-B signal of K26-J2333+6150 depends on the level mismatch of its model-kappa rows outside eclipse: moving those rows alone onto the zero level of the photometric rows lowers its clock-B significance from 5.39 to 0.95. The calibrated signal to noise of the system falls from 5.08 to 4.11 (4.11 to 4.15 under every treatment, 3.50 with the registered calibration held fixed), so the project no longer regards it as a supported detection (Section 3.3). The other 10 CLAIMs stand. The registered counts are unchanged, no registered category is changed, and no other CLAIM falls below 5 under the main one-level variant."
+    },
+    {
+      "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The pre-registration (plan v1.6) of the two-clock test: the method, binding rule and claim threshold of 5.0 that every check here starts from."
+    },
+    {
+      "target": "sci:sha256:d4603e7861a399311a18f43d69e510e76e8a1f083ca992420cd5f00b90e23201",
+      "relations": [
+        "challenges"
+      ],
+      "reason": "The project's twoclock package record. Its kappa design (measured from the Gaia G photometry in eclipse, from the ephemeris model elsewhere, with no common zero level), in the package-source kappa.py it lists (sha256 43553442, also the version frozen with the checks of Sections 3.1 and 3.2), is what Sections 3.1-3.3 find the K26-J2333+6150 clock-B signal depends on: put on one zero level, that system is MATERIAL under the locked rule and its calibrated S/N falls from 5.08 to 4.11."
+    },
+    {
+      "target": "sci:sha256:d93e33c0c2844b97d5ea7ad644cb22cab0570fdb7b2a40d3ec450ac3827d4e3d",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The full-list addendum with exploratory checks of the 20 detections: it first reported that most of TGV-62's pair-B evidence comes from one transit (jackknife S/N 4.1), the finding tested in Section 3.4 and quoted in 3.8."
+    },
+    {
+      "target": "sci:sha256:38583d5b9328e10712a06e689dc2e7b56b3e7d4c8e2b89898434d30a04385e0d",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The project's reconstructed (non-DPAC) LSF blend-response model, the forward model behind the image-stretch law of Sections 3.5 and 3.6; its stated limits apply."
+    },
+    {
+      "target": "sci:sha256:0ea199b3813781c133258d9910905bb0d538133f6fef069f7281881cbc8eb0bf",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The project's calibrated eclipse ephemerides of the TESS 2+2 candidates, the eclipse clocks behind every check (Section 2)."
+    },
+    {
+      "target": "sci:sha256:4c300723e7515fd9b4ef4cbc26c945dd30ceb37e97eb2e4372a8fae0e2382d14",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Addendum 4 to the full-list result, the source of the L5 label block quoted with the image-stretch law's secondary L5 reading (Section 3.5)."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms, outside the CC BY 4.0 grant of this record, which ships only identifiers and the project's own computed values."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks for the Gaia data the checks use (Section 11)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023, A&A 674, A1), cited as ESA asks for the Gaia DR3 fields used to select and match calibrators and controls (Section 11)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2612.06191",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR4 summary paper (Gaia Collaboration 2026, Gaia Data Release 4. Content and Properties), cited as ESA asks for the Gaia DR4 epoch astrometry, photometry and image-shape data the checks use (Section 11)."
+    },
+    {
+      "target": "https://www.cosmos.esa.int/web/gaia/dr4-papers",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ESA's Gaia DR4 papers page, which lists the DR4 summary paper that ESA asks to be cited for DR4 data (Section 11)."
+    },
+    {
+      "target": "doi:10.26093/cds/vizier",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The VizieR catalogue access tool (CDS), queried in the short-stretch check (Sections 3.6 and 9); its acknowledgement is in Section 11."
+    },
+    {
+      "target": "doi:10.1051/aas:2000169",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Ochsenbein et al. 2000 (A&AS 143, 23), the original description of the VizieR service, cited as VizieR asks (Section 11)."
+    },
+    {
+      "target": "doi:10.1086/323920",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Mason et al. 2001 (AJ 122, 3466), the Washington Double Star Catalog, a source of the known-binary calibrators and of the companion search (Sections 3.5, 3.6, 9 and 11)."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/ac5458",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Kostov et al. 2022 (ApJS 259, 66), one of the eclipsing-quadruple candidate tables queried in the short-stretch check (it lists K22-TGV-35 itself; reported only, no value used; Sections 3.6 and 11)."
+    },
+    {
+      "target": "doi:10.1093/mnras/stad2947",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Kostov et al. 2024 (MNRAS 527, 3995), eclipsing-quadruple candidate table queried by cone in the short-stretch check (Sections 3.6, 9 and 11); no row for either system."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/ae1b8a",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Kostov et al. 2026 (AJ 171, 29), eclipsing-quadruple candidate table queried by cone in the short-stretch check (Sections 3.6, 9 and 11); it lists K25-TGV-231 itself; reported only, no value used."
+    },
+    {
+      "target": "doi:10.1051/0004-6361:20041213",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Pourbaix et al. 2004 (A&A 424, 727), the SB9 catalogue of spectroscopic binary orbits, queried by cone in the short-stretch check (Sections 3.6, 9 and 11); no row."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/aaa1a5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Tokovinin 2018 (ApJS 235, 6), the Multiple Star Catalog, queried by cone in the short-stretch check (Sections 3.6, 9 and 11); reported only, no value used."
+    },
+    {
+      "target": "https://ui.adsabs.harvard.edu/abs/2006SASS...25...47W",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Watson, Henden & Price 2006 (SASS 25, 47), the International Variable Star Index (VSX), queried by cone in the short-stretch check (Sections 3.6, 9 and 11); reported only, no value used; its acknowledgement is in Section 11."
+    },
+    {
+      "target": "doi:10.1134/S1063772917010085",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Samus et al. 2017 (Astronomy Reports 61, 80), the General Catalogue of Variable Stars, queried by cone in the short-stretch check (Sections 3.6, 9 and 11); no row."
+    },
+    {
+      "target": "doi:10.1088/0004-6256/150/2/50",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Tokovinin et al. 2015 (AJ 150, 50), speckle interferometry at SOAR in 2014, a companion table queried by cone in the short-stretch check (Sections 3.6, 9 and 11); no row within 10 arcsec."
+    },
+    {
+      "target": "doi:10.3847/0004-6256/151/6/153",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Tokovinin et al. 2016 (AJ 151, 153), speckle interferometry at SOAR in 2015, a companion table queried by cone in the short-stretch check (Sections 3.6, 9 and 11); no row within 10 arcsec."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/aabf8d",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Tokovinin et al. 2018 (AJ 155, 235), speckle interferometry at SOAR in 2016 and 2017, a companion table queried by cone in the short-stretch check (Sections 3.6, 9 and 11); no row within 10 arcsec."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/ab24e4",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Tokovinin et al. 2019 (AJ 158, 48), speckle interferometry at SOAR in 2018, a companion table queried by cone in the short-stretch check (Sections 3.6, 9 and 11); no row within 10 arcsec."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/ab91c1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Tokovinin et al. 2020 (AJ 160, 7), speckle interferometry at SOAR in 2019, a companion table queried by cone in the short-stretch check (Sections 3.6, 9 and 11); no row within 10 arcsec."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/ac00bd",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Tokovinin et al. 2021 (AJ 162, 41), speckle interferometry at SOAR in 2020, a companion table queried by cone in the short-stretch check (Sections 3.6, 9 and 11); no row within 10 arcsec."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/ac78e7",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Tokovinin et al. 2022 (AJ 164, 58), speckle interferometry at SOAR in 2021, a companion table queried by cone in the short-stretch check (Sections 3.6, 9 and 11); no row within 10 arcsec."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/acedaf",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Mason et al. 2023 (AJ 166, 139), speckle interferometry at SOAR in 2022, a companion table queried by cone in the short-stretch check (Sections 3.6, 9 and 11); no row within 10 arcsec."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/ad4d56",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Tokovinin et al. 2024 (AJ 168, 28), speckle interferometry at SOAR in 2023, a companion table queried by cone in the short-stretch check (Sections 3.6, 9 and 11); no row within 10 arcsec."
+    },
+    {
+      "target": "https://arxiv.org/abs/2511.07554",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Majewski et al. 2025, speckle imaging of TESS-identified quadruple eclipsing binaries: its table was read in the short-stretch check's companion search and had no matching row (Section 3.6)."
+    },
+    {
+      "target": "doi:10.1117/1.JATIS.1.1.014003",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Ricker et al. 2015 (JATIS 1, 014003), the TESS mission paper, cited for the TESS-derived eclipse depths and light ratios used as inputs of the short-stretch check (Section 11)."
+    }
+  ]
+}
