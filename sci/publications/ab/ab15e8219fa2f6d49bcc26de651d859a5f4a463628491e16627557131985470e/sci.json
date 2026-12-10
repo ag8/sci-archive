@@ -1,0 +1,187 @@
+{
+  "title": "Exploratory census of eclipse-locked light-centre jumps in Gaia DR4 eclipsing binaries: 92 of 152 noisy-astrometry stars, 1 of 124 clean; chance neighbours implausible by rate, cause not established",
+  "abstract": "Exploratory, post hoc and non-binding work of the gaia project, outside its registered eclipsing-binary census; no registered verdict changes. AI agents fitted an eclipse-locked light-centre offset (per unit kappa, the flux deficit over the in-eclipse flux; flux share times separation if due to uneclipsed light) to stored Gaia DR4 epoch astrometry of faint single eclipsing binaries, with a per-star scramble null and a plan frozen before one run. Frozen readings: noisy-astrometry stratum 92 of 152 DETECTED, \"EXCESS OVER THE SCRAMBLE NULL; WITHIN THE FORECAST RANGE\"; clean stratum 1 of 124, \"NO EXCESS OVER THE SCRAMBLE NULL\"; the one confirmatory test, \"IPD CONFIRMATION: NOT SIGNIFICANT\", had almost no power. The census was not blind. Skeptics: the 60 % rate is built in by selecting noisy stars (by a model proxy the jumps equal about half the detected stars' excess astrometric variance); the best image-shape correlation echoes the same residuals; instrumental causes are not excluded. A follow-up read bound versus chance T1/T2 \"NOT DECIDED (LOW POWER BY CONSTRUCTION)\" and T0 \"CHANCE RATE IMPLAUSIBLE\", both fixed before its run, T0 by a model calculation from published totals: at most 0.229 chance-caused detections expected at the measured DR3 star density under the census model, a count to set against 92; the bound model is strained too. A frozen cross-match with DPAC's DR4 nss_vim_fl table found none of the 93 detections: \"VECTORS NOT TESTABLE\"; \"LARGELY NEW TO DPAC\", meaning only not in DPAC's VIMF or VIML table; DPAC's other VIM products were not checked, so novelty is open. A documents-only reading finds that zero expected, since DPAC filtered out VIM solutions fainter than G = 15; it counts neither for nor against (firm for the about 70 % at G >= 15). Process slips are disclosed, and progress updates that called these hidden third stars are corrected. AI agents (Claude Code) did all the work; no person reviewed it. Gaia data (CC BY-NC 3.0 IGO) are not shipped.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4",
+    "epoch astrometry",
+    "eclipsing binaries",
+    "variability-induced mover",
+    "VIM",
+    "light-centre shifts",
+    "third light",
+    "nss_vim_fl",
+    "exploratory analysis",
+    "scramble null"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:d4603e7861a399311a18f43d69e510e76e8a1f083ca992420cd5f00b90e23201",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The project's twoclock package record. The census froze 24 twoclock source modules and used stored two-clock fits made with them; the 24 modules are byte-identical (sha256) to the files that record lists (Section 5.5)."
+    },
+    {
+      "target": "sci:sha256:f477d21ba5fbb51aeb52c9100b68d5484d5aefb5fe9bb3d988445c2ac2705d37",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub's erratum on the vim_d sign convention: DPAC documents disagree on the offset direction and no project test has checked the stored sign. The VIM cross-match froze the project's convention note and compared D_A with vim_d as stored, but no star reached a comparison, so the sign stays open (Sections 3.3 and 8)."
+    },
+    {
+      "target": "sci:sha256:cd33306e78bcd05fcc0fa665700d8a2c222c41e6f60b55a7190fd74cd0060ab5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub's erratum on the DR3 ipd_gof_harmonic fields (computed from the IPD G-band flux; they can follow eclipse brightness changes), which limits the census skeptic's post hoc DR3 image-phase support (Section 8, item 7)."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: Gaia and DPAC data stay under ESA's CC BY-NC 3.0 IGO terms, outside the CC BY 4.0 grant of this record, which ships no Gaia data and quotes only the project's own aggregate values."
+    },
+    {
+      "target": "sci:sha256:1f3f94fc5ab5816e033edc3e340e31b8bc841ac2fce9bdabcc7d642cb28f0b31",
+      "reason": "The project's record of eclipse-locked ZTF position shifts of Gaia DR3 eclipsing binaries toward their DR3 neighbours: earlier ground-based eclipse-locked shifts toward DR3 neighbours, a related effect (Section 9)."
+    },
+    {
+      "target": "sci:sha256:38583d5b9328e10712a06e689dc2e7b56b3e7d4c8e2b89898434d30a04385e0d",
+      "reason": "The project's record on the eclipse response of blends in a reconstructed Gaia line-spread model, related to the centroid-response assumptions behind the census forecast and the T0 rate argument (Section 9)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks for the Gaia data used (Section 13)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023, A&A 674, A1), cited for the Gaia DR3 data used to select the sample and strata (Section 13)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2612.06191",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR4 summary paper, 'Gaia Data Release 4. Content and Properties' (Gaia Collaboration 2026), cited for the Gaia DR4 epoch data and tables used (Section 13)."
+    },
+    {
+      "target": "https://www.cosmos.esa.int/web/gaia/dr4-papers",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ESA's Gaia DR4 papers page, which lists the DR4 summary paper that ESA asks to be cited for DR4 data (Section 13)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202245330",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Mowlavi et al. 2023 (A&A 674, A16), the Gaia DR3 eclipsing-binary catalogue from which the sample was drawn (Section 2)."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/abd806",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Bailer-Jones et al. 2021 (AJ 161, 147), the Gaia DR3 photogeometric distances used by the distance test T2 and the post hoc separation bounds (Sections 3.2 and 5.1)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2612.04623",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Arenou et al. 2026, 'Gaia DR4: Astrometric Binary Processing', the DPAC manuscript whose VIM validity cuts (G < 15 for every VIM model) the rules reading applies (Sections 3.4 and 4.4)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243969",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Halbwachs et al. 2023 (A&A 674, A9), DPAC's DR3 astrometric binary processing and VIM model, read for the DR3 VIM rules (Section 3.4)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361:20054427",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Tokovinin et al. 2006, tertiary companions to close spectroscopic binaries, whose tertiary fractions drive the census forecast and the bound model (Sections 3.1 and 3.2)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243782",
+      "reason": "Gaia Collaboration, Arenou et al. 2023 (A&A 674, A34), Gaia DR3 stellar multiplicity, including VIM solutions of eclipsing binaries: prior art (Section 9)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361:20021843",
+      "reason": "Pourbaix et al. 2003, on how many Hipparcos variability-induced movers are genuine binaries: prior art and a warning about artefacts (Section 9)."
+    },
+    {
+      "target": "doi:10.3847/2041-8213/abdaad",
+      "reason": "Stassun & Torres 2021: Gaia RUWE tracks the photocentre motion of eclipsing binaries, so the RUWE link of Section 5.2 is not new (Section 9)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2611.14690",
+      "reason": "Sivkova et al. 2026, astrometric modelling of unresolved variable binaries with simulated Gaia DR4-like epoch astrometry (a simulation and method paper posted before the DR4 release): related prior art (Section 9)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2608.30641",
+      "reason": "Decin et al. 2026, VIM modelling of variable red giants tested on forward-simulated Gaia epoch astrometry with a retrieval test (a simulation and method paper posted before the DR4 release): related prior art (Section 9)."
+    },
+    {
+      "target": "doi:10.1088/0004-6256/147/4/87",
+      "reason": "Tokovinin 2014 (AJ 147, 87), hierarchical multiplicity of F and G dwarfs: triple-star statistics cited by the census plan (Section 9)."
+    },
+    {
+      "target": "doi:10.1093/mnras/stac3116",
+      "reason": "Hwang 2022 (arXiv:2208.02257), wide tertiaries of Gaia DR3 close binaries, including eclipsing binaries: related triple-star statistics (Section 9)."
+    },
+    {
+      "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+      "reason": "The project's published pre-registration, which defines the registered eclipsing-binary census. These exploratory studies stay outside that census, and no verdict of it changes (summary, Sections 2, 6, 8 and 13)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2612.08306",
+      "reason": "Decin et al. 2026, which models variability-induced and convection-induced photocentre motion of 635 AGB stars in real Gaia DR4 epoch astrometry: an existing real-data VIM application to DR4 (Section 9)."
+    },
+    {
+      "target": "doi:10.3847/0067-0049/224/2/19",
+      "reason": "Makarov & Goldin 2016 (arXiv:1603.06939), a population census of variability-induced motion over all Kepler long-cadence data: closest precedent for a VIM census (Section 9)."
+    },
+    {
+      "target": "doi:10.1086/671767",
+      "reason": "Bryson et al. 2013 (arXiv:1303.0052), in-transit centroid shifts from contaminating light as a standard Kepler vetting tool: prior art for eclipse-locked centroid shifts (Section 9)."
+    },
+    {
+      "target": "doi:10.1093/mnras/stx1920",
+      "reason": "Günther et al. 2017 (arXiv:1707.07978), centroid vetting of transit candidates in NGTS: prior art for eclipse-locked centroid shifts from blended light (Section 9)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202039653",
+      "reason": "Lindegren et al. 2021 (A&A 649, A4), Gaia EDR3 parallax bias versus magnitude, colour and position, cited by the census plan for magnitude- and colour-dependent systematics (Section 8, item 3)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202039448",
+      "reason": "Rowell et al. 2021 (A&A 649, A11), modelling and calibration of Gaia's line and point spread functions, cited by the census plan for the open instrumental channel (Section 8, item 3)."
+    }
+  ]
+}
