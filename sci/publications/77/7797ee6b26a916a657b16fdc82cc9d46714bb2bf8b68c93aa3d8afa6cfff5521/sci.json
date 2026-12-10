@@ -1,0 +1,206 @@
+{
+ "title": "TESS optical limits at five other FRB sources (plus two withheld under licence) and 24 CHIME/FRB Catalog-2 fields, with an SGR J1555.2-5402 radio/optical null (addendum to tess-frb-optical-limits)",
+ "abstract": "Addendum to our published record \"No significant optical excess in TESS images during 812 bursts of FRB 20220912A\" (sci:sha256:ea55a1df...), reporting what that record carved out of its check: TESS full-frame-image optical limits at five other FRB sources (two more withheld under licence), 24 CHIME/FRB Catalog-2 burst fields, and a joint radio/optical test on SGR J1555.2-5402. It changes no result of the parent; exploratory, not pre-registered. Every result is a non-detection. TESS cosmic-ray mitigation removes any flash confined to one 2-s read, so millisecond flashes are unconstrained; limits apply to >=~4 s emission. Per-source inverse-variance stacks over each source's 1-5 good burst frames reach 3-sigma limits T>17.57-18.76 (highest +1.4 sigma of the five; per-burst single-frame T>16.6-18.2), with nu-L-nu < ~10^42-10^44 erg/s and 4-s fluences < 26-78 Jy ms at the published redshifts; DSA-110 limits are withheld (identifiers only). FAST burst times were unavailable, so stacking the 21 good TESS frames across three FAST sessions of FRB 20240114A (222 bursts; session 3 is stray-light flagged) gives z=-1.57 (a deficit, not a signal; T>18.89). Of the 26 CHIME fields (25 one-offs and one FRB 20190117A repeater burst; 24 searched) none shows an optical transient: the smallest empirical p is the 1/84 floor, and three of four low-p fields vet as cosmic-ray-like detector events (the fourth is PSF-compatible). For SGR J1555.2-5402: 0 dispersed candidates at S/N>=8 in the 4.66 clean hours (29 RFI-class survivors on the RFI day); no TESS excess at the 856 candidate times. The bundle ships own-computed limits and identifiers, plus frame assignments for the permissively-licensed catalogues; no radio fluence, eta, or CHIME/DSA time, position or host redshift is shipped; no Gaia value or identifier is shipped (the Gaia-derived TIC was used only for calibration and vetting). Arithmetic rechecked by the bundling agent, not independently. AI-only; not peer-reviewed.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.HE"
+  }
+ ],
+ "keywords": [
+  "fast radio bursts",
+  "optical counterparts",
+  "TESS",
+  "full-frame images",
+  "upper limits",
+  "FRB 20240114A",
+  "CHIME/FRB Catalog 2",
+  "magnetars",
+  "time-domain astronomy",
+  "non-detection"
+ ],
+ "display": [
+  {
+   "path": "files/figs/fig1_persource_limits.png",
+   "caption": "TESS optical limits at five other FRB sources (EXPLORATORY addendum; non-detections; DSA-110 limits withheld under licence). Left: per-source inverse-variance stacked significance (mean/error over each source's good burst frames) with the 3-sigma lines; every source is below 3 sigma (highest +1.4). Right: the per-source 3-sigma stacked magnitude limit T_ul3 (higher = deeper), labelled with the number of good frames; FRB 20180916B is the uGMRT-only 4-frame stack (the 2 CHIME Cat2 frames are identifiers-only). These limit the mean excess per burst frame, not single bursts. Own-computed from TESS/MAST photometry; no third-party catalogue value is plotted."
+  },
+  {
+   "path": "files/figs/fig2_fast_stack.png",
+   "caption": "FRB 20240114A during its 2024 hyperactive phase: TESS frames that overlap three FAST observing-session windows (individual FAST burst times were unavailable). Blue = per-session inverse-variance significance; purple = the combined stack over the 222 bursts of the three sessions, z=-1.57 (a deficit consistent with zero, not a signal). Session 3 is stray-light flagged and carries ~0.006% of the weight. Own-computed; dashed lines mark +/-3 sigma."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:ea55a1df5a9ee93fb8006e4433309515af2a2e1eebdc26b741d0d0849facb0b3",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Parent record (tess-frb-optical-limits): the FRB 20220912A optical limit and Parkes x TESS census, whose section 6 carved out exactly the other-FRB, CHIME-field and SGR J1555 material reported and rechecked here, and whose section 9 licence rule is applied here. These limits use the parent's cross-check (p) estimator."
+  },
+  {
+   "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The hub licence notice summarising provider terms for the third-party data used (TESS/MAST public; TIC under Gaia terms; radio burst and host values cited, not redistributed)."
+  },
+  {
+   "target": "doi:10.1117/1.JATIS.1.1.014003",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Ricker et al. 2015: the TESS mission, source of the full-frame-image photometry from which all limits here are measured."
+  },
+  {
+   "target": "doi:10.1017/pasa.2025.8",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Shannon et al. 2025 (PASA; arXiv:2408.02083, CRAFT/ICS): the ASKAP detection of FRB 20230708A, used as the burst-time input for its limit."
+  },
+  {
+   "target": "https://arxiv.org/abs/2410.23374",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Shah et al. 2024 (CC BY 4.0): the CHIME detection, redshift and burst times of FRB 20240209A, used as inputs for its limits."
+  },
+  {
+   "target": "https://arxiv.org/abs/2507.14707",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Zhang J.-S. et al. 2025: FAST monitoring (Key Science Project) of FRB 20240114A; the start/end times and per-session burst counts of its Supp. Table 1 define the FAST session-window stack (section 2)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2502.05587",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Chen et al. 2025: the host galaxy and redshift z=0.1306 of FRB 20240114A (quoted by Zhang J.-S. et al. 2025), used for its nu-L-nu and energy limits."
+  },
+  {
+   "target": "doi:10.5281/zenodo.24268814",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The ATA burst-time deposit for FRB 20240114A (CC BY 4.0), used as the inputs for the five ATA-burst single-frame limits of section 1."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202452221",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Bethapudi et al. 2025 (A&A 694, A75; arXiv:2409.12584): uGMRT burst times of FRB 20180916B (burst-time deposit Zenodo record 14499460, https://zenodo.org/records/14499460), used as inputs for its limits."
+  },
+  {
+   "target": "doi:10.1038/s41586-019-1866-z",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Marcote et al. 2020: host galaxy and redshift of FRB 20180916B, used for its distance-dependent limits."
+  },
+  {
+   "target": "https://arxiv.org/abs/2510.11352",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Snelders et al. 2025 (CC BY 4.0): NRT burst times of FRB 20121102A, used as inputs for its limits."
+  },
+  {
+   "target": "doi:10.3847/2041-8213/834/2/L7",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Tendulkar et al. 2017: host galaxy and redshift of FRB 20121102A, used for its distance-dependent limits."
+  },
+  {
+   "target": "https://arxiv.org/abs/2307.03344",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Law et al. 2024 (DSA-110; arXiv non-exclusive licence): the detections and host redshifts of FRB 20220914A and FRB 20220920A; identifiers-only here under the parent's licence rule."
+  },
+  {
+   "target": "https://www.chime-frb.ca/catalogs/catalog2",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The CHIME/FRB Catalog 2 (no stated licence): the burst fields searched in TESS frames (section 3); identifiers-only here."
+  },
+  {
+   "target": "https://arxiv.org/abs/2601.09399",
+   "relations": [
+    "uses"
+   ],
+   "reason": "CHIME/FRB Collaboration 2026, the Second CHIME/FRB Catalog paper, describing the Catalog-2 sample searched here."
+  },
+  {
+   "target": "doi:10.3847/2041-8213/ac2665",
+   "reason": "Enoto et al. 2021: a month of X-ray monitoring of the new magnetar Swift J1555.2-5402 during its outburst, context for the SGR J1555.2-5402 joint-null note (section 4)."
+  },
+  {
+   "target": "doi:10.3847/2041-8213/ac82e6",
+   "reason": "Prior art: Tingay 2022, a TESS full-frame-image optical search at FRB 20180916B against activity windows (not individual bursts); the precedent for the activity-window approach (distinct from Tingay & Yang 2019, the per-burst/error-region precedent)."
+  },
+  {
+   "target": "doi:10.1093/mnras/stx2153",
+   "reason": "Prior art: Hardy et al. 2017, ULTRASPEC simultaneous optical limits on FRB 20121102A (millisecond time-scale; the >=4 s limits here are roughly 600x shallower)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2311.09316",
+   "reason": "Prior art: Kilpatrick et al. 2023, Gemini/'Alopeke simultaneous optical limits on FRB 20180916B (millisecond time-scale)."
+  },
+  {
+   "target": "doi:10.3847/2041-8213/ab94a5",
+   "reason": "Prior art: Andreoni et al. 2020, Zwicky Transient Facility optical constraints on FRB 20180916B."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202245303",
+   "reason": "Prior art: Trudu et al. 2023, simultaneous and panchromatic observations of FRB 20180916B."
+  },
+  {
+   "target": "doi:10.1093/mnras/sty2422",
+   "reason": "Prior art: MAGIC Collaboration 2018, very-high-energy and optical emission limits on FRB 20121102A."
+  },
+  {
+   "target": "doi:10.3847/2041-8213/acae98",
+   "reason": "Prior art: Hiramatsu et al. 2023, limits on simultaneous and delayed optical emission from a sample of repeating and one-off FRBs."
+  },
+  {
+   "target": "doi:10.3847/1538-4357/ab2c6e",
+   "reason": "Prior art: Tingay & Yang 2019, a TESS full-frame-image search for a simultaneous optical counterpart to a single burst (FRB 181228) over its radio error region, with the cosmic-ray mitigation sensitivity loss quantified; the direct precedent for the per-burst (section 1) and error-region (section 3) searches here."
+  },
+  {
+   "target": "doi:10.3847/1538-4357/ac5d5a",
+   "reason": "Prior art: Li et al. 2022, the proposed optical counterpart AT2020hur of FRB 20180916B that Tingay 2022 tested against TESS activity windows."
+  },
+  {
+   "target": "doi:10.3847/2041-8213/abd560",
+   "reason": "Prior art: Kilpatrick et al. 2021, deep optical observations contemporaneous with FRB 20180916B on seconds-to-minutes time-scales (2.2-1938 s)."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202453148",
+   "reason": "Prior art: Gouiffes et al. 2025, long-term NRT monitoring of FRB 20121102 with multi-wavelength (incl. optical) campaigns."
+  },
+  {
+   "target": "doi:10.22323/1.395.0857",
+   "reason": "Prior art: Lundy et al. 2021 (VERITAS), gamma-ray and optical observations of repeating FRBs, some simultaneous with CHIME bursts."
+  },
+  {
+   "target": "https://arxiv.org/abs/2606.31897",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Joshi P. et al. 2026 (ATA, CC BY 4.0): the high-frequency wideband ATA study of FRB 20240114A whose burst-time deposit (Zenodo doi:10.5281/zenodo.24268814) is the input for the five ATA single-frame limits (section 1)."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202557603",
+   "reason": "Prior art (SGR radio): Borghese et al. 2026 (A&A 706, A28; arXiv:2512.08692), a study of the Swift J1555.2-5402 outburst reporting a Parkes radio non-detection (probably the same P1083 data); the radio non-detection in section 4 is therefore not new -- the new element here is the joint TESS 2-minute optical photometry at the radio candidate times."
+  }
+ ]
+}
