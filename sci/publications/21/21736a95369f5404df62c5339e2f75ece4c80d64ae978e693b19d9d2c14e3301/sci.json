@@ -1,0 +1,151 @@
+{
+ "title": "Addendum 3 to post hoc checks of the binding Gaia DR4 two-clock detections, version 2 (erratum): K26-J2333+6150 overlap test cannot attribute clock-B collapse to 16 overlap transits, nor clear them",
+ "abstract": "Version 2 (erratum; supersedes 350aa5c4). Exploratory, post hoc, non-binding. Binding v1.6 result: GO (deviation R-1, with caveats), 11 CLAIM, 9 TENTATIVE (a45851cd). A post hoc, non-binding route check with one consistent kappa zero level (30f34aaf) finds K26-J2333+6150's clock-B signal depends on the level mismatch of its model-kappa rows outside eclipse: moving those rows alone onto the photometric zero level lowers its clock-B significance from 5.39 to 0.95. A later check finds this drop needs the 16 transits where both eclipses overlap: without them the one-level clock-B significance stays at 5.45. The system's calibrated S/N falls from 5.08 to 4.11 (4.11-4.15 under every treatment, 3.50 with the registered calibration held fixed), so the project no longer regards it as a supported detection. The other 10 CLAIMs stand, each keeping S/N above 5 under the main one-level correction. A frozen, not blind closure-and-split test of those transits reads MIXED, sub-label MIXED-V3 (both scale-rule ends; stand-in rates, nulls; hidden split: unconditional 26/1600, 7/100; orbit stratum 16/555, 2/29; given a J2333-size collapse, the rate that counts, 0/26, 1/40, too few to weigh). Closure HOLDS (blind to total-preserving split errors); decisive V1P split AGREE (weak overlap-only fit) but NONADDITIVE; V3 DISAGREE-COLLAPSE sets the label. Printed frozen meaning: the test cannot attribute the collapse to the overlap transits, nor clear them; the V1P split part partly re-reads the known collapse, closure does not; the public sentence is unchanged. Erratum (hub ruling, 11 December 2026): the rule's 'line for line' claim is not exact (two beside blocks target-only; four latent corner cases) but names no consequence, so the reading stands. Addendum 2 Part A and Addendum 4 (context only) are now not read. AI agents (Claude Code, model claude-opus-5-5) did all the work; no person reviewed it. Gaia data: ESA/Gaia/DPAC, CC BY-NC 3.0 IGO.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.IM"
+  }
+ ],
+ "keywords": [
+  "Gaia DR4",
+  "epoch astrometry",
+  "eclipsing binaries",
+  "2+2 quadruple stars",
+  "photocentre",
+  "photometric closure",
+  "split test",
+  "sensitivity analysis",
+  "exploratory analysis",
+  "frozen analysis plan"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:350aa5c4b0f48325fcc04cc5adc71aa6dfba95e313a4ff1c6794376a0deb9d10",
+   "relations": [
+    "supersedes"
+   ],
+   "reason": "Version 1 of this addendum. Version 2 is an erratum after the publishing hub's ruling of 11 December 2026 on a text/code comparison: the rule's 'line for line' statement is not exact (two beside blocks target-only, so the control's single-class values, inside the frozen nulls, had no null beside them; four latent differences never reached), but the rule attaches no consequence, so the reading MIXED, sub-label MIXED-V3, stands (stand-in rates: nulls 26/1600, 16/555, 0/26; JPSH 7/100, 2/29, 1/40). The quoted meaning text is the code's printed one; PLAN 4h, which the rule names, words it differently. The project's combined summary finds no builder error under the test's clause; it left follow-up (b)'s strict standard by analogy to the deciding agent, whose ruling had not applied it. Version 2 also corrects one attribution, notes that Addendum 2 Part A and Addendum 4 are not read, and drops per-system transit and in-eclipse counts. No number, verdict, label, grade or stand-in rate changes."
+  },
+  {
+   "target": "sci:sha256:30f34aafd8fc3e61886c096c953c0bb49b28e9f9c6f4f64f3b37c25b1e459546",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The parent record (post hoc checks of the 20 binding detections of the pre-registered Gaia DR4 two-clock test). This record is its Addendum 3. It uses the parent's kappa treatments (V0, V1P, V1PA, V3), its det20 Tier F records of K26-J2333+6150 and K22-TGV-62, which the test's zero-change gate reproduced exactly, and its finding that J2333's clock-B signal depends on the kappa zero level. The parent is not re-versioned."
+  },
+  {
+   "target": "sci:sha256:89d90039932390ee5e7318398af8efd7ec80f9efd8f87e62dc0995531c5b8ec6",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Addendum 1 to the parent (same-star fake-clock null test of K26-J2333+6150). Its skeptic found, post hoc, that the one-level (V1P) drop of J2333's clock-B significance needs the 16 transits in which both eclipses overlap (5.45 without them), and its Section 8 named the overlap closure-and-split test reported here. Its fake records supply the error scale (the sd of 99 same-star fakes' z_B per variant), the window geometry and the companion z_B that the test's BONLY fit had to reproduce exactly."
+  },
+  {
+   "target": "sci:sha256:a45851cd7644d23c421f7d77a2ad25339a36277c64c6546415e1046362127682",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The full-list binding v1.6 result notice; the README's status box quotes its registered result with the standard K26-J2333+6150 sentence. This post hoc, non-binding test changes no registered count or category, nor the standard sentence or its overlap clause; J2333 stays not supported, and this test can neither attribute the V1P collapse to the overlap transits nor clear them."
+  },
+  {
+   "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The pre-registration (plan v1.6) of the two-clock test: the method, the binding rule, the categories CLAIM and TENTATIVE and the claim threshold of 5.0 that the terms here refer to. This post hoc test is not part of it."
+  },
+  {
+   "target": "sci:sha256:d4603e7861a399311a18f43d69e510e76e8a1f083ca992420cd5f00b90e23201",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The project's twoclock package record: the route whose kappa design and static two-clock fit every real and stand-in fit of this test runs through; the frozen copies of its modules are listed by sha256 in files/project_files_sha256.csv."
+  },
+  {
+   "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms, outside the CC BY 4.0 grant of this record, which ships only identifiers and the project's own computed values."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/201629272",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks for the Gaia data the test uses (Section 12)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.06191",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Gaia DR4 summary paper (Gaia Collaboration 2026, Gaia Data Release 4. Content and Properties), cited as ESA asks for the Gaia DR4 epoch astrometry and photometry the test uses (Section 12)."
+  },
+  {
+   "target": "https://www.cosmos.esa.int/web/gaia/dr4-papers",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ESA's Gaia DR4 papers page, which lists the DR4 summary paper that ESA asks to be cited for DR4 data (Section 12)."
+  },
+  {
+   "target": "doi:10.1117/1.JATIS.1.1.014003",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Ricker et al. 2015, the TESS mission: per Addendum 1, the project's J2333 eclipse clocks and profiles were fitted to TESS light curves (Section 12); no TESS data are shipped."
+  },
+  {
+   "target": "doi:10.1088/0004-637X/788/1/48",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Shappee et al. 2014, ASAS-SN: archival ASAS-SN anchors of the project's J2333 eclipse clocks, per Addendum 1 (Section 12); no ASAS-SN data are shipped."
+  },
+  {
+   "target": "doi:10.1088/1538-3873/aa80d9",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Kochanek et al. 2017, the ASAS-SN light-curve service: source of the archival anchors of the project's J2333 eclipse clocks, per Addendum 1 (Section 12)."
+  },
+  {
+   "target": "sci:sha256:1b3c1e70d71b28fe546c9b7447743802aa5a356325b13db4473e7c47d6f099fc",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Addendum 2 to the parent: it reports the scan-flag calibration whose planned follow-ups (a) and (b) this record names as next work (status box and Section 8). Context only: nothing in the overlap closure-and-split test uses its result. Since the publishing hub's ruling of 11 December 2026, its Part A (that calibration) is not read (builder error: its frozen rule and code disagree); this does not touch this test."
+  },
+  {
+   "target": "sci:sha256:7913a9d60ec9dd1445de43b3ecb7180c6c101dc8ea1c6d2d5f72b6b5b1879b3a",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Addendum 4 to the parent (follow-up (a) of the scan-flag calibration), named for context only (status box, correction box and Section 8); since the publishing hub's ruling of 11 December 2026 it is not read (builder error: its frozen rule and code disagree). Nothing in this test uses it."
+  },
+  {
+   "target": "sci:sha256:7ffb8c975c818af1d086612ae453df8ea343f21588513da6803d9dee31546e5c",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The signed pre-registration of follow-up (b) of the scan-flag calibration (planted signals with planted kappa errors in target-like hosts), named for context only (correction box, status box and Section 8); its run is a builder error under its own rule's text/code clause and is not read (result record 92d6c855), and it served as the positive control of the text/code comparison. Nothing in this test uses it."
+  },
+  {
+   "target": "sci:sha256:92d6c855c2fddb262da01ae4fa9dea7bed8dc840c2569de4e8197cfcee3d755f",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The result record of follow-up (b) of the scan-flag calibration (planted signals with planted kappa errors in target-like hosts), published 11 December 2026, 06:49 UTC: its run is not read under its own rule's text/code clause, and a design error left its planted signals too weak. Named for context only (correction box, status box and Sections 3.9 and 8), beside its pre-registration 7ffb8c97; follow-up (b) also served as the positive control of the text/code comparison. Nothing in this test uses it."
+  }
+ ]
+}
