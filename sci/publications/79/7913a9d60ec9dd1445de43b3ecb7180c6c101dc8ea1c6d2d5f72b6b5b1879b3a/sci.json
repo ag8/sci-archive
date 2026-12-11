@@ -1,0 +1,153 @@
+{
+ "title": "Addendum 4 to post hoc checks of the binding Gaia DR4 two-clock detections: in-eclipse residual excess beyond no-signal hosts of the same s, not shown larger than for idealised planted signals (soft)",
+ "abstract": "Binding v1.6 result: GO (deviation R-1, with caveats), 11 CLAIM, 9 TENTATIVE (a45851cd). A post hoc, non-binding route check with one consistent kappa zero level (30f34aaf) finds K26-J2333+6150's clock-B signal depends on the level mismatch of its out-of-eclipse model-kappa rows: moving those rows alone onto the photometric zero level lowers its clock-B significance from 5.39 to 0.95; a later check finds this drop needs the 16 transits where both eclipses overlap: without them the one-level clock-B value stays at 5.45. Its calibrated S/N falls from 5.08 to 4.11 (4.11-4.15 under every treatment, 3.50 with the registered calibration held fixed), so the project no longer regards it as a supported detection. The other 10 CLAIMs stand, each keeping S/N above 5 under the main one-level correction. Registered counts, categories, votes unchanged. Exploratory, post hoc, non-binding follow-up (a) of Addendum 2 (1b3c1e70). Word: IN-ECLIPSE EXCESS NO LARGER THAN FOR GENUINE PLANTS, soft (beyond no-signal hosts of the same s (in eclipse)). In eclipse relative to out, the 19 counted detections scatter more than matched no-signal hosts: 0.459 (x1.58 in variance; band 0.185-0.754; p 0.00045; detectable 0.325). Idealised genuine plants: 0.28; gap 0.179 (-0.155 to 0.601): not shown larger. Out of eclipse: 0.355, p 0.044, below detectable 0.487. Adjacent transits: NO CORRELATED EXCESS, firm (-0.074; detectable 0.123), silent on the error scale's source. Scan-angle split (A3S): NOT AVAILABLE. Kappa errors neither shown nor excluded. Audit: CONFIRMED_WITH_MINOR. Unaudited skeptic lead: unlike in plants, the excess tracks the scan flag (an audited split) and narrow eclipses, as an eclipse timing or shape error (among others) would give. Next (no result): plan (c), being built and critiqued with no release read: does it sit at ingress and egress, where kappa changes fast? AI agents (Claude Code) did all the work; no person reviewed it. Gaia data: ESA/Gaia/DPAC, CC BY-NC 3.0 IGO.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.IM"
+  }
+ ],
+ "keywords": [
+  "Gaia DR4",
+  "epoch astrometry",
+  "eclipsing binaries",
+  "2+2 quadruple stars",
+  "photocentre",
+  "residual scatter",
+  "planted signals",
+  "injection and recovery",
+  "scan angle",
+  "error scale",
+  "exploratory analysis",
+  "frozen analysis plan"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:30f34aafd8fc3e61886c096c953c0bb49b28e9f9c6f4f64f3b37c25b1e459546",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The parent record (post hoc checks of the 20 binding detections of the pre-registered Gaia DR4 two-clock test); this record is its Addendum 4. It uses the parent's kappa zero-level finding for K26-J2333+6150 (the standard sentence) and its system-level kappa route check, which named the kappa-route-sensitive systems used as positive controls. The parent is not re-versioned."
+  },
+  {
+   "target": "sci:sha256:1b3c1e70d71b28fe546c9b7447743802aa5a356325b13db4473e7c47d6f099fc",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Addendum 2 to the parent. Its Part A (scan-flag calibration with planted signals: LOOK-ALIKE ONLY WITH KAPPA ERRORS, soft (bright route differs)) and its skeptic posed this test as follow-up (a): re-run the per-family and host-status numbers of the skeptic's unaudited side checks under a frozen plan and add where the detections' residual scatter sits. This record uses Part A's frozen plant sets, matched sets, point models and audited outputs as inputs, and its motion classes and scan flags. Its published Part A values are not replaced."
+  },
+  {
+   "target": "sci:sha256:89d90039932390ee5e7318398af8efd7ec80f9efd8f87e62dc0995531c5b8ec6",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Addendum 1 to the parent: the source of the overlap clause of the standard K26-J2333+6150 sentence and of the exact values quoted after it (0.95 from rebasing the model rows alone; V1P 0.81 on the full data and 5.45 without the 16 overlap transits). The label V1R for the rebasing of the model rows alone is the parent's (its Section 3.1). Not re-versioned."
+  },
+  {
+   "target": "sci:sha256:a45851cd7644d23c421f7d77a2ad25339a36277c64c6546415e1046362127682",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The full-list binding v1.6 result record, quoted in the status box with the standard K26-J2333+6150 sentence. Its registered result and counts are unchanged; this record re-categorises no system and changes no vote."
+  },
+  {
+   "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The pre-registration (plan v1.6) of the two-clock test: the method, the v1.6 targets (the 20 detections and the 228 non-detections used here as no-signal hosts), and the categories CLAIM and TENTATIVE. The test reported here is not part of it."
+  },
+  {
+   "target": "sci:sha256:dd62d48d6745fad41a66eef391a45f6508c456e962a5ffec18745946ce262454",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The hub's record of exploratory follow-ups of late addendum L5: the source of the planted-signal fits re-read here (the target-like plants in the 114 L5 non-detection hosts, and the bright one-location and milliarcsecond plants with their zero-shift copies), through Addendum 2's Part A."
+  },
+  {
+   "target": "sci:sha256:d4603e7861a399311a18f43d69e510e76e8a1f083ca992420cd5f00b90e23201",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The project's twoclock package record: the route whose release noise model, phase-scramble error scale and scan-angle sector test define the quantities this record compares."
+  },
+  {
+   "target": "sci:sha256:0ea199b3813781c133258d9910905bb0d538133f6fef069f7281881cbc8eb0bf",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The project's calibrated eclipse ephemerides: the eclipse clocks of the 16 TGV systems among the detections, which define kappa and so the in-eclipse masks (Section 14)."
+  },
+  {
+   "target": "sci:sha256:c298c631d7185d19abb90437592ed3d0f45c9e33a0b2bbb1a8598e2c6c1fa5c2",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The project's ZTF census of 2+2 candidates: the source of the L5 hosts and their eclipse clocks, which define the in-eclipse masks of the target-like planted signals (Section 14)."
+  },
+  {
+   "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms, outside the CC BY 4.0 grant of this record, which ships only identifiers and the project's own computed statistics."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/201629272",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks for the Gaia data behind every fit re-read here (Section 14)."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202243940",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023, A&A 674, A1), cited as ESA asks (Section 14)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.06191",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Gaia DR4 summary paper (Gaia Collaboration 2026, Gaia Data Release 4. Content and Properties), cited as ESA asks for the Gaia DR4 epoch astrometry and photometry behind every fit re-read here (Section 14)."
+  },
+  {
+   "target": "https://www.cosmos.esa.int/web/gaia/dr4-papers",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ESA's Gaia DR4 papers page, which lists the DR4 summary paper that ESA asks to be cited for DR4 data (Section 14)."
+  },
+  {
+   "target": "doi:10.1117/1.JATIS.1.1.014003",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Ricker et al. 2015 (JATIS 1, 014003), the TESS mission: the eclipse clocks of the TGV detections were derived by the project from TESS light curves (Section 14); no TESS data are shipped."
+  },
+  {
+   "target": "doi:10.1088/1538-3873/aaecbe",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Bellm et al. 2019 (PASP 131, 018002), the Zwicky Transient Facility: the L5 hosts' eclipse clocks were derived by the project from ZTF data (Section 14); no ZTF value is shipped."
+  },
+  {
+   "target": "doi:10.1088/1538-3873/aae8ac",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Masci et al. 2019 (PASP 131, 018003), the ZTF science data system, cited with the ZTF acknowledgement (Section 14)."
+  }
+ ]
+}
