@@ -1,0 +1,171 @@
+{
+ "title": "Four archive moonshots that fail: NEOWISE adds no red-nova precursor reach, a north-plane TESS TNO survey was already done deeper, blind kilonova reach is 34 Mpc, LINEAR-TESS already searched for 4I",
+ "abstract": "Four once-a-decade archive ideas of the tess project, each tested by an adversarial AI verdict agent with its own code in November 2026, fail. (1) Predicting the next Galactic stellar merger from contact-binary timing: NEOWISE recovers 1 of 31 ZTF contact binaries in a Galactic-plane pixel and times it to 4,205 s per visit, AllWISE counts turn over at W1 = 10.6-11.9 in the inner plane, and NEOWISE adds 0.0% of Galactic stellar mass beyond two optical archives (17.9%); the best-known bulge candidate, OGLE-BLG-ECL-169991, re-timed from OGLE photometry over 2001-2024, is decelerating (second period derivative +7.7e-7 +- 1.8e-7 d/yr^2). (2) A blind TESS survey of the northern Galactic plane for Pluto-class trans-Neptunian objects and Planet Y was already done, deeper: Han et al. 2026 searched S1-S110 to V50 = 21.6 (this project: about 20.0), and their reconstructed footprint covers 85.2% of the 1,681 deg^2 band in two or more sectors; what is left is a map of the gaps. (3) An orphan kilonova in TESS full-frame images: blind injection-recovery at seven massive galaxies reaches 50% at 34 Mpc (S/N 10), 24 of 63 null light curves show a 5-sigma excursion, and 0.0044 orphans are expected in S1-S110 at the central merger rate. (4) A fourth interstellar object in TESS: the kill is prior art, not a new measurement. LINEAR-TESS has searched TESS images blind and reported to the Minor Planet Center, only 79 TESS observations remain unlinked, none south of Dec -45, and a synthetic population gives 0.0035 TESS-only interstellar objects in S1-S110. Estimated chances of success are 0.05-1.6%. Nothing here is a detection or a rate limit. AI agents (Claude Code) did all the work; no person reviewed it. Only identifiers and the project's own values are shipped.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.EP"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  }
+ ],
+ "keywords": [
+  "TESS",
+  "NEOWISE",
+  "OGLE",
+  "luminous red novae",
+  "contact binaries",
+  "period change",
+  "trans-Neptunian objects",
+  "Planet Nine",
+  "kilonovae",
+  "interstellar objects",
+  "LINEAR-TESS",
+  "feasibility study",
+  "null result",
+  "archival data"
+ ],
+ "display": [
+  {
+   "path": "files/fig1_archive_moonshots.png",
+   "caption": "Four archive moonshots. (a) Share of Galactic stellar mass where a V1309 Sco-like merger progenitor is in reach of each archive (Galaxy model, measured NEOWISE limits); NEOWISE adds nothing beyond two optical archives. (b) Share of the 1,681 deg^2 northern Galactic-plane band inside the reconstructed footprint of the Han et al. 2026 blind TESS TNO search. (c) Blind recovery at S/N >= 10 of injected AT2017gfo-like kilonovae against distance, pooled over seven massive galaxies, at the nucleus and at 1-px offsets; 50% at 34 Mpc. (d) Expected interstellar objects detectable by TESS and missed by every ground survey over Sectors 1-110, for six population and survey models (bootstrap 90% intervals); the kill itself rests on the LINEAR-TESS prior art."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The hub licence notice: VizieR-served journal tables, MPC and other providers keep their own terms. This record ships only identifiers and the project's own computed values."
+  },
+  {
+   "target": "doi:10.1117/1.JATIS.1.1.014003",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Ricker et al. 2015: the TESS mission, source of the full-frame images and coverage geometry (verdicts 2-4)."
+  },
+  {
+   "target": "https://registry.opendata.aws/tess/",
+   "relations": [
+    "uses"
+   ],
+   "reason": "TESS data (MAST/STScI) read from the AWS Open Data copy."
+  },
+  {
+   "target": "https://irsa.ipac.caltech.edu/Missions/wise.html",
+   "relations": [
+    "uses"
+   ],
+   "reason": "IRSA: NEOWISE single-exposure data and AllWISE sources for the verdict 1 recovery, timing and confusion tests."
+  },
+  {
+   "target": "https://ogle.astrouw.edu.pl/",
+   "relations": [
+    "uses"
+   ],
+   "reason": "OGLE: public photometry of OGLE-BLG-ECL-169991, re-timed for verdict 1."
+  },
+  {
+   "target": "doi:10.3847/1538-4365/ab9cae",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Chen et al. 2020: ZTF periodic-variable catalogue (via VizieR J/ApJS/249/18), used to select the 31 plane contact binaries; identifiers only."
+  },
+  {
+   "target": "doi:10.3847/1538-4357/ab822e",
+   "relations": [
+    "uses"
+   ],
+   "reason": "MacLeod & Loeb 2020: runaway relation used for the time-to-merger windows of verdict 1."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/201016221",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Tylenda et al. 2011: V1309 Sco period fit, the check of the time-to-merger relation."
+  },
+  {
+   "target": "doi:10.3847/1538-3881/ac4e98",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Hong et al. 2022: period changes of 14,127 bulge contact binaries; source of the most extreme candidate re-timed here."
+  },
+  {
+   "target": "https://arxiv.org/abs/2611.25024",
+   "reason": "The OGLE Collection of 1.33 million eclipsing and ellipsoidal binaries (November 2026), which names a period-change search for merger precursors; competition for verdict 1."
+  },
+  {
+   "target": "https://arxiv.org/abs/2605.17005",
+   "reason": "Kaminski & Blagorodnova 2026: review of red novae and their progenitors, sceptical of timing-based predictions."
+  },
+  {
+   "target": "https://arxiv.org/abs/2611.18452",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Han et al. 2026: blind TESS search for trans-Neptunian objects over S1-S110 (V50 21.6); the prior art that kills verdict 2. Its stated CCD rule and field count are used to reconstruct its footprint."
+  },
+  {
+   "target": "doi:10.1088/0004-6256/149/2/69",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Brown et al. 2015: all-sky survey for bright outer-solar-system objects; prior for how many remain in the plane."
+  },
+  {
+   "target": "https://ssd.jpl.nasa.gov/tools/sbdb_query.html",
+   "relations": [
+    "uses"
+   ],
+   "reason": "JPL Small-Body Database: the 67 TNOs with H < 4.5 used for the plane deficit of verdict 2."
+  },
+  {
+   "target": "doi:10.1093/mnras/stac1443",
+   "relations": [
+    "uses"
+   ],
+   "reason": "GLADE+ galaxy catalogue: selection of the seven massive galaxies of verdict 3 (names only)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2508.18083",
+   "relations": [
+    "uses"
+   ],
+   "reason": "GWTC-4.0 population paper: the binary-neutron-star rate range 7.6-250 per Gpc^3 per yr used in the orphan-kilonova expectation."
+  },
+  {
+   "target": "https://arxiv.org/abs/2603.26871",
+   "reason": "ASAS-SN Rates IV: an all-sky untriggered kilonova null, one of the ground searches that see the same events as TESS."
+  },
+  {
+   "target": "https://arxiv.org/abs/2502.16905",
+   "reason": "TESSELLATE: an untargeted search of every TESS full-frame image; competition for verdict 3."
+  },
+  {
+   "target": "https://minorplanetcenter.net/",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Minor Planet Center: Isolated Tracklet File (TESS code C57), newsletters, MPECs and CBETs behind the LINEAR-TESS prior art of verdict 4."
+  },
+  {
+   "target": "https://arxiv.org/abs/2609.25488",
+   "reason": "Albornoz-Montenegro & Fuentes 2026: TESS interstellar-object yield forecast that recommends reprocessing TESS data; competition for verdict 4."
+  },
+  {
+   "target": "https://arxiv.org/abs/2605.12391",
+   "reason": "Powell et al. 2026: trajectory-agnostic asteroid detection in TESS; context and competition for verdict 4."
+  }
+ ]
+}
