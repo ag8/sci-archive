@@ -1,0 +1,142 @@
+{
+ "title": "TESS's camera-wide optical flashes are sunlit debris 0.5-10 m from the lenses, drifting at 3-8 cm/s (FFI test: 87 of 120 flashes vs 0 of 116 nulls): a veto class, not a discovery",
+ "abstract": "The 122 camera-wide optical flashes that the tess project catalogued in TESS 20-s data (sectors 27-108), in which whole cameras brighten for one or a few 2-s reads, are sunlit debris grains 0.5 to about 10 m in front of the camera lenses, drifting at 3-8 cm/s: micrometeorite spall, a veto class for TESS transient searches rather than a discovery. The method is difference imaging of the raw full-frame images (FFIs) around each flash of the project's own diffuse-flash catalogue. In the FFI the light forms defocused disks, dotted chains and comet-like tracks; disk size gives the distance (d = D f / B). Onboard cosmic-ray mitigation chops each track into one spot per 2-s read boundary, and that clock gives the transverse speed without the distance: 3-8 cm/s for three measured tracks (up to 11 cm/s in an independent remeasurement). The cleanest track approaches on a straight line, its distance falling linearly from 4.0 to 1.7 m in 20 s (0.9% rms), at about 12 cm/s in 3-D. An internal adversarial check (a separate AI agent with its own code) finds transient structure above the null maximum in 87 of 120 flashes with images and 0 of 116 sector-matched null epochs (Fisher p = 2.3e-37); smear rows show the light is optical, and in 29 of the 30 brightest events the 2-s light differs between stamps of one camera. 18 faint or scattered-light flashes carry no positive near-field evidence, and distances are uncertain by about 20%. The TESS operations team described these 'fireflies' in a 2019 poster; new here are the identification of this catalogue, the distances, speeds and 3-D track, the population test and the timing tests. AI agents (Claude Code) did the work; no person reviewed it. Only the project's own computed values are shipped.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.IM"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "physics.space-ph"
+  }
+ ],
+ "keywords": [
+  "TESS",
+  "fireflies",
+  "micrometeoroid debris",
+  "spacecraft environment",
+  "defocus",
+  "onboard cosmic-ray mitigation",
+  "full-frame images",
+  "optical flashes",
+  "transient veto",
+  "internal adversarial check"
+ ],
+ "display": [
+  {
+   "path": "files/figs/fig1_flash_forensics.png",
+   "caption": "What the catalogued flashes look like in TESS full-frame image differences (the project's analysis). (a) Sector 89, camera 3: one grain chopped by onboard cosmic-ray mitigation into one spot per 2-s read; the disks grow from B = 6.0 mm (d = 2.6 m) to 10.9 mm (d = 1.4 m); one spot is missing at the 10-read group boundary. (b) Sector 53, camera 2: a swarm of parallel comet-like tracks. (c) Sector 79, camera 4: two 21-31 mm disks 41 mm apart, a grain 0.5-0.7 m away crossing at 8 deg/s (one of the earlier survey's 'single-read' flashes). (d1, d2) 20-s light per camera for a sequential event (sector 88) and a one-instant event (sector 99). (e) The objective transience statistic R0 for 120 flashes and 153 null epochs; 65 flashes exceed the null maximum. (f) A sector-72 event on all 16 CCDs: arcs, tracks and fringes, no point source. Axes in focal-plane mm."
+  },
+  {
+   "path": "files/figs/fig2_check_flashes.png",
+   "caption": "The adversarial check, with its own code. (a) The sector-89 track with the measured disk diameter B of each spot. (b) 1/B, proportional to distance, against the 2-s read clock: linear to 0.9% rms with the missing spot at t = 16 s, so the grain approaches at constant velocity (distance 4.0 to 1.7 m). (c) The statistic Q for 120 flashes and 116 sector-matched null epochs; 87 flashes and no null exceed the null maximum (37.45, set by an uncatalogued firefly in a null epoch). (d) Recovery of injected 200-px disks and chains. (e) Readout-output changes: virtual columns stay flat while smear rows follow the light, so the light is optical. (f) Fraction of flashes with transient FFI structure against 20-s brightness, for the check's test and the analysis's R0."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The hub licence notice. This record ships only the tess project's own computed values from public TESS data (MAST); no Gaia, ESA, VizieR, SkyBoT or other third-party rows."
+  },
+  {
+   "target": "sci:sha256:831d3e22f68437ff0962610d52aa8efe3759fbeaec272ecb6db9bbed5321c7b1",
+   "reason": "The project's GRB 221009A record. This record uses that burst, which reached all four cameras at one instant, as the simultaneous control of its 20-s timing test.",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "sci:sha256:307be64ddd386185c691dcd6705abab31062f7a3fdf7067376304367da4549e3",
+   "relations": [
+    "supports"
+   ],
+   "reason": "The project's record of trigger-frame and early optical counterparts of GRBs in TESS 200-s FFIs, which vetoes 'fireflies' (swarms of sunlit debris) in its transient search. This record gives that veto its physical basis: distances, speeds and a population test."
+  },
+  {
+   "target": "sci:sha256:ac699be96dadce74b0d6edec11758b35628a6774156b70829ceca54b28b6e387",
+   "reason": "The project's GRB 221221A 'triple flash' record, about compact flashes that are particle charge leaking through onboard cosmic-ray mitigation: a distinct phenomenon from these optical, camera-wide flashes. It vetoes firefly swarms with an all-camera test; this record gives that veto its physical basis."
+  },
+  {
+   "target": "sci:sha256:49d7356e87581a998cfa85380c21f252088fe88b7252cebb5242a099802e41d0",
+   "reason": "The project's fast-flash limits record, which shows that bright isolated flashes in CRM-trimmed TESS stamps are particle charge leaking through onboard cosmic-ray mitigation: distinct from the optical, camera-wide debris flashes of this record."
+  },
+  {
+   "target": "https://tsc.mit.edu/2019/posters/Villasenor_Joel.pdf",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Villaseñor, Vanderspek & TESS Operations Team 2019, TESS Science Conference II poster 'Fireflies and caterpillars: the morphology and statistics of micrometeorite events on TESS': the TESS team's model of sunlit micrometeorite spall, thin-lens defocus, straight-line paths in shadow and 9-spot CRM clusters. This record reaches the same picture independently and adds measured distances, speeds, a 3-D track and the population test; the poster's hint of higher rates far from Earth is not reproduced (KS p = 0.91)."
+  },
+  {
+   "target": "doi:10.1088/2041-8205/713/2/L87",
+   "reason": "Jenkins et al. 2010 (Kepler pipeline overview): Kepler's 'Argabrightenings', attributed to sunlit dust from micrometeorite hits, the Kepler analogue."
+  },
+  {
+   "target": "https://arxiv.org/abs/2611.16548",
+   "reason": "Euclid DR1 spacecraft performance at L2: reports meteoroid impacts (abstract only read)."
+  },
+  {
+   "target": "doi:10.1117/1.JATIS.1.1.014003",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Ricker et al. 2015: the TESS mission, source of all data."
+  },
+  {
+   "target": "doi:10.1117/12.2233418",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Jenkins et al. 2016: the SPOC pipeline, whose full-frame images, 20-s target pixel files and quality flags are used."
+  },
+  {
+   "target": "https://registry.opendata.aws/tess/",
+   "relations": [
+    "uses"
+   ],
+   "reason": "TESS data (MAST/STScI) read from the AWS Open Data copy."
+  },
+  {
+   "target": "doi:10.1088/0004-637X/809/1/77",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Sullivan et al. 2015: TESS camera optics (10.5-cm entrance pupil, f/1.4) used for d = D f / B."
+  },
+  {
+   "target": "https://ascl.net/2003.001",
+   "relations": [
+    "uses"
+   ],
+   "reason": "tess-point (Burke et al. 2020): focal-plane geometry."
+  },
+  {
+   "target": "https://ui.adsabs.harvard.edu/abs/2006ASPC..351..367B",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Berthier et al. 2006: SkyBoT, used for the known-object check at the sector-89 flash (reply not shipped; the README gives the re-fetch query)."
+  },
+  {
+   "target": "https://ssd.jpl.nasa.gov/horizons/",
+   "relations": [
+    "uses"
+   ],
+   "reason": "JPL Horizons: TESS orbit for the Sun, Earth and Moon angles."
+  },
+  {
+   "target": "https://heasarc.gsfc.nasa.gov/W3Browse/fermi/fermigtrig.html",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Fermi GBM trigger catalogue (HEASARC): chance rate of the catalogue's two GBM coincidences."
+  }
+ ]
+}
