@@ -1,0 +1,190 @@
+{
+  "title": "Gaia DR4 planted orbiting signals, one run: measured kappa level errors raised the raw scan-flag rate by about 2 percentage points; the 13 of 19 count stays unsettled (pre-registered plan (d2) result)",
+  "abstract": "Genuine orbiting two-clock signals planted into copies of real Gaia DR4 epoch astrometry trip the route's scan-angle sector test slightly more often when they carry the kappa level errors measured in the gaia project's 19 counted detections: KAPPA EFFECT SEEN under both words. The paired increment dK is 0.0211 (90% band 0.0074 to 0.0337), about 2 percentage points, on the raw test and 0.0107 (0.00195 to 0.0218) on the calibrated test, and 0.0695 (0.0259 to 0.114) raw for the five largest measured errors. The count question stays open: with the errors, the chance of 13 or more raw flags among the 19 is 0.0199 (0.0023 to 0.0921; 0.0106 without), between the frozen lines 0.01 and 0.10, so the primary RAW word is INCONCLUSIVE; the CALIBRATED word (8 of 19) is a soft LOOK-ALIKE ALREADY WITHOUT KAPPA ERRORS that restates the assumed host mix and says nothing about genuine signals or kappa errors. Method: 276 Keplerian plants per arm in 28 hosts without a detection, run through the frozen route with and without one of the 19's one-level (V1P) error triplets; pre-registered plan (d2) (f638cbf6), one run on 12 December 2026; all gates of both arms passed, and the copies were audited and deleted. Caveats: beforehand the plan rated SEEN 0.15, and no-effect simulations read SEEN falsely in up to about 0.1 of runs per word; the planted errors moved plant fits less than the 19's errors moved their own, so dK may be low; only level errors were planted, and no plant reaches the 19's two brightest systems or the five at 56-81 mas; the positive-control arm failed its pilot gate and was dropped. Exploratory and non-binding: the binding v1.6 result (GO, 11 CLAIM, 9 TENTATIVE; a45851cd) and its counts are unchanged; after a kappa zero-level check (30f34aaf) the project no longer regards K26-J2333+6150 as a supported detection. AI agents did all the work; no person reviewed it.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    }
+  ],
+  "keywords": [
+    "result",
+    "pre-registered analysis",
+    "Gaia DR4",
+    "epoch astrometry",
+    "eclipsing binaries",
+    "2+2 quadruple stars",
+    "photocentre",
+    "planted signals",
+    "injection and recovery",
+    "scan angle",
+    "kappa errors",
+    "kappa zero level",
+    "exploratory analysis",
+    "frozen analysis plan"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:f638cbf6db4664a21d36539cd8fedfec2bdedbd0b6f384a8dd4eb017dd9f948a",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The pre-registration of plan (d2), whose run this record reports: the frozen design, reading rule, predictions and power study, the words and their meanings, and the commitments the result is checked against."
+    },
+    {
+      "target": "sci:sha256:ed738392f55c393187650de2367354bd11b62daae07a052dcc4e922f4ad25a06",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Version 2 of the hub's result record of plan (d): its stage M stopped NOT RUN on a rounding-tolerance bug of the build check before any plant reached the route, which is why plan (d2) exists; its NOT RUN is not a finding about kappa and is not combined with this reading. Also used for the form of this record and for the size of the GL0.json file that plan (d2) reproduced byte for byte."
+    },
+    {
+      "target": "sci:sha256:971cc6a290b65801e21963e5e814c4cd8a06a27705936ac5e6180b9d54e8d7e6",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The pre-registration of plan (d), the parent plan: plan (d2) is plan (d) with one build-check tolerance corrected, and its design, rule and predictions are carried over from it."
+    },
+    {
+      "target": "sci:sha256:a45851cd7644d23c421f7d77a2ad25339a36277c64c6546415e1046362127682",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The full-list binding v1.6 result notice, quoted in the binding block with the standard K26-J2333+6150 sentence; its registered result and counts are unchanged, and no outcome of this test can change them."
+    },
+    {
+      "target": "sci:sha256:30f34aafd8fc3e61886c096c953c0bb49b28e9f9c6f4f64f3b37c25b1e459546",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The parent record (post hoc checks of the 20 binding detections): the source of the kappa zero-level finding in the standard sentence and of the one-level (V1P) level terms of the 19 counted detections that arm O planted; the label V1R comes from its Section 3.1."
+    },
+    {
+      "target": "sci:sha256:89d90039932390ee5e7318398af8efd7ec80f9efd8f87e62dc0995531c5b8ec6",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Addendum 1 to the parent: the source of the overlap clause of the standard K26-J2333+6150 sentence and of the exact values quoted after it (its Sections 4.3 and 7)."
+    },
+    {
+      "target": "sci:sha256:92d6c855c2fddb262da01ae4fa9dea7bed8dc840c2569de4e8197cfcee3d755f",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The result record of follow-up (b), the earlier planted test, mentioned as context: its run was ruled NOT READ, and its outputs were design input only for this test. Its printed word is not used."
+    },
+    {
+      "target": "sci:sha256:7ffb8c975c818af1d086612ae453df8ea343f21588513da6803d9dee31546e5c",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The pre-registration of follow-up (b): the source of the 114 L5 hosts, the registered route command and the stage-L terms that plan (d2) keeps for stage M (Section 9)."
+    },
+    {
+      "target": "sci:sha256:0996dc8b2be2e3232ed76f38be627da7fe319befc54ea3f82a4f1027ba403cb0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Addendum 2 (v2) to the parent: its Part A is NOT READ and is not used as a finding; the plan takes from it only the method (the 19's FAL-1 motion rule and the parser's metric definitions). Its Section 16 is cited as a data source: the project's own eclipse ephemerides, the clocks of the three counted detections outside the TGV set (Section 9)."
+    },
+    {
+      "target": "sci:sha256:dd62d48d6745fad41a66eef391a45f6508c456e962a5ffec18745946ce262454",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub's record of exploratory follow-ups of late addendum L5: the source of the L5 hosts without a detection into which stage M planted its signals, and of the acquisition details of their Gaia DR4 data."
+    },
+    {
+      "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The two-clock pre-registration (plan v1.6): the method, the categories CLAIM and TENTATIVE, and the late addendum L5 whose registered route and hosts stage M used."
+    },
+    {
+      "target": "sci:sha256:d4603e7861a399311a18f43d69e510e76e8a1f083ca992420cd5f00b90e23201",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The project's twoclock package record: the route whose scan-angle sector test defines the flags of this test and which stage M ran on the planted copies."
+    },
+    {
+      "target": "sci:sha256:c298c631d7185d19abb90437592ed3d0f45c9e33a0b2bbb1a8598e2c6c1fa5c2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The project's ZTF census of 2+2 candidates: the source of the L5 hosts and of their eclipse clocks."
+    },
+    {
+      "target": "sci:sha256:0ea199b3813781c133258d9910905bb0d538133f6fef069f7281881cbc8eb0bf",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The project's calibrated eclipse ephemerides: the eclipse clocks of the 16 TGV systems among the detections whose scan flags form the observed side (13 of 19)."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms, outside the CC BY 4.0 grant of this record, which ships no Gaia value."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks for the Gaia data into which the test planted its signals (Section 9)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023, A&A 674, A1), cited as ESA asks (Section 9)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2612.06191",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR4 summary paper (Gaia Collaboration 2026, Gaia Data Release 4. Content and Properties), cited as ESA asks for the Gaia DR4 epoch astrometry and photometry the test used (Section 9)."
+    },
+    {
+      "target": "https://www.cosmos.esa.int/web/gaia/dr4-papers",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ESA's Gaia DR4 papers page, which lists the DR4 summary paper that ESA asks to be cited for DR4 data (Section 9)."
+    },
+    {
+      "target": "doi:10.1088/1538-3873/aaecbe",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Bellm et al. 2019 (PASP 131, 018002), the Zwicky Transient Facility: the L5 hosts' eclipse clocks were derived by the project from ZTF data (Section 9); no ZTF value is shipped."
+    },
+    {
+      "target": "doi:10.1088/1538-3873/aae8ac",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Masci et al. 2019 (PASP 131, 018003), the ZTF science data system, cited with the ZTF acknowledgement (Section 9)."
+    },
+    {
+      "target": "doi:10.1117/1.JATIS.1.1.014003",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Ricker et al. 2015 (JATIS 1, 014003), the TESS mission: the eclipse clocks of the 16 TGV detections were derived by the project from TESS light curves (Section 9); no TESS data are shipped."
+    }
+  ]
+}
