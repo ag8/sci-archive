@@ -1,0 +1,168 @@
+{
+  "title": "Gaia DR4 own-host fake-clock test, second read: the raw scan-angle flags of the 19 counted two-clock detections read SIGNAL-TIED (soft, fragile, near its line); the calibrated word is INCONCLUSIVE",
+  "abstract": "Second read of the gaia project's own-host fake-clock test (amended pre-registration 6f95f51c; first pre-registration 2dd0f00e). Each host's own no-signal flag share, measured with fake eclipse clocks and calibrated on the evaluable reference hosts, replaced the share 0.342 that plan (d2) assumed (f638cbf6, a5bf7637). Primary word (RAW; 13 of the 19 counted Gaia DR4 two-clock detections trip the scan-angle sector test): SIGNAL-TIED (soft), with P_hi_O 0.00493 [0.000255, 0.0424], P_hi_R 0.00183 [9.75e-05, 0.0168] and mean h 0.296 [0.247, 0.348]. The word is fragile. Host-flag odds 1.18 times higher for all 19 would reach its line. It holds under every fill tried for the 3 systems that cannot be measured (one lands on the line), but becomes INCONCLUSIVE if the host share grows with signal strength, which the much weaker reference hosts can neither support nor rule out. The frozen word stands as read. It also rests on departure 2 (real in-eclipse transits left out of the fake fits): with them kept, the numbers would read INCONCLUSIVE. Secondary word (CALIBRATED, 8 of 19): INCONCLUSIVE (P_hi_O 0.0742); the d2 words stand, now with a measured host mix in place of the assumed 0.342. G-REF fails in the same direction: the reference hosts flag 64 times against 51.2 predicted, so the per-system labels are uncalibrated. Post hoc: real clocks flag about 1.25 times what fake clocks predict on the reference hosts and about 3.3 times on the 19 (about 2.3 times on the word's calibrated scale). But the 19 are much stronger signals (snr 5.03 to 47.8, against a reference maximum of 10.87), so signal strength and anything specific to the 19 cannot be separated. R0, G0 (on the retry path), GINV2 (in effect a reproduction check) and gate C (16 of 19 evaluable, 15 needed) passed; a post-read verify confirmed the reading with notes. Exploratory, post hoc, non-binding: the plan (d2) result and the binding v1.6 result are unchanged. AI agents did all the work; no person reviewed it.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    }
+  ],
+  "keywords": [
+    "result",
+    "pre-registered analysis",
+    "Gaia DR4",
+    "epoch astrometry",
+    "eclipsing binaries",
+    "2+2 quadruple stars",
+    "scan angle",
+    "null test",
+    "fake eclipse clocks",
+    "host flag share",
+    "sensitivity analysis",
+    "exploratory analysis",
+    "frozen analysis plan"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:6f95f51c55743258b2c7f3abce88721359cc08929376feaea8f61afc8783b647",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The amended pre-registration of this second read (first read NOT READ; gate GINV2 in place of GINV): its frozen rule, code, words and gates are what this record reads, and its LIVE line opened the read."
+    },
+    {
+      "target": "sci:sha256:2dd0f00ef831cdc0a66366624ba3199fd8b7bc4b7d2221405f7d7fd94aca90d5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The first pre-registration of the own-host fake-clock test: the question, the statistic, the words, gates R0, G0, gate C and G-REF, the positive control and the corrections, among them departure 2 (real in-eclipse transits left out of the fake fits), all kept in the second read."
+    },
+    {
+      "target": "sci:sha256:a5bf7637076cfc330a175ad9717b938acfc9ea0789b09839af9b2e75ce1d509c",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The plan (d2) result: its printed P_hi numbers are what gate R0 reproduces, and its words rest on the assumed host share 0.342 that this read replaces by a measured one; that registered result is untouched."
+    },
+    {
+      "target": "sci:sha256:f638cbf6db4664a21d36539cd8fedfec2bdedbd0b6f384a8dd4eb017dd9f948a",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The plan (d2) pre-registration: the planted-signal statistic (stratum rates of arms R and O, the count lines 13 and 8 of 19, the matched plant sets) that this read re-reads with measured host shares."
+    },
+    {
+      "target": "sci:sha256:a45851cd7644d23c421f7d77a2ad25339a36277c64c6546415e1046362127682",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The binding v1.6 result notice, quoted in the status box; its registered scan-angle values and flags are what gate G0 compares with and what the counts 13 and 8 of 19 come from; it is unchanged by this test."
+    },
+    {
+      "target": "sci:sha256:30f34aafd8fc3e61886c096c953c0bb49b28e9f9c6f4f64f3b37c25b1e459546",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The post hoc checks of the 20 binding detections: the kappa zero-level finding behind the status sentence on K26-J2333+6150, and the measured one-level kappa errors of arm O."
+    },
+    {
+      "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The two-clock pre-registration (plan v1.6): the method, the categories CLAIM and TENTATIVE, and the registered route whose scan-angle sector test defines the flags."
+    },
+    {
+      "target": "sci:sha256:d4603e7861a399311a18f43d69e510e76e8a1f083ca992420cd5f00b90e23201",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The twoclock package record: the route code (scan_angle_withhold, fit_two_clock and the fitters) that the test imports unchanged and pins by sha256."
+    },
+    {
+      "target": "sci:sha256:0ea199b3813781c133258d9910905bb0d538133f6fef069f7281881cbc8eb0bf",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The project's calibrated TESS eclipse ephemerides: a source of the real eclipse clocks of the registered route inputs."
+    },
+    {
+      "target": "sci:sha256:c298c631d7185d19abb90437592ed3d0f45c9e33a0b2bbb1a8598e2c6c1fa5c2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The project's ZTF census of 2+2 candidates: a source of real eclipse clocks of the registered route inputs."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms, outside the CC BY 4.0 grant of this record, which ships no Gaia value."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023, A&A 674, A1), cited as ESA asks."
+    },
+    {
+      "target": "https://arxiv.org/abs/2612.06191",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR4 summary paper (Gaia Collaboration 2026, Gaia Data Release 4. Content and Properties), cited as ESA asks for the DR4 epoch astrometry the second read read."
+    },
+    {
+      "target": "https://www.cosmos.esa.int/web/gaia/dr4-papers",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ESA's Gaia DR4 papers page, which lists the DR4 summary paper ESA asks to be cited."
+    },
+    {
+      "target": "doi:10.1117/1.JATIS.1.1.014003",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Ricker et al. 2015 (JATIS 1, 014003), the TESS mission: some real eclipse clocks were derived by the project from TESS light curves; no TESS data are shipped."
+    },
+    {
+      "target": "doi:10.1088/1538-3873/aaecbe",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Bellm et al. 2019 (PASP 131, 018002), the Zwicky Transient Facility: some real eclipse clocks were derived by the project from ZTF data; no ZTF value is shipped."
+    },
+    {
+      "target": "doi:10.1088/1538-3873/aae8ac",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Masci et al. 2019 (PASP 131, 018003), the ZTF science data system, cited with the ZTF acknowledgement."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202245353",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Holl et al. 2023 (A&A 674, A25): scan-angle dependent signals in Gaia DR3 arise mostly from source structure such as close optical pairs; cited as context for the open cause of the eclipse-tied excess (Section 5), not used as data."
+    }
+  ]
+}
