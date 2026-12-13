@@ -1,0 +1,132 @@
+{
+  "title": "Pre-registration, own-level clone clearance test: would clones of own-level in-eclipse scatter clear far more than 2 of the 11 deciding scan-angle flags of the Gaia DR4 two-clock detections?",
+  "abstract": "Pre-registration; no result. Exploratory, post hoc, non-binding. In the eclipse-tied term clearance read (2c539f9d), the in-eclipse scatter term V cleared only 3 of the 13 raw scan-angle flags of the 19 counted Gaia DR4 two-clock detections, and 2 of the 11 whose hosts have strict own-host fake clock pairs. This test asks whether own-level scatter accounts for so few: if each flag were only in-eclipse scatter of its own better shape, at its own fitted level, on its own host noise, would clones clear far more than 2 of 11? The observed count is already known; the test is blind only to the clone clearance. Two synthetic calibration worlds whose truth is own-level scatter showed that the clones over-predict clearance: world 1 E 28.84 against 21 of 60 (ratio 0.728; unscaled, a false BEYOND); world 2, with fresh seeds and a HOLDS criterion written before it ran, ratio 0.713, 90 % interval [0.518, 0.932], HOLDS. So every clone rate is multiplied by 0.728; E is their sum and P = P(K <= 2). Words, first match: NOT READ; NOT READABLE; BEYOND MODELLED SCATTER (P <= 0.01 and E - 2 >= 3); NOT DISTINGUISHED FROM OWN SCATTER (P >= 0.1); INCONCLUSIVE. FIRM needs the same word at the scaled band ends, under a systematic band, with every rate x 0.5187 and x 0.9534, and a ladder gate; the unscaled word prints beside, labelled as biased toward BEYOND. At 11 flags with count 2, scaled rates gave no false BEYOND in either world (unscaled: 21 % and 30 %). Expected reach: BEYOND needs the clones of the 9 scatter-asking flags to clear at about 0.88 or more; NOT DISTINGUISHED or INCONCLUSIVE are likely, almost always soft. The factor carries to real hosts by assumption only. Frozen 13 Dec 2026, 18:29:54 UTC (25 files), before any release data of this test were read; the dry pass ran on synthetic hosts only. A fourth look at the same 19; registered results untouched. AI agents did all the work; no person reviewed it.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    }
+  ],
+  "keywords": [
+    "pre-registration",
+    "Gaia DR4",
+    "epoch astrometry",
+    "eclipsing binaries",
+    "2+2 quadruple stars",
+    "scan angle",
+    "in-eclipse scatter",
+    "clone simulation",
+    "calibration",
+    "over-prediction",
+    "exploratory analysis",
+    "frozen analysis plan"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:2c539f9d8a19b55a3e92a9f239f440b662d9dad625164601e8de382c80bc78a3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The eclipse-tied term clearance result: V clears 3 of the 13 raw flags (2 of the 11 of this deciding set), the observed count this test takes as known (Section 1)."
+    },
+    {
+      "target": "sci:sha256:413ede5ad5fe2a7c0e46c534b48d8d1a3875d99ada4f9e3aca11f049c26adfe1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The eclipse-tied term clearance pre-registration: the frozen term V, its designs and code, copied byte for byte into code/ext and used unchanged."
+    },
+    {
+      "target": "sci:sha256:4101751cb01a4c4961aa7c68bb3a01d55e439e01155952a9836b663e5b1a999a",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The second read of the own-host fake-clock test: the SIGNAL-TIED (soft, fragile) word on the 13 raw flags behind the term clearance question."
+    },
+    {
+      "target": "sci:sha256:6f95f51c55743258b2c7f3abce88721359cc08929376feaea8f61afc8783b647",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The pre-registration of that second read: the own-host fake clock pairs, regeneration and v2 code that route N2 reuses and pins."
+    },
+    {
+      "target": "sci:sha256:a45851cd7644d23c421f7d77a2ad25339a36277c64c6546415e1046362127682",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The binding v1.6 result: the 19 counted detections and their registered scan-angle flags; unchanged by this test."
+    },
+    {
+      "target": "sci:sha256:d4603e7861a399311a18f43d69e510e76e8a1f083ca992420cd5f00b90e23201",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The twoclock package record: the 24 package files pinned by sha256 in frozen/EXTERNAL_SHA256.txt."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms, outside the CC BY 4.0 grant of this record, which ships no Gaia value."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks (Section 14)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023, A&A 674, A1), cited as ESA asks (Section 14)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2612.06191",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR4 summary paper (Gaia Collaboration 2026, Gaia Data Release 4. Content and Properties), cited as ESA asks for the DR4 epoch astrometry the run reads (Section 14)."
+    },
+    {
+      "target": "https://www.cosmos.esa.int/web/gaia/dr4-papers",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ESA's Gaia DR4 papers page, which lists the DR4 summary paper ESA asks to be cited (Section 14)."
+    },
+    {
+      "target": "doi:10.1117/1.JATIS.1.1.014003",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Ricker et al. 2015 (JATIS 1, 014003), the TESS mission: some eclipse clocks and kappa weights were derived by the project from TESS light curves; no TESS data are shipped."
+    },
+    {
+      "target": "doi:10.1088/1538-3873/aaecbe",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Bellm et al. 2019 (PASP 131, 018002), the Zwicky Transient Facility: some eclipse clocks were derived by the project from ZTF data; no ZTF value is shipped."
+    },
+    {
+      "target": "doi:10.1088/1538-3873/aae8ac",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Masci et al. 2019 (PASP 131, 018003), the ZTF science data system, cited with the ZTF acknowledgement."
+    }
+  ]
+}
