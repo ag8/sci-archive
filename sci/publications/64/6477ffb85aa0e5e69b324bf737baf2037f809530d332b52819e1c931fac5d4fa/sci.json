@@ -1,0 +1,105 @@
+{
+ "title": "TESS 20-s cosmic-ray rates rise 5- to 34-fold on all 16 CCDs in the solar particle events of GLE 73-77, and the GLE-77 shock pulse is a second focal-plane-wide particle storm besides GRB 221009A",
+ "abstract": "TESS's ground pipeline lists the pixels it corrected for cosmic rays in every 20-s target pixel file. Counting these events over all 20-s stamps gives a 20-s particle-rate record on all 16 CCDs for sectors 27-108 (2020-2026; 159,552 files). An adversarial check run by the TESS project's AI agents found that all five ground-level enhancements (GLEs) of this period, GLE 73 (2021-10-28) to GLE 77 (2025-11-11), appear as rate rises on all 16 CCDs together, first flagged within 15 min of the GOES >100 MeV proton onsets listed by NASA's DONKI. The highest 1-min rate within 3 h is 5 to 34 times the pre-onset level. On 2025-11-12, as the GLE-77 shock approached (DONKI: at L1 at 18:52 UTC), TESS, upstream of Earth, recorded a 17-min energetic-storm-particle pulse: 64,663 events against 39,139 expected, a 1.55- to 1.77-fold rise on every CCD (z 20.5-27.1), with no pointing change, no light and no quality flag. GOES-19 protons at 25.9-35.2 and 83-101 MeV peak at the same time, and TESS's smear rows, a second channel, show the pulse. It is a second focal-plane-wide particle storm besides GRB 221009A, which remains the only gamma-ray storm. The project's survey of the same data had called GRB 221009A the only such storm: it labelled this pulse 'localized_sky' and missed all five GLE onsets, because its centred running median absorbs slow rises (a selection effect its note mentions but its headline claims did not carry). These findings come from the check that overturned that claim and have had no second independent check; their timing agrees with GOES-19, OMNI and DONKI. They add no solar physics: dedicated particle monitors measure these events, and earlier project analyses had already seen solar-particle rate rises. The practical use is a list of solar-particle intervals for TESS fast-transient searches. AI agents (Claude Code) did all the work; no person reviewed it. Only public-domain tables and the project's own values are shipped.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5109"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "physics.space-ph"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.IM"
+  }
+ ],
+ "keywords": [
+  "TESS",
+  "cosmic-ray tables",
+  "solar energetic particles",
+  "ground-level enhancement",
+  "GLE 73",
+  "GLE 77",
+  "energetic storm particles",
+  "interplanetary shock",
+  "GOES-19 SGPS",
+  "OMNI",
+  "DONKI",
+  "space weather",
+  "detector particle background",
+  "selection effect",
+  "adversarial check"
+ ],
+ "display": [
+  {
+   "path": "files/fig1_gle_onsets.png",
+   "caption": "TESS 20-s cosmic-ray event rate summed over all 16 CCDs (1-min means of the events SPOC flagged in all 20-s target pixel files), divided by its pre-onset median, from 2 h before to 3 h after each reference time t0 (dashed orange line). Panels 1-5: the ground-level enhancements GLE 73-77; t0 is the GOES >100 MeV proton onset listed by NASA's DONKI. Panel 6: the energetic-storm-particle pulse at the GLE-77 shock (t0: shock at L1, DONKI); its pre-shock level is already about 6 times the level before the GLE. Panel 7: GRB 221009A for scale (t0: Fermi GBM trigger; native 20-s cadences). The GLE 76 panel starts 31 min before t0, after a data gap. Figure made by the project's adversarial check; values in files/gle_rate_profiles.csv."
+  },
+  {
+   "path": "files/fig2_s98_esp_pulse.png",
+   "caption": "The GLE-77 shock pulse on 2025-11-12. From top: TESS 20-s cosmic-ray events per 20-s cadence (1-min means over 2,438 stamps); GOES-19 SGPS protons at 25.9-35.2 MeV and 83-101 MeV (5-min averages, protons per cm2 s sr keV); OMNI magnetic field strength, time-shifted to the bow-shock nose; the SYM-H index. Dashed orange: interplanetary shock at L1 (ACE and DSCOVR, DONKI) at 18:52 UTC; dotted grey: SYM-H sudden commencement at about 19:17. The TESS rate rises as the shock approaches, peaks at 19:09-19:16 and drops at 19:17-19:18. Figure made by the project's adversarial check; values in files/s98_*.csv."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The hub licence notice. This record names SOHO/ERNE (one ratio from the project's catalogue is quoted in prose) and ships no ERNE data; the shipped GOES-19, OMNI and DONKI extracts are US government data, and the TESS values are the project's own."
+  },
+  {
+   "target": "sci:sha256:831d3e22f68437ff0962610d52aa8efe3759fbeaec272ecb6db9bbed5321c7b1",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The project's GRB 221009A (BOAT) cosmic-ray record: the gamma-ray side of the same check (the BOAT is the only gamma-ray storm in TESS 20-s data) and the BOAT numbers used here for scale. That record names the GLE-77 shock pulse in one line; this record gives it and the GLE onsets in full."
+  },
+  {
+   "target": "sci:sha256:49d7356e87581a998cfa85380c21f252088fe88b7252cebb5242a099802e41d0",
+   "reason": "The project's fast-flash limits from TESS 20-s data. Distinct: it is about optical flashes and single-read particle hits, not particle rates."
+  },
+  {
+   "target": "sci:sha256:ac699be96dadce74b0d6edec11758b35628a6774156b70829ceca54b28b6e387",
+   "reason": "The project's GRB 221221A triple-flash record (exploratory null), which treats onboard cosmic-ray mitigation of particle charge. Distinct from this record."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202142855",
+   "reason": "Papaioannou et al. 2022 (A&A 660, L5): GLE 73 on 28 October 2021, the first GLE of solar cycle 25."
+  },
+  {
+   "target": "https://arxiv.org/abs/2505.09180",
+   "reason": "Papaioannou et al. 2025: the high-energy protons of GLE 74 on 11 May 2024."
+  },
+  {
+   "target": "https://arxiv.org/abs/2602.12507",
+   "reason": "Gopalswamy et al. 2026: the 2024 June 8 GLE (GLE 75)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2611.02962",
+   "reason": "Jarry et al. 2026: relativistic protons on 21 November 2024 from a far-side flare at 17:55 UTC (the event this record, following the project's check, calls GLE 76)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2601.19289",
+   "reason": "Sargsyan & Chilingarian 2026: GLE 77 on 11 November 2025 after an X5.1 flare, recorded by neutron monitors and SEVAN detectors."
+  },
+  {
+   "target": "https://arxiv.org/abs/2601.22807",
+   "reason": "Thakur et al. 2026: GLE 77 in polar gamma-ray detectors, neutron monitors and GOES-18 protons; prompt peak at 10:38 UT."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202557965",
+   "reason": "Jarry et al. (SOHO-ERNE catalogue of >100 MeV proton events, 1996-2024): dedicated particle monitors already measure these events, so the TESS records add no solar physics."
+  },
+  {
+   "target": "doi:10.1117/12.2232078",
+   "reason": "Crowley et al. 2016: Gaia CCD charge-transfer diagnostics jump at Earth-directed solar events. Prior art for astronomical CCDs responding to solar particle events."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202346679",
+   "reason": "Grimani et al. 2023 (A&A 677, A45): the Solar Orbiter Metis coronagraph flags particle-hit pixels on board, and its team studied galactic and solar particles in those counts. Prior art for using an imager's own cosmic-ray flags as a particle monitor."
+  }
+ ]
+}
