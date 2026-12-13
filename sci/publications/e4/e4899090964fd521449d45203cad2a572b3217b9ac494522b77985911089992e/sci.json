@@ -1,0 +1,160 @@
+{
+ "title": "Gaia two-clock method notes: DataLink refused RAW and INDIVIDUAL (HTTP 500); TESS-only eclipse-time errors 2-4x too small at Gaia epochs (26 systems, not 97); pre-DR4 re-timing null (6 of 87)",
+ "abstract": "Three method notes from our Gaia DR4 two-clock project (eclipse-indexed astrometry of 250 candidate 2+2 quadruple stars), each found and independently checked by AI agents before DR4 opened and none reported in full in an earlier record. (1) On 20 November 2026 the Gaia archive's DataLink service answered HTTP 500 for the old data-structure names RAW and INDIVIDUAL ('deprecated'; renamed on 14 October 2026) and HTTP 200 for DATAMODEL_GAIA and DATAMODEL_STANDARD. astroquery 0.4.11, then the latest stable release, failed with its default and worked only with data_structure='DATAMODEL_GAIA' passed explicitly; ESA's gaiasupdate DataLink helper would fail too (a hard-coded result-file name; read from its source, not run). Not re-tested since DR4 opened. (2) Eclipse times projected back from TESS alone to the 2014-2018 Gaia epochs had errors about 2-4 times too small as first delivered: against independent earlier eclipse times (season anchors from Gaia DR3 G, ASAS-SN and ZTF), 16.5-20 % fell beyond 3 sigma where 0.3 % is expected. A per-class calibration on 619 anchors (added floors of 15.8-29.9 min) gives 73 / 89 / 5.7 % within 1 / 2 / beyond 3 sigma, cross-validated by system; with it, 26 systems, not the 97 first claimed, have both clocks timed to better than 0.1 eclipse duration at 2016.5. (3) Before DR4, the frozen re-timing check on real Gaia DR3 G photometry found 6 tensions among 87 decided eclipse clocks, against 4.8-5.6 expected from the frozen timing model, so its errors are not grossly underestimated. On the 70 clocks with no Gaia anchor in the model, errors 2x too small are not excluded (P 0.17-0.23) and 3x is disfavoured (P 0.07; 0.016 with 8 more such clocks); |z| does not grow with the number of in-eclipse points. Shipped: aggregate tables, two figures and the build script; no Gaia value or source identifier. No person reviewed the work. Gaia data: ESA/Gaia/DPAC, CC BY-NC 3.0 IGO.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.IM"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  }
+ ],
+ "keywords": [
+  "Gaia archive",
+  "DataLink",
+  "astroquery",
+  "Gaia DR3",
+  "Gaia DR4",
+  "eclipse timing",
+  "ephemerides",
+  "uncertainty calibration",
+  "2+2 quadruple stars",
+  "eclipsing binaries",
+  "TESS",
+  "null result"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The project's pre-registration of the Gaia DR4 two-clock test: the re-timing check of note 3 is its frozen stage-03 CLAIM condition (a tension makes a detected target TENTATIVE)."
+  },
+  {
+   "target": "sci:sha256:0ea199b3813781c133258d9910905bb0d538133f6fef069f7281881cbc8eb0bf",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The project's published calibrated eclipse-ephemeris catalogue. Its Section 1 gives only the calibrated count of 26 systems from the TESS-only ephemerides; note 2 reports the under-coverage, the calibration and the withdrawn count of 97 behind it. Its Gaussian-process timing model with Student-t errors is the frozen timing model tested in note 3."
+  },
+  {
+   "target": "sci:sha256:cf1053056179832366aebc86bfde609b6116e195d65b701e498c8ce99680c8f9",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The project's scan-law and data-access tools record, which lists 'a note on DataLink HTTP 500 answers' among results it does not cover; note 1 is that note."
+  },
+  {
+   "target": "sci:sha256:c96fcdac8103fb0be6244936711ac3b6e96d81cbf440b310b8f8f508ebea52e4",
+   "relations": [
+    "uses"
+   ],
+   "reason": "A published project record (Section 3.3) reporting a later, different DataLink failure: on 7 December 2026 DR4 DATAMODEL_STANDARD epoch-photometry requests answered HTTP 500 while DATAMODEL_GAIA requests were served."
+  },
+  {
+   "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms, outside the CC BY 4.0 grant of this record, which ships only the project's own aggregate statistics."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.02808",
+   "relations": [
+    "uses"
+   ],
+   "reason": "de Bruijne et al. 2026, the Gaia DR4 archive paper: describes DataLink products and astroquery access after the release; the closest published work to note 1."
+  },
+  {
+   "target": "doi:10.3847/1538-4365/aca65f",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Shan et al. (arXiv:2111.06678), TESS timings of 31 hot Jupiters: archival ephemerides projected forward to TESS were offset by a median 17.8 min (3.6 sigma), attributed mostly to underestimated ephemeris uncertainty; the closest published analogue of note 2, which projects TESS ephemerides backward."
+  },
+  {
+   "target": "doi:10.3847/1538-4365/ac5458",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Kostov et al. 2022 (K22): source of 97 of the 250 candidate 2+2 quadruples and their starting ephemerides."
+  },
+  {
+   "target": "doi:10.1093/mnras/stad2947",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Kostov et al. 2024 (K24): source of 101 of the candidates and their starting ephemerides."
+  },
+  {
+   "target": "https://arxiv.org/abs/2510.27470",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Kostov et al. 2025 (K25): source of 52 of the candidates; its eclipse times checked the project's TESS timings."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/201629272",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016), cited as ESA asks for the Gaia DR3 data behind notes 1-3."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202243940",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023), cited as ESA asks."
+  },
+  {
+   "target": "doi:10.1117/1.JATIS.1.1.014003",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Ricker et al. 2015, the TESS mission: the ephemerides of note 2 were fitted from TESS light curves; no TESS value is shipped."
+  },
+  {
+   "target": "doi:10.1088/0004-637X/788/1/48",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Shappee et al. 2014, ASAS-SN: Sky Patrol light curves behind the ASAS-SN season anchors of note 2."
+  },
+  {
+   "target": "doi:10.1088/1538-3873/aa80d9",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Kochanek et al. 2017, the ASAS-SN light-curve server."
+  },
+  {
+   "target": "https://arxiv.org/abs/2304.03791",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Hart et al. 2023, ASAS-SN Sky Patrol V2.0, the service the ASAS-SN light curves came from."
+  },
+  {
+   "target": "doi:10.1088/1538-3873/aaecbe",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Bellm et al. 2019, the Zwicky Transient Facility: light curves behind the ZTF season anchors of note 2."
+  },
+  {
+   "target": "doi:10.1088/1538-3873/aae8ac",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Masci et al. 2019, the ZTF science data system."
+  }
+ ]
+}
