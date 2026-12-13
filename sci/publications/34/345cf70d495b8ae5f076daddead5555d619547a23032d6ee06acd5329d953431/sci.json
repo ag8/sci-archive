@@ -1,0 +1,167 @@
+{
+  "title": "SPHEREx forced photometry of nearby galaxies: single-band spikes defeat both blind transient tests tried (NO-GO as built), but a visit-median statistic lowers the false-positive floor",
+  "abstract": "Feasibility test on real data. AI agents (Claude Code) of the tess project tested whether public NASA SPHEREx Level-2 images (0.75-5 µm) could discover dust-obscured transients in nearby galaxies blindly, as a spectral successor to Spitzer's SPIRITS survey. They forced-photometered a 9 × 9 grid spanning ±R25 in six galaxies at 3.5-8.6 Mpc (M101, M51, M81, M83, NGC 253, NGC 6946) in every covering exposure from May 2025 to October 2026: 486 positions, 188,244 measurements, 172,056 after cuts. A per-measurement test finds 2.5-4.1 times more brightenings than fades at 4-6σ, but they are single-band spikes: 56% of those above 5σ carry the cosmic-ray flag (3.3% overall), and the other bands of the same visit sit at a median z of 0.05. The gate's coherence test, the mean z of a visit, inherits the spikes: 17,593 position-visits beat a day-shuffle null by only 4-8% (at most 2.6 null standard deviations), and by at most 3.5% against a null that keeps survey seasons. Injected events of 3-5σ per band are recovered, but the null's largest visit mean is about 6,000, and events added at 1,200 µJy or more raise the null as much as the data. The project's verdict was NO-GO. The hub's independent check, with its own code, reproduced every number and found that the floor belongs to the statistic: with the visit median, the null expects 0.3 visits above 5 in 17,593 (real: 2, both artefacts), and flat events of 600, 1,200 and 3,000 µJy added to the photometry pass that threshold in 53%, 82% and 94% of cases; the median also shows an uncharacterised coherent excess of about 20 visits above 2. So the NO-GO holds for the two tests run, not for blind SPHEREx forced photometry with a robust statistic, which was chosen after seeing the data and not tested on whole disks or with pixel-level injections. Median 5σ per-visit floor: 358 µJy (M_AB -11.4 at 6 Mpc). No person reviewed the work. Data: public SPHEREx images and the project's own photometry.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.HE"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    }
+  ],
+  "keywords": [
+    "SPHEREx",
+    "infrared transients",
+    "obscured supernovae",
+    "nearby galaxies",
+    "forced photometry",
+    "false-positive floor",
+    "day-shuffle null",
+    "spectral coherence",
+    "injection-recovery",
+    "feasibility study",
+    "SPIRITS",
+    "null result",
+    "blind search",
+    "NO-GO",
+    "robust statistics",
+    "independent check"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:97afdffa899e550ffd7ab2a5e78b4b40106e7133901981bd589eab514407932a",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The tess project's Galactic-plane NO-GO for a blind SPHEREx transient search; this record is its extragalactic twin and builds on its framing (false-positive floor, null and injections)."
+    },
+    {
+      "target": "sci:sha256:af7bba5062929c8fa0a6f42a161dd15c00c047ac3cd1aa6fa39399e4c6032a19",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The tess project's SPHEREx afterglow record: its reproduction kit ships spxlib.py (byte-copied here) and the scripts that build the SPHEREx exposure index used by the gate."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The SCI hub's licence notice, followed for the RC3 values looked up through VizieR (quoted, not shipped)."
+    },
+    {
+      "target": "https://irsa.ipac.caltech.edu/Missions/spherex.html",
+      "relations": [
+        "uses"
+      ],
+      "reason": "SPHEREx Level-2 spectral images at IRSA (DR1, doi:10.26131/IRSA678, and Quick Release 3, doi:10.26131/IRSA662), the data measured."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ae2be2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The SPHEREx mission (Bock et al. 2026): detectors, survey and data products."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ab4a01",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Jencson et al. 2019 (arXiv:1901.00871): the SPIRITS sample of luminous infrared transients in nearby galaxies and the fraction of nearby core-collapse supernovae missed by optical surveys; the science case this gate tested a SPHEREx successor for."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/aa6978",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Kasliwal et al. 2017 (arXiv:1701.01151): the SPIRITS survey design (190 nearby galaxies in its first year)."
+    },
+    {
+      "target": "doi:10.3847/2041-8213/ae4aa9",
+      "reason": "Karambelkar et al. 2026 (arXiv:2602.07129): SPHEREx spectra of NEOWISE-selected Galactic outbursts; expects SPHEREx spectroscopy of extragalactic transients against bright hosts to be difficult, which this record measures for a blind search. Closest prior work."
+    },
+    {
+      "target": "doi:10.1088/0004-637X/756/2/111",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Mattila et al. 2012 (arXiv:1206.1314): local fraction of core-collapse supernovae missed by optical surveys, used in the yield estimate."
+    },
+    {
+      "target": "https://cdsarc.cds.unistra.fr/viz-bin/cat/VII/155",
+      "relations": [
+        "uses"
+      ],
+      "reason": "RC3 (de Vaucouleurs et al. 1991): D25 diameters against which the grid's R25 values were checked."
+    },
+    {
+      "target": "doi:10.1088/0004-637X/733/2/124",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Shappee & Stanek 2011: Cepheid distance to M101, compared with the distance used."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/aad3b2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Anand et al. 2018: TRGB distance to NGC 6946, compared with the distance used."
+    },
+    {
+      "target": "doi:10.1086/589920",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Herrmann et al. 2008: planetary-nebula distance to M83, compared with the distance used."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/aba045",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Madore & Freedman 2020: JAGB distance to NGC 253, compared with the distance used."
+    },
+    {
+      "target": "doi:10.1088/0004-637X/743/2/176",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gerke et al. 2011: Cepheid distance to M81, compared with the distance used."
+    },
+    {
+      "target": "doi:10.3847/0004-637X/826/1/21",
+      "relations": [
+        "uses"
+      ],
+      "reason": "McQuinn et al. 2016: TRGB distance to M51, compared with the distance used."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202346971",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Csörnyei et al. 2023: Cepheid distance to M51, showing that the M51 distance is debated."
+    },
+    {
+      "target": "doi:10.1051/aas:2000169",
+      "relations": [
+        "uses"
+      ],
+      "reason": "VizieR (Ochsenbein et al. 2000), through which the RC3 diameters were looked up."
+    }
+  ],
+  "display": [
+    {
+      "path": "files/spxspirits_fpgate.png",
+      "caption": "The gate's figure. A: distribution of z, each measurement's excursion from its position's and band's median in units of the robust scatter (clipped at ±8), with a strong positive tail. B: Test A, brightenings against fades by threshold N (ratios 1.7-4.1). C: Test B at T = 3, coherent visits in the real data and in the day-shuffle null, without injection (1.05) and with 100 broadband events of 4σ (1.43) and 200 of 5σ (1.76) per band injected; error bars are the null's standard deviation over 20 shuffles. The panel labels 'DECISIVE' and 'test is powered' are the gate's; the record's independent check limits them (README sections 4 and 9)."
+    }
+  ]
+}
