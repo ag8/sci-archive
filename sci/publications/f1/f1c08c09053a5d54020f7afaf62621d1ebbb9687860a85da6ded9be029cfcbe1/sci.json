@@ -1,0 +1,165 @@
+{
+  "title": "No Lyman-break dropout in SPHEREx among 17 gamma-ray bursts testable at z ≳ 5-7: 0 of 121 SWIR/MWIR visit pairs at 35 positions pass a pre-set rule that flags 66% of injected dropouts at 300 µJy",
+  "abstract": "SPHEREx reads its short-wave (0.75-2.4 µm) and mid-wave (2.4-5 µm) infrared channels in the same exposures, so one visit could flag a gamma-ray burst at z > 5 by its Lyman break: bright in the mid-wave channel, blank in the short-wave one. AI agents (Claude Code) of the tess project tested this on every gamma-ray burst and Einstein Probe or SVOM transient from May 2025 to the end of the public SPHEREx archive (2026-10-17) with a position to 10 arcsec and a SPHEREx exposure within 3 days: 32 bursts and 6 secondary positions, giving 121 simultaneous visit pairs at 35 positions. None passes a rule that, by the analysing agent's account, was written down before the target photometry was inspected but was not registered (mid-wave >= 5 sigma, short-wave < 3 sigma, colour over 2 sigma redder than a beta = 1.3 power law). The rule fires on 2 of 8,146 control pairs, both with artefact-warning flags (0.03 false flags expected). On injections, dropouts are flagged in 22%, 66% and 97% of cases at 150, 300 and 600 µJy; ordinary (beta = 1.0) afterglows in <= 0.4%. Six known afterglows, all published in the project's earlier SPHEREx afterglow record, are recovered with ordinary or slightly red colours and none is flagged. An independent check with its own photometry found 0 rule hits in 139 target pairs and no missing burst, but narrowed the scope: only 17 of the 31 bursts with pairs had a short-wave band at <= 1.0 µm, where a dropout means z >= 5.1-7.2; 9 had only bands where it would mean z >= 12. No burst with z >= 3 had a SPHEREx epoch within 273 h, so there is no real positive control. The median dropout reach is 311 µJy (AB 17.67) and the expected yield 0.01-0.04 dropouts per year: a cheap monitor for future releases, not a discovery channel. Only own computed values are shipped; no CatWISE2020 or Gaia value is redistributed. No person reviewed the work.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.HE"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    }
+  ],
+  "keywords": [
+    "SPHEREx",
+    "gamma-ray bursts",
+    "afterglows",
+    "Einstein Probe",
+    "high-redshift transients",
+    "Lyman-break dropouts",
+    "photometric redshift",
+    "near-infrared photometry",
+    "null result",
+    "injection-recovery",
+    "empirical null",
+    "frozen rule"
+  ],
+  "display": [
+    {
+      "path": "files/figs/fig1_injection.png",
+      "caption": "Injection recovery of the dropout classifier: fraction of injected sources flagged against injected mid-wave (MWIR) brightness, for a true dropout (short-wave blank, beta = infinity), an ordinary afterglow (beta = 1.0) and a blue one (beta = 0.6), with the MWIR 3-sigma detection fraction (dashed). True dropouts are flagged in 22%, 66% and 97% of cases at AB 18.46, 17.71 and 16.95 (150, 300, 600 µJy); ordinary afterglows in at most 0.4%, blue ones never."
+    },
+    {
+      "path": "files/figs/fig2_colourspace.png",
+      "caption": "The decision plane: MWIR significance z_M against the redness significance z_red for all 121 target visit pairs. The candidate box (z_M >= 5 and z_red > 2, shaded) is empty. Stars mark the 11 detection visits of six afterglows already published in the parent record; the six 'naive dropouts' among them (z_M >= 5 with z_S < 3) have z_red below 0 and are correctly not flagged."
+    },
+    {
+      "path": "files/figs/fig3_highz.png",
+      "caption": "First post-burst SPHEREx epoch against redshift for the 17 bursts of the window with z >= 3. None falls in the 72-h dropout window (shaded); the earliest is GRB 260603A at 273 h. Open circles: no post-burst epoch in the archive; crosses: bursts after the archive ends. There is no real high-redshift positive control."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:af7bba5062929c8fa0a6f42a161dd15c00c047ac3cd1aa6fa39399e4c6032a19",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Parent record of the same project (SPHEREx near-infrared afterglow census of gamma-ray bursts and X-ray transients, same images and photometry approach). It reports all six afterglows recovered here (GRB 260120B, GRB 250808A, EP251023a, GRB 251024A, GRB 250716A, GRB 250919A); this record claims no new source and reports the separate dropout test in full."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The SCI hub's licence notice, whose terms for Gaia, CatWISE/IRSA and GCN Circulars this record follows: only identifiers, cited redshift values and own computed values are shipped."
+    },
+    {
+      "target": "https://irsa.ipac.caltech.edu/Missions/spherex.html",
+      "relations": [
+        "uses"
+      ],
+      "reason": "SPHEREx Level-2 spectral images at IRSA (DR1, doi:10.26131/IRSA678; QR3, doi:10.26131/IRSA662), the data measured."
+    },
+    {
+      "target": "doi:10.48550/arXiv.1412.4872",
+      "reason": "SPHEREx science case and survey design (Dore et al. 2014)."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/abd805",
+      "relations": [
+        "uses"
+      ],
+      "reason": "CatWISE2020 catalogue (Marocco et al. 2021): neighbour sources modelled in the fixed-position fits; not redistributed."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/ab7f2a",
+      "reason": "CatWISE Preliminary Catalog (Eisenhardt et al. 2020), cited as IRSA asks for CatWISE."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia DR3 (Gaia Collaboration 2023): neighbour sources modelled in the fixed-position fits; not redistributed."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia mission paper (Gaia Collaboration 2016), cited as ESA asks."
+    },
+    {
+      "target": "https://gcn.nasa.gov/circulars",
+      "relations": [
+        "uses"
+      ],
+      "reason": "GCN Circulars (archive to #46320): event list, positions, the completeness cross-check and the redshifts cited per row in event_summary.csv and highz_coverage.csv."
+    },
+    {
+      "target": "https://gcn.nasa.gov/circulars/41305",
+      "relations": [
+        "uses"
+      ],
+      "reason": "VLT/X-shooter: r-band detection of GRB 250808A in the acquisition image, which places any Lyman break blueward of the red edge of the r band (about 0.69 µm), i.e. z below about 4.7."
+    },
+    {
+      "target": "https://www.wis-tns.org/object/2025rhc",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Transient Name Server entry of AT 2025rhc (GOTO25eyp): the optical position used for GRB 250716A (fetched 2026-11-21); not redistributed."
+    },
+    {
+      "target": "https://swift.gsfc.nasa.gov/archive/grb_table/",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Swift GRB table: redshift source for some of the z >= 3 bursts in highz_coverage.csv."
+    },
+    {
+      "target": "https://ssd-api.jpl.nasa.gov/sb_ident.api",
+      "relations": [
+        "uses"
+      ],
+      "reason": "JPL Small-Body Identification API, used to exclude known asteroids at the two afterglows the analysis vetted."
+    },
+    {
+      "target": "doi:10.1086/311269",
+      "reason": "Sari, Piran & Narayan 1998: synchrotron afterglow spectra, the basis of the ordinary spectral-slope range used to define the colour rule."
+    },
+    {
+      "target": "doi:10.1051/0004-6361:200810545",
+      "reason": "Curran et al. 2008: photometric redshifts of GRB afterglows from multi-band photometry, prior art for colour-based high-redshift identification (targeted follow-up)."
+    },
+    {
+      "target": "doi:10.1088/0004-6256/148/1/2",
+      "reason": "Littlejohns et al. 2014: identifying high-redshift GRBs with simultaneous multi-band RATIR photometry, the closest ground-based analogue (targeted follow-up)."
+    },
+    {
+      "target": "doi:10.1017/pasa.2022.22",
+      "reason": "Thomas et al. 2022: SkyHopper science case, space-based near-infrared identification of high-redshift GRBs."
+    },
+    {
+      "target": "https://arxiv.org/abs/2310.03093",
+      "reason": "Fausey et al. 2023: photometric redshift estimation for high-redshift GRBs with simultaneous multi-band near-infrared photometry (Gamow mission concept)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202348159",
+      "reason": "Kann et al. 2024: luminosity distribution of early GRB afterglows in light of the Gamow sensitivity requirements."
+    },
+    {
+      "target": "doi:10.3847/2041-8213/ae4aa9",
+      "reason": "Karambelkar et al. 2026: SPHEREx and Galactic infrared transients, the closest published SPHEREx transient work (not GRB afterglows or dropouts)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2607.02809",
+      "reason": "Nguyen et al. 2026: SPHEREx transient flagging rates and the South Atlantic Anomaly (instrumental context)."
+    }
+  ]
+}
