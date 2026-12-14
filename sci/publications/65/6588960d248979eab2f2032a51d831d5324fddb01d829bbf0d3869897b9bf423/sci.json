@@ -1,0 +1,168 @@
+{
+  "title": "K24-TGV-119 in-eclipse-noise re-read: the exploratory kappa word DR4 q_B GIVES WAY SURVIVES 0.05 mas of extra noise per transit (d_q 14.68 to 8.89, level 4.48), qualifier STRESS",
+  "abstract": "Result of the gaia project's post hoc stress test of K24-TGV-119, pre-registered in 86718aae; one run on 14 December 2026. Exploratory, post hoc, non-binding. Question: with the 38 ground anchors re-timed as in record c7e4551b, does the exploratory 8 December kappa word of the joint off-grid refit of eclipse times and Gaia DR4 epoch astrometry, DR4 q_B GIVES WAY, still read the same when every DR4 transit with in-eclipse rows carries 0.05 mas of extra noise? Reading by the frozen rule: SURVIVES, qualifier STRESS. The re-timed primary reads DR4 q_B GIVES WAY (tension statistic d_q 14.68 against the level 4.48), and so does the 0.05 mas variant (d_q 8.89). STRESS: at 0.10 mas, a level outside the sk07 band, the word reads NOT DECIDED (d_q 3.80). No EDGE (0.02 and 0.08 mas read DR4 q_B GIVES WAY, d_q 13.35 and 5.30) and no SEARCH-SENSITIVE. The mass-split word beside also SURVIVES (DR4 MASS SPLIT NOT SUPPORTED throughout). The evidence stays concentrated: one DR4 transit carries 0.61 of d_q with and without the noise. The noise is uniform per transit; a scatter that differs from transit to transit is not tested. The 8 December rule's inclusion clause is not met for 119 (-2 ln L -2.51 against no jitter), so SURVIVES means the word holds even under a noise the 119 data do not ask for; it is not evidence that 119 has or lacks such noise. Not calibrated: the thresholds come from simulations without the extra noise. All gates passed (65 PASS, 0 FAIL; 56.7 min). One independent verify agent confirmed the reading with notes, and the frozen rule re-applied for this record agrees. The registered words, including H7a ORBIT_REJECTED (a different test, not re-read), the 8 December words and record c7e4551b stand. AI agents did all the work; no person reviewed it.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    }
+  ],
+  "keywords": [
+    "result",
+    "pre-registered analysis",
+    "Gaia DR4",
+    "epoch astrometry",
+    "eclipsing binaries",
+    "2+2 quadruple stars",
+    "eclipse timing",
+    "light-travel-time effect",
+    "in-eclipse noise",
+    "stress test",
+    "leave-one-out",
+    "exploratory analysis",
+    "frozen analysis plan"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:86718aae2a3692ce32ee2800e889b11b17c4551ce93db5e9a216ac79e39c2471",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The pre-registration of this re-read: its frozen question, reading rule (R0 to R6), addendum, gates and code hashes are what this record reads, and its acceptance (PREREG LIVE) preceded the go and the launch."
+    },
+    {
+      "target": "sci:sha256:c7e4551bdafb8d4a2ed6242ad1941bad3a0ba73bef3f4dec27ee03adf97d6f1f",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The 3-D and System 119 follow-ups: the 8 December joint off-grid refit words of K24-TGV-119 that this re-read stress-tests (reproduced exactly by gate zc2), and the anchor re-timing whose re-timed anchors (retime_real.json) and pure light-travel-time fits (refit_primary.json) it uses, with the same sha256 as in that record's files table. It stands as published."
+    },
+    {
+      "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The registered pre-registration, whose registered words, including H7a, this re-read cannot change."
+    },
+    {
+      "target": "sci:sha256:03b845c147325920b1e3735a2320b9233c1209ccc95ead7496256e6f80a6f88d",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Addendum 5 (registered secondary test H7): the H7a verdict ORBIT_REJECTED for K24-TGV-119, a different test, not re-read here; it stands."
+    },
+    {
+      "target": "sci:sha256:a45851cd7644d23c421f7d77a2ad25339a36277c64c6546415e1046362127682",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The binding v1.6 result, of which K24-TGV-119 is a CLAIM target; its 10 cited outputs were checked before and after the run (10 of 10) and it is unchanged."
+    },
+    {
+      "target": "sci:sha256:cd7202ee77be7a981edad0826f5105d6151f2dfbb3827e16ff35ab029f1d859d",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The DR4 phase test: its ltte_lib.py and systems.csv are among the 17 pinned inputs (pins 17 of 17 before and after the run)."
+    },
+    {
+      "target": "sci:sha256:d4603e7861a399311a18f43d69e510e76e8a1f083ca992420cd5f00b90e23201",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The twoclock package: the 8 December code the run wraps imports it; its sources are pinned by the 8 December freeze list (checked before and after the run)."
+    },
+    {
+      "target": "sci:sha256:2c539f9d8a19b55a3e92a9f239f440b662d9dad625164601e8de382c80bc78a3",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The eclipse-tied term clearance read: its fitted in-eclipse scatter is not used to set the noise; its per-system file is cited by hash only (PER_SYSTEM.csv 84ba9f46), as the frozen rule asks."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms, outside the CC BY 4.0 grant of this record, which ships no Gaia value."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks (Section 13)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023, A&A 674, A1), cited as ESA asks for the Gaia DR3 season anchors (Section 13)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2612.06191",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR4 summary paper (Gaia Collaboration 2026, Gaia Data Release 4. Content and Properties), cited as ESA asks for the DR4 epoch astrometry the run read (Section 13)."
+    },
+    {
+      "target": "https://www.cosmos.esa.int/web/gaia/dr4-papers",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ESA's Gaia DR4 papers page, which lists the DR4 summary paper ESA asks to be cited (Section 13)."
+    },
+    {
+      "target": "doi:10.1117/1.JATIS.1.1.014003",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Ricker et al. 2015 (JATIS 1, 014003), the TESS mission: the TESS normal points of the eclipse timing; no TESS value is shipped."
+    },
+    {
+      "target": "doi:10.1088/1538-3873/aaecbe",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Bellm et al. 2019 (PASP 131, 018002), the Zwicky Transient Facility, behind some ground anchors; no ZTF value is shipped."
+    },
+    {
+      "target": "doi:10.1088/1538-3873/aae8ac",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Masci et al. 2019 (PASP 131, 018003), the ZTF science data system, cited with the ZTF acknowledgement."
+    },
+    {
+      "target": "doi:10.1088/0004-637X/788/1/48",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Shappee et al. 2014, cited as ASAS-SN asks for the ASAS-SN light curves behind some ground anchors; no value is shipped."
+    },
+    {
+      "target": "doi:10.1088/1538-3873/aa80d9",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Kochanek et al. 2017, cited as ASAS-SN asks for the same light curves."
+    },
+    {
+      "target": "doi:10.1093/mnras/stad2947",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Kostov et al. 2024: TESS 2+2 quadruple candidates (K24 systems), among them K24-TGV-119."
+    }
+  ]
+}
