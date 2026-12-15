@@ -1,0 +1,159 @@
+{
+ "title": "Pre-registration, scan-sense parity test (SENSE): does the scan-angle alarm of 13 flagged Gaia DR4 two-clock detections carry a detector-frame part that keeps its sign when the scan reverses?",
+ "abstract": "Pre-registration; no result. Exploratory, post hoc, non-binding. 13 of the 19 counted Gaia DR4 two-clock detections of the gaia project trip the registered scan-angle sector test. SENSE asks whether that alarm carries a detector-frame part: an eclipse-tied misfit that keeps its sign on the detector when the scan reverses, as an instrument or processing effect, or a close bright blend through line-spread asymmetry, could; light displaced on the sky reverses with the scan. Transits are grouped into scan visits labelled by scan sense; the two-clock fit is split by sense, and the sense difference X is calibrated by relabelling whole visits within strata. K counts the 13 with p <= 0.01, judged against Bin(n, q0_up), q0_up measured on clones of the real geometry. Words, first match: NOT READ; DETECTOR-FRAME PART (firm P_K <= 0.001, soft <= 0.01); NOT DECIDABLE (mean power over all 13 below 0.35, or the power plants missed their aim); NO DETECTOR-FRAME PART (K <= 1, m95 <= 3 firm, <= 6 soft); INCONCLUSIVE. On a synthetic real-like world mean power was 0.339 and the null world read NOT DECIDABLE, so NOT DECIDABLE is the most likely word; NO DETECTOR-FRAME PART is out of reach; DETECTOR-FRAME PART is reachable but a firm one is unlikely. Not blind: the flags, earlier tests on them and a 7 Dec half-circle split on the same 83 controls are known. Frozen 15 Dec 2026, 13:02:48 UTC (74 files; deviations D1-D8 declared), after two rulings of the deciding agent, a build verification (FIX FIRST; 12 findings settled) and a dry pass on synthetic data (104 PASS, 0 FAIL); an independent freeze check read READY. No release data of this test were read before the freeze. Registered results and CLAIM numbers are untouched. AI agents did all the work; no person reviewed it.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.IM"
+  }
+ ],
+ "keywords": [
+  "pre-registration",
+  "Gaia DR4",
+  "epoch astrometry",
+  "eclipsing binaries",
+  "2+2 quadruple stars",
+  "scan angle",
+  "scan-direction parity",
+  "detector-frame systematics",
+  "permutation test",
+  "exploratory analysis",
+  "frozen analysis plan"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The registered pre-registration; no outcome of this exploratory test changes a registered word or the registered result (README Section 2, statement (iii))."
+  },
+  {
+   "target": "sci:sha256:a45851cd7644d23c421f7d77a2ad25339a36277c64c6546415e1046362127682",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The binding v1.6 result: the 19 counted detections, their registered scan-angle flags and the 10 CLAIMs of the beside count; unchanged by this test (README Sections 2 and 3)."
+  },
+  {
+   "target": "sci:sha256:6f95f51c55743258b2c7f3abce88721359cc08929376feaea8f61afc8783b647",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The own-host fake-clock v2 pre-registration: the frozen 248-row SYSTEMS.csv (roles, flags, FAL-1 class), the retry-path sector test code ohc_common, ohc_loader and ohc_sector, pinned with the same sha256; its synthetic world is the dry-pass world (README Sections 3 and 13)."
+  },
+  {
+   "target": "sci:sha256:4101751cb01a4c4961aa7c68bb3a01d55e439e01155952a9836b663e5b1a999a",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The own-host fake-clock v2 result: its A_REAL.csv (gate GCOPY (i)) and B_SUMMARY.csv (REFm and the phi cross-counts), pinned with the same sha256; its SIGNAL-TIED word is known before this test (statement (i), README Section 2)."
+  },
+  {
+   "target": "sci:sha256:413ede5ad5fe2a7c0e46c534b48d8d1a3875d99ada4f9e3aca11f049c26adfe1",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The term clearance pre-registration: the clone code tc_pc and its modules, the fitcheck per_system_twoclock.csv (registered time split, controls) and the round-2 refit inputs, pinned with the same sha256 (README Section 13)."
+  },
+  {
+   "target": "sci:sha256:2c539f9d8a19b55a3e92a9f239f440b662d9dad625164601e8de382c80bc78a3",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The term clearance result: its PER_SYSTEM.csv (base jumps and observed chi2_max for the clones and plant sizes), GPC_DRAWS.csv (gate GCLONE) and GPC.json, pinned with the same sha256; its T0 count (2 of 13) is known before this test (statement (i))."
+  },
+  {
+   "target": "sci:sha256:402acf1f1649b20331e439c49edff3fc2a71f8fdd1d9458281d08dcbf7321129",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The own-level clone clearance pre-registration: one of the earlier tests on the same 13 flags whose design is known before this test (statement (i), README Section 2)."
+  },
+  {
+   "target": "sci:sha256:66e05f1999e3157d524bf5841d22eedd3a826e62ccc3d1869c3bbc0c5973f8c1",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The own-level clone clearance result (INCONCLUSIVE, soft): known before this test (statement (i), README Section 2)."
+  },
+  {
+   "target": "sci:sha256:38583d5b9328e10712a06e689dc2e7b56b3e7d4c8e2b89898434d30a04385e0d",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The line-spread blend response model: its lsfmodel.py (blend_centroid) is pinned with the same sha256 and builds the W-NEIGH, CLOSE-BLEND and PAIR-LSF plants and the close-blend even-part numbers of the word 2 sentence (README Sections 1, 8 and 11)."
+  },
+  {
+   "target": "sci:sha256:dd62d48d6745fad41a66eef391a45f6508c456e962a5ffec18745946ce262454",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The L5 follow-ups record: its Section 3.6 describes the 7 December scan-bias test whose half-circle scan-reversal split on the same 83 controls makes the control beside line not blind; its files table pins that test report by hash, but its text does not give the control count (README Section 2)."
+  },
+  {
+   "target": "sci:sha256:d4603e7861a399311a18f43d69e510e76e8a1f083ca992420cd5f00b90e23201",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The twoclock package record: the 24 package modules (FastFitter, time_split, scan_angle_withhold) pinned by sha256 in PINS_SENSE.sha256 and imported unchanged."
+  },
+  {
+   "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms, outside the CC BY 4.0 grant of this record, which ships no Gaia value."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/201629272",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks (README Section 16)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.06191",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Gaia DR4 summary paper (Gaia Collaboration 2026, Gaia Data Release 4. Content and Properties), cited as ESA asks for the DR4 epoch astrometry the run reads (README Section 16)."
+  },
+  {
+   "target": "https://www.cosmos.esa.int/web/gaia/dr4-papers",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ESA's Gaia DR4 papers page, which lists the DR4 summary paper ESA asks to be cited (README Section 16)."
+  },
+  {
+   "target": "doi:10.1117/1.JATIS.1.1.014003",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Ricker et al. 2015 (JATIS 1, 014003), the TESS mission: some eclipse clocks and kappa weights were derived by the project from TESS light curves; no TESS data are shipped."
+  },
+  {
+   "target": "doi:10.1088/1538-3873/aaecbe",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Bellm et al. 2019 (PASP 131, 018002), the Zwicky Transient Facility: some eclipse clocks were derived by the project from ZTF data; no ZTF value is shipped."
+  },
+  {
+   "target": "doi:10.1088/1538-3873/aae8ac",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Masci et al. 2019 (PASP 131, 018003), the ZTF science data system, cited with the ZTF acknowledgement."
+  }
+ ]
+}
