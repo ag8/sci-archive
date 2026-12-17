@@ -1,0 +1,98 @@
+{
+ "title": "Result, Gaia DR4 eclipsing-binary census gate G2 at the G1 FALLBACK levels: (a) 687 of 759 registered, 675 raised, both FAIL (722 needed), and a post hoc look, not of record, at the 57 tested misses",
+ "abstract": "Short follow-up to the result of census gates G3 and G2 (sci:sha256:23e13c2e6034399a44cf98cb9b82ae43ef21e7921d70545e23368f744ce6e755) of the gaia project's Gaia DR4 eclipsing-binary census. Part A, of record: census gate G1 read FAIL with FALLBACK (0cea6bf7), raising the CENSUS z2_st threshold from 25 to 48.5683419 (G < 13) and 52.1089824 (G >= 13). As ruled before any G2 read (ruling R3, option 1, of pre-registration 4a9b482c), G2 (a) was re-read once at these levels, compare-only, on the same census output, z2_st only, by the frozen comparator under a short new procedure (deviation G2-D10; hashes to the hub, no separate pre-registration). Registered value first: (a) 687 of 759 DR3 VIM eclipsing-binary controls detected (90.51 %), FAIL, 722 needed. Raised: 675 of 759 (88.93 %), FAIL; 12 of the 687 drop out (5 at G < 13, 7 fainter); (b) 548 of 579 and (c) median 0.9809 over 744 are unchanged. A consistency gate reproduced the registered read exactly; an independent recompute with its own code confirmed 675 with 0 census-flag differences; alternative readings (674 to 676, or 651 if z2_loo were raised too) all FAIL. The census makes no population claim at either level. Part B, POST HOC, NOT OF RECORD, independently checked: all 57 tested misses fail a significance condition, none a quality or transit-count one (z2_st <= 25 alone 17, with z2_frz 21, leave-one-out 15, z2_frz alone 1, tail test 3). They sit mostly among controls whose wobble is weak relative to DR4 errors: DR3 ruwe < 2.3 51 of 368 missed vs 6 of 376; 43 of 57 at G 12-14, none of 47 at G >= 15; 13 of 26 with P >= 3.16 d. 38 tested controls have z2_st <= 25 where about 18 are expected from the DR3 wobble and DR4 formal errors. Lowering thresholds cannot rescue (a): 687 at every threshold <= 25, at most 719 with both z2_st and z2_loo at 0. Part B suggests but does not establish why. AI agents did all the work; no person reviewed it.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.IM"
+  }
+ ],
+ "keywords": [
+  "Gaia DR4",
+  "Gaia DR3",
+  "epoch astrometry",
+  "eclipsing binaries",
+  "variability-induced movers",
+  "VIM",
+  "validation gate",
+  "completeness",
+  "fallback thresholds",
+  "frozen analysis plan",
+  "deviation",
+  "negative result",
+  "post hoc diagnosis"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:23e13c2e6034399a44cf98cb9b82ae43ef21e7921d70545e23368f744ce6e755",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The census gates G3 and G2 result: its registered G2 read (687 of 759, FAIL), census output and first-failing split are what this follow-up re-reads and reconciles; this record is the short follow-up it names (README lead, Sections 1-4)."
+  },
+  {
+   "target": "sci:sha256:0cea6bf76b6ee3997e7f4915613404b5d7b71a83dee1ee7ab8bb10069150dc75",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The census gate G1 result (FAIL with FALLBACK): its two raised CENSUS z2_st levels are the levels of the G2 (a) re-read, and its heavy-tailed real-data null is the context of Part B, which is post hoc and not of record (README lead and Sections 1-2)."
+  },
+  {
+   "target": "sci:sha256:4a9b482cb729ac8742d4b5aea823070ef503145c6f0d5c2247600d88dc43b44d",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The census gates G3 and G2 pre-registration: its ruling R3, option 1, sets the one compare-only re-read at the raised levels, and the hub GO line carried its stamp (README Sections 1-2)."
+  },
+  {
+   "target": "sci:sha256:4e1ad565f472b01675c4f6bcc5619d6719c9933ab4453249c4c29774b0f2848c",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The registered-lane completion record: it closed the EB census beyond G0 as NOT_EVALUATED; this late-timeline follow-up changes nothing in it (README Section 9)."
+  },
+  {
+   "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The registered pre-registration (frozen plan v1.6): its EBC-5 gate G2, its FALLBACK and its gate-failure consequence are what this record applies (README lead and Section 9)."
+  },
+  {
+   "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms, outside the CC BY 4.0 grant of this record, which ships no Gaia value (README Section 9)."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/201629272",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks (README Section 9)."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202243940",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Gaia Data Release 3 summary (Gaia Collaboration, Vallenari et al. 2023, A&A 674, A1): the G2 controls and their vim_d are DR3 VIM solutions (README Section 9)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.06191",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Gaia DR4 summary paper (Gaia Collaboration 2026, Gaia Data Release 4. Content and Properties), cited as ESA asks for the DR4 data the census read (README Section 9)."
+  }
+ ]
+}
