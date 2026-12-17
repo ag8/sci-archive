@@ -1,0 +1,95 @@
+{
+ "title": "Pre-registration, Gaia DR4 eclipsing-binary census gate G1: how often does the frozen census rule pass a star with no eclipse signal? Real-data null, 11,999 non-variable stars, 200 random clocks each",
+ "abstract": "Pre-registration of a registered quality gate; no result. G1 is the real-data null of the gaia project's Gaia DR4 eclipsing-binary census (EBC-5 of pre-registration de487d9a), frozen on 17 Dec 2026 at 14:37:55 UTC (34 files, all read-only). The 11,999 DR4 sources of the registered T1 null list (DR3 stars not flagged as variable) each get 200 random eclipsing-binary clocks from the 2,392,500-row DR4 table and go through the full frozen census rule. Every pass is false, so the counts give the real-data false-pass rate of the GOLD and CENSUS rules. G1 PASS iff (ii) GOLD-rule passes <= 2e-6 per finite fit + 2, (iii) >= 1,000,000 finite fits and (iv) CENSUS-rule passes <= 2e-5 per fit + 2 (inclusive; at 2 million fits at most 6 and 42 passes); (i), the rate of z2_st > 13.82 per G stratum, is a diagnostic. PASS: the registered thresholds stand. If (ii) or (iv) fails, the registered FALLBACK raises the z2_st thresholds, separately for G < 13 and G >= 13, to the levels at which the null rate gives <= 1 false GOLD and <= 48 false CENSUS over the census; a raised GOLD level is then expected to rest on a single null fit, and the result says so. If (iii) fails, no GOLD claim is made until it passes. A stop gate gives NOT READ. No census value of the null list was read before the freeze: the build ran on synthetic DR4-format worlds only (122 wrapper cases and 55 checks; each of 37 stop gates forced to fail). Two build checks, five rulings of the deciding agent (all as recommended, with three additions on reporting and records), a rulings check and an independent freeze check (FROZEN OK) preceded the freeze. The plan makes no forecast of the word. G1 tests false passes from noise and clock mismatch on stars of constant brightness, not effects of real eclipses. AI agents did all the work; no person reviewed it.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.IM"
+  }
+ ],
+ "keywords": [
+  "pre-registration",
+  "Gaia DR4",
+  "epoch astrometry",
+  "eclipsing binaries",
+  "null test",
+  "false-positive rate",
+  "photocentre displacement",
+  "validation gate",
+  "quality gate",
+  "frozen analysis plan"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The registered pre-registration (frozen plan v1.6): its EBC-5 gate G1 (rule, FALLBACK and the (iii) consequence), the EBC-1 T1 null list, the EBC-3 GOLD and CENSUS rules and the EBC-4 pre-DR4 null calibration are what this record pre-registers and quotes (README lead and Sections 1-2)."
+  },
+  {
+   "target": "sci:sha256:4e1ad565f472b01675c4f6bcc5619d6719c9933ab4453249c4c29774b0f2848c",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The registered-lane completion record: it closed the EB census beyond G0 as NOT_EVALUATED before the completion deadline; G1 is read later as a late-timeline item, and its result record will cite it (README Section 1)."
+  },
+  {
+   "target": "sci:sha256:4a9b482cb729ac8742d4b5aea823070ef503145c6f0d5c2247600d88dc43b44d",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The census gates G3 and G2 pre-registration: the shared runner machinery, the G3/G2 rulings (including option 1 of R3, the G2 (a) re-read at the G1 fallback levels) and the frozen census pins that G1 reuses (README Sections 1, 5 and 6)."
+  },
+  {
+   "target": "sci:sha256:a6fa2ef84ac69eab732e8e4372d13ccf98a99e78f58380d681f26eaccb331271",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Full-list addendum 2: its Section 4.5 reports census gate G0, test-suite part, 34 of 34 tests passed, the basis of deviation row G1-D3 (README Sections 1 and 9)."
+  },
+  {
+   "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms, outside the CC BY 4.0 grant of this record, which ships no Gaia value (README Section 18)."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/201629272",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks (README Section 18)."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202243940",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Gaia Data Release 3 summary (Gaia Collaboration, Vallenari et al. 2023, A&A 674, A1): the T1 null list is a selection of DR3 stars not flagged as variable."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.06191",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Gaia DR4 summary paper (Gaia Collaboration 2026, Gaia Data Release 4. Content and Properties), cited as ESA asks for the DR4 data the gate reads."
+  },
+  {
+   "target": "https://www.cosmos.esa.int/web/gaia/dr4-papers",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ESA's Gaia DR4 papers page, which lists the DR4 summary paper ESA asks to be cited."
+  }
+ ]
+}
