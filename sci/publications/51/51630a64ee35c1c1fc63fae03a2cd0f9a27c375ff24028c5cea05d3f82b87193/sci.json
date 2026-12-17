@@ -1,0 +1,159 @@
+{
+ "title": "Own-geometry motion-reach test (OMR), result: MOTION CONTRADICTED BY THE TIME SPLIT at the rule minimum of 2 flags; genuine motion could carry at most 7 of 13 scan-angle flags; secondary INCONCLUSIVE",
+ "abstract": "Result of the gaia project's own-geometry motion-reach test OMR, pre-registered in sci:sha256:5b66cf65bf576a6789e3818299bb54f0e04645fd452aeebac5b3b5a39caacfbb. Exploratory, post hoc, non-binding. 13 of 19 counted Gaia DR4 two-clock detections trip the registered scan-angle sector test. OMR asks whether the fastest physically allowed change of the genuine signal on each system's own transits could make those flags. One frozen read ran on 17 Dec 2026 after PREREG LIVE and the GO; every gate passed. Primary word (h-free time consistency): MOTION CONTRADICTED BY THE TIME SPLIT. 4 flags are beyond reach of envelope outer-orbit motion and 9 within; for 2 of the 9 the registered time split shows less change than motion large enough to make the flag would need (P(Binomial(9, 0.01) >= 2) = 0.0034; rule: at least 2 and <= 0.01). So genuine motion is contradicted as the cause of all 13 flags and could carry at most 7 of them. This does not show that any flag is motion or instrumental, nor which cause the others have. The word rests on exactly the rule minimum of 2: leaving out either of those two systems gives MIXED. Secondary word (h-based motion-dark excess): INCONCLUSIVE: 6 motion-dark systems, 4 flagged against 1.66 expected, median P 0.045 [0.027, 0.076]; it stays INCONCLUSIVE for every reach line from 0.196 to 0.995 and is EXCESS at none. The clone check passed with one thin margin: at small signal the operators may run low. Not blind: the flags, their p values, the registered time splits and a toy forecast were known; which flags would come out time-inconsistent, and every secondary number, were not. The judge panel's precondition (SENSE reads NO DETECTOR-FRAME PART) was not met. An independent recompute confirmed both words and every number. The registered result and every earlier record stand. AI agents did all the work; no person reviewed it.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.IM"
+  }
+ ],
+ "keywords": [
+  "Gaia DR4",
+  "epoch astrometry",
+  "eclipsing binaries",
+  "2+2 quadruple stars",
+  "scan angle",
+  "outer orbits",
+  "Kepler orbit simulation",
+  "time-split test",
+  "exploratory analysis",
+  "frozen analysis plan",
+  "fragile result"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:5b66cf65bf576a6789e3818299bb54f0e04645fd452aeebac5b3b5a39caacfbb",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The pre-registration of this test: its frozen rule, plan, constants, gates and words are applied here; this record is its one result (README lead and Sections 1-5)."
+  },
+  {
+   "target": "sci:sha256:28a286fc0cafae368921ef3c1ee7f7bcd492c0219626ea08b81ca119333a6cf5",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The SENSE result, NOT READ: the judge precondition of this test (SENSE reads NO DETECTOR-FRAME PART) was not met, so a detector-frame part stays neither shown nor excluded (README lead and Section 10)."
+  },
+  {
+   "target": "sci:sha256:565e06fea1ada54c7f169dce682262f3f48620b04e26733630de019b106ff517",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The SENSE pre-registration: the test the judge precondition named; its time-split row code is pinned and imported by the run (README Sections 10 and 17)."
+  },
+  {
+   "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The registered pre-registration; this exploratory result changes no registered word, the registered result or any CLAIM number (README Section 12)."
+  },
+  {
+   "target": "sci:sha256:a45851cd7644d23c421f7d77a2ad25339a36277c64c6546415e1046362127682",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The binding v1.6 result: the 19 counted detections (10 CLAIM, 9 TENTATIVE) and their registered scan-angle flags, the population of both words; unchanged (README Terms and Section 12)."
+  },
+  {
+   "target": "sci:sha256:6f95f51c55743258b2c7f3abce88721359cc08929376feaea8f61afc8783b647",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The own-host fake-clock v2 pre-registration: its frozen system table and retry-path sector code are pinned inputs of the run (README Section 17)."
+  },
+  {
+   "target": "sci:sha256:4101751cb01a4c4961aa7c68bb3a01d55e439e01155952a9836b663e5b1a999a",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The own-host fake-clock v2 result: its observed sector p values and host-share draws h_i are pinned inputs; its failed G-REF gate is why the excess word is secondary and leans on h (README Sections 1, 7 and 13)."
+  },
+  {
+   "target": "sci:sha256:413ede5ad5fe2a7c0e46c534b48d8d1a3875d99ada4f9e3aca11f049c26adfe1",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The term-clearance pre-registration: its clone builder, fit and clock-epoch code are pinned and imported by the run (README Section 17)."
+  },
+  {
+   "target": "sci:sha256:2c539f9d8a19b55a3e92a9f239f440b662d9dad625164601e8de382c80bc78a3",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The term-clearance result: its base jumps (gate G-REPRO) and clone flag rates (gate G-CLONE (b), the rung with the thin margin) are pinned inputs (README Sections 4 and 17)."
+  },
+  {
+   "target": "sci:sha256:a5bf7637076cfc330a175ad9717b938acfc9ea0789b09839af9b2e75ce1d509c",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The planted-signal test d2 result: the genuine-plant flag rate PF = 0.977 used in the null of the secondary word (README Sections 7 and 17)."
+  },
+  {
+   "target": "sci:sha256:d4603e7861a399311a18f43d69e510e76e8a1f083ca992420cd5f00b90e23201",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The twoclock package: its modules are pinned (53 of 53 verified after the run) and imported unchanged (README Section 17)."
+  },
+  {
+   "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms, outside the CC BY 4.0 grant of this record (README Section 17)."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/201629272",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks (README Section 17)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.06191",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Gaia DR4 summary paper (Gaia Collaboration 2026, Gaia Data Release 4. Content and Properties), cited as ESA asks for the DR4 epoch astrometry the run read (README Section 17)."
+  },
+  {
+   "target": "https://www.cosmos.esa.int/web/gaia/dr4-papers",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ESA's Gaia DR4 papers page, which lists the DR4 summary paper ESA asks to be cited (README Section 17)."
+  },
+  {
+   "target": "doi:10.1117/1.JATIS.1.1.014003",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Ricker et al. 2015 (JATIS 1, 014003), the TESS mission: the eclipse clocks of the route files were derived from TESS light curves; no TESS value is shipped (README Section 17)."
+  },
+  {
+   "target": "doi:10.1088/1538-3873/aaecbe",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Bellm et al. 2019 (PASP 131, 018002), the Zwicky Transient Facility: ZTF data entered the eclipse clocks of some systems; no ZTF value is shipped (README Section 17)."
+  },
+  {
+   "target": "doi:10.1088/1538-3873/aae8ac",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Masci et al. 2019 (PASP 131, 018003), the ZTF science data system, cited with the ZTF acknowledgement (README Section 17)."
+  }
+ ]
+}
