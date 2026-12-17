@@ -1,0 +1,176 @@
+{
+ "title": "POST HOC, NOT OF RECORD: the excess false passes in the Gaia DR4 null check of census gate G1 (130 CENSUS, 44 GOLD) point to epoch-astrometry noise shared within a visit; G1 stays FAIL",
+ "abstract": "POST HOC, NOT OF RECORD. The registered real-data null of census gate G1 of the gaia project's Gaia DR4 eclipsing-binary census (result sci:sha256:0cea6bf76b6ee3997e7f4915613404b5d7b71a83dee1ee7ab8bb10069150dc75) passed 130 CENSUS-rule and 44 GOLD-rule fits of 2,392,400 against allowances of 49.848 and 6.7848: G1 FAIL with FALLBACK. This record collects a literature review, a residual study and an anatomy of the passes, each study checked by a fresh agent with its own code (mostly confirmed, with corrections; numbers confirmed, interpretation partly corrected). Literature: DPAC papers state that DR4 formal uncertainties are underestimated and that the error model treats errors as uncorrelated, though errors are expected to correlate within a field transit; every null check on real data or real scan geometries that the review found came out worse than nominal. Measured: per CCD the stated errors are nearly right, per transit too small; the excess is shared within a visit (excess correlation about 0.66 in the 10 % of stars with the largest excess noise) and not between stars observed together. Gaussian noise at the stated errors gives no passes. Each star's own residuals with one random sign per visit give 57 % (52-63 %) of the CENSUS rate as fitted, or 84-95 % with visit means corrected for what the fit absorbs (approximate). Passes favour sparse, shallow clocks and noisy stars (76 of 130 in the 9 % with median excess noise of 0.5 mas or more). The registered leave-one-out drops only in-eclipse transits, yet the transit with the largest share of the signal lies outside that set in 71 of 130 CENSUS and 30 of 44 GOLD passes. No single tested fit change meets the allowances. The origin of the visit-level deviations and of slow scan-geometry structure, and what the rest of the rate needs, stay open. This suggests, but does not establish, why G1 failed; no registered word, threshold or FALLBACK level changes. AI agents did all the work; no person reviewed it.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.IM"
+  }
+ ],
+ "keywords": [
+  "Gaia DR4",
+  "epoch astrometry",
+  "excess noise",
+  "correlated errors",
+  "null calibration",
+  "false positives",
+  "eclipsing binaries",
+  "validation gate",
+  "leave-one-out",
+  "noise model",
+  "post hoc diagnosis",
+  "negative result"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:0cea6bf76b6ee3997e7f4915613404b5d7b71a83dee1ee7ab8bb10069150dc75",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The census gate G1 result (G1 FAIL with FALLBACK): its 130 CENSUS-rule and 44 GOLD-rule null passes against 49.848 and 6.7848 allowed, in 2,392,400 null fits from 11,967 stars, are what this post hoc record tries to explain; nothing in it changes (README lead and Sections 1, 3-5)."
+  },
+  {
+   "target": "sci:sha256:3404df569278e39e7827317b3ff768e2834f5390ceeeabb8f661f79e9a8bf919",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The G1 pre-registration: its frozen rule (state-aware z2, frozen-model z2, the in-eclipse leave-one-out, the per-source tail test) and 200 random clocks per null star are the rule whose false passes are described here; the leave-one-out blind spot concerns its in-eclipse set (README lead and Sections 4-5)."
+  },
+  {
+   "target": "sci:sha256:23e13c2e6034399a44cf98cb9b82ae43ef21e7921d70545e23368f744ce6e755",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The census gates G3 and G2 result: its G2 FAIL (687 of 759 controls detected) is context; this record does not test G2 (README Section 1)."
+  },
+  {
+   "target": "sci:sha256:0fa89ccb19cdebd2e0adb25c402052e91f2e5c74ae025e8820c3af09c8acb25e",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The G2 fallback follow-up (675 of 759 at the raised levels): its post hoc part read the excess of weak-signal G2 misses as possibly fitting the heavy-tailed G1 null, untested; context only, not tested here (README Section 1). Its licence file is reused byte for byte."
+  },
+  {
+   "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The registered pre-registration (frozen plan v1.6): G1 is a gate of its EBC-5, whose FALLBACK stands; this record changes no registered word, threshold or level (README lead and Section 7)."
+  },
+  {
+   "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms, outside the CC BY 4.0 grant of this record, which ships no Gaia value (README Section 10)."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/201629272",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks (README Section 10)."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202243940",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Gaia Data Release 3 summary (Gaia Collaboration, Vallenari et al. 2023, A&A 674, A1): the null stars are DR3 stars not flagged as variable (README Section 10)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.06191",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Gaia Collaboration, Brown et al. 2026, Gaia Data Release 4. Content and Properties: cited as ESA asks for the DR4 data, and for its caution not to mistake time-dependent systematic effects in epoch-astrometry residuals for astrophysical signals (README Sections 2 and 10)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.03167",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Hernández et al. 2026, Gaia DR4: The astrometric solution (FT): DR4 formal uncertainties are generally underestimated (usually by 1.05-1.3) and the error model implicitly assumes uncorrelated errors. The residual study measures stated transit errors too small (core scale 1.19 overall) with the excess shared by the CCDs of a transit and within a visit, which agrees (README Sections 2-3)."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/201117905",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Lindegren et al. 2012, The astrometric core solution for the Gaia mission, A&A 538, A78 (arXiv:1112.4139; FT): expects modelling errors correlated over the nine AF observations of a field transit and keeps a diagonal weight matrix. The measured whole-transit shifts agree (README Sections 2-3)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.02792",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Fabricius et al. 2026, Gaia DR4 catalogue validation (FT): a tendency towards underestimated uncertainties. Consistent with the measured transit-level excess (README Sections 2-3)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.07042",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Liao et al. 2026, optical astrometric stability of ICRF3 AGN with DR4 epoch astrometry (FT; preprint): CCD measurements within a transit are not fully independent, and in simulations on real scan geometries a chi2(2) reference rejected 6.64-8.27 % at nominal 1 %. Like G1, a nominal null on real DR4 sampling is too optimistic (README Section 2)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.07955",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Li and Wang 2026, Gaia DR4 and red-giant long secondary periods (FT; preprint): a per-transit correlated excess-noise floor, and real off-period controls above AR(1) nulls. Agrees with the measured shared per-transit excess and with real data exceeding parametric noise worlds (README Sections 2-3)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.02630",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Çetin 2026, calibrated dark-companion search strategy for Gaia DR4 (FT; preprint): correlated noise is not fixed by error rescaling, and a per-visit sign-flip bootstrap keeps within-visit correlation. Here rescaled Gaussian noise gives few passes while each star's own residuals with one sign per visit give 57 % or more of the CENSUS rate (README Sections 2-4)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.18653",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Tuğsat 2026, Gaia DR4 and the triple TIC 317801367 (FT; preprint): a control-tail check fixed in advance failed (38 of 600, 6.3 %, against at most 5 %): another real-data DR4 null worse than nominal (README Section 2)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.08306",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Decin et al. 2026, Gaia DR4 orbits and convective photocentre motion of AGB stars (FT; submitted): a red-noise term acting as a common offset per transit. Agrees with the measured whole-transit excess (README Section 2)."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202243969",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Halbwachs et al. 2023, Gaia DR3 astrometric binary star processing, A&A 674, A9 (FT): DR3 epoch uncertainties were often very underestimated; the DR4 residuals measured here show the same direction at transit level (README Section 2)."
+  },
+  {
+   "target": "doi:10.33232/001c.125461",
+   "reason": "El-Badry et al. 2024, a generative model for Gaia astrometric orbit catalogs (gaiamock; FT): DR3-era per-CCD errors at bright magnitudes about twice the formal ones, and simulated noise independent per transit; context for the twins, where independent Gaussian noise gives few passes (README Section 2)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.02820",
+   "reason": "Sahlmann et al. 2026, Gaia DR4 astrometric orbits for exoplanet discovery (FT): the effective detection threshold after filtering is much closer to delta-chi2 > 100 than to the delta-chi2 > 50 of simulation-based yield predictions; context (README Section 2)."
+  },
+  {
+   "target": "doi:10.1086/322959",
+   "reason": "Zucker and Mazeh 2001, ApJ 562, 549 (FT): Hipparcos orbits fitted with period and phase fixed from radial velocities, significance from permuting observation times; the closest published analogue to fitting fixed external clocks (README Section 2)."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202245353",
+   "reason": "Holl et al. 2023, Gaia DR3 scan-angle dependent signals and spurious periods, A&A 674, A25 (abstract, partly read): source structure biases centroids with the scan direction; one untested candidate for the slow scan-geometry structure (README Section 7)."
+  }
+ ]
+}
