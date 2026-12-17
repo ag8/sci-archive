@@ -1,0 +1,145 @@
+{
+ "title": "Pre-registration, Gaia DR4 eclipsing-binary census gates G3 and G2: does the census's own light-centre displacement D agree with DPAC's VIM vectors for 3,229 DR4 sources and 759 DR3 controls?",
+ "abstract": "Pre-registration of two registered quality gates; no result. G3 and G2 are validation gates of the gaia project's Gaia DR4 eclipsing-binary census (EBC-5 of pre-registration de487d9a), frozen on 17 Dec 2026 at 09:38:17 UTC. Each asks whether the light-centre displacement D that the frozen census code fits to DR4 epoch astrometry agrees with the VIM vector vim_d that DPAC published. G3: the 3,229 sources in DR4 nss_vim_fl and the DR4 eclipsing-binary table; PASS iff chi < k95 of the registered covariance (EBC-6) for >= 90 % of all 3,229 (k >= 2,907). G2: the 759 DR3 VIM eclipsing-binary controls; PASS iff (a) >= 95 % are CENSUS detections (>= 722), (b) PA within 15 deg of the DR3 vim_d PA for >= 85 % of controls with sigma_PA < 5 deg, and (c) median |D|/|vim_d| in 0.8-1.25. Unusable sources count against the gate; vim_d is compared as stored. Words: PASS, FAIL or NOT READ. FAIL of either gate means no population claim from the census and GOLD lists published as candidates only; PASS is necessary, not sufficient. The census has not run on either list: no census value of either list was read before the freeze. DR3 and DR4 vim_d are public DPAC values; one source of the G3 population has an earlier published direction descriptor; no forecast of either word was made. The build went through three independent checks (each FIX FIRST; every FIX item applied), rulings R1-R5 of the deciding agent (codings as coded; 3 G3 ids and 1 G2 control outside the queue counted as missing), dry passes on synthetic DR4-format worlds only (G3 91 cases and 57 checks, G2 49 and 50, all PASS) and an independent freeze check (FROZEN OK). The gates are read late, after the registered-lane completion record closed the census as not evaluated. AI agents did all the work; no person reviewed it.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.IM"
+  }
+ ],
+ "keywords": [
+  "pre-registration",
+  "Gaia DR4",
+  "Gaia DR3",
+  "epoch astrometry",
+  "eclipsing binaries",
+  "variability-induced movers",
+  "VIM",
+  "photocentre displacement",
+  "validation gate",
+  "quality gate",
+  "frozen analysis plan"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The registered pre-registration (frozen plan v1.6): its EBC-5 gates G2 and G3 and the EBC-6 registered covariance (a, f, k95 per period class) are the rules this record pre-registers, quoted verbatim (README lead and Section 1)."
+  },
+  {
+   "target": "sci:sha256:4e1ad565f472b01675c4f6bcc5619d6719c9933ab4453249c4c29774b0f2848c",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The registered-lane completion record: it closed the EB census beyond G0 as NOT_EVALUATED (data not delivered) before the completion deadline; the gates are read later as late-timeline items, and the result record will cite it (README Section 1)."
+  },
+  {
+   "target": "sci:sha256:a6fa2ef84ac69eab732e8e4372d13ccf98a99e78f58380d681f26eaccb331271",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Full-list addendum 2: its Section 4.5 reports census gate G0, test-suite part, 34 of 34 tests passed, the basis of deviation row G-D3; its L1 is one of the published direction descriptors listed in README Section 2."
+  },
+  {
+   "target": "sci:sha256:f477d21ba5fbb51aeb52c9100b68d5484d5aefb5fe9bb3d988445c2ac2705d37",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The vim_d convention erratum: DPAC documents disagree on the direction of vim_d and no project test has checked the stored sign; the gates compare +vim_d as stored. Its Section 4 lists the published descriptors that bear on the sign, including one G3-population source (README Sections 1, 2 and 9)."
+  },
+  {
+   "target": "sci:sha256:c96fcdac8103fb0be6244936711ac3b6e96d81cbf440b310b8f8f508ebea52e4",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Full-list addendum 3: it pins the L3 evaluator evaluate_L3.py (sha256 46c9f248..., equal to the file on disk), code that ran on real DR4 files and whose PA formula, wrap180, sigma_PA and +vim_d sign the gates follow; its L3 descriptors include one G3-population source (README Sections 2 and 4)."
+  },
+  {
+   "target": "sci:sha256:63d506861c806860868d35ad342e54c5a67ec5a6a066116502734b6365672ed2",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The first-version record: it cites the registered frozen manifest prereg/manifest.json (sha256 436c5345...), which holds the sha256 of the five frozen census files and dcov_calib.json pinned by the gates; its H3 is one of the published direction descriptors listed in README Section 2."
+  },
+  {
+   "target": "sci:sha256:ab15e8219fa2f6d49bcc26de651d859a5f4a463628491e16627557131985470e",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The exploratory census of eclipse-locked jumps: a different selection, not this registered census; its vector-agreement test against DR4 VIM was not evaluable (0 shared detections) (README Section 2)."
+  },
+  {
+   "target": "sci:sha256:28a286fc0cafae368921ef3c1ee7f7bcd492c0219626ea08b81ca119333a6cf5",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The scan-sense parity result (NOT READ at an angle-range gate): the source of the lesson that every convention is checked against code that ran on real DR4 files or the DR4 data model (README Section 4)."
+  },
+  {
+   "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms, outside the CC BY 4.0 grant of this record, which ships no Gaia value."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/201629272",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks (README Section 16)."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202243940",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Gaia Data Release 3 summary (Gaia Collaboration, Vallenari et al. 2023, A&A 674, A1): G2 uses DR3 vim_d of the DR3 VIM eclipsing-binary controls."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.06191",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The Gaia DR4 summary paper (Gaia Collaboration 2026, Gaia Data Release 4. Content and Properties), cited as ESA asks for the DR4 data the gates read."
+  },
+  {
+   "target": "https://www.cosmos.esa.int/web/gaia/dr4-papers",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ESA's Gaia DR4 papers page, which lists the DR4 summary paper ESA asks to be cited."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202243969",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Halbwachs et al. 2023 (A&A 674, A9), the DR3 non-single-star astrometric solutions including VIM: the source of DR3 vim_d and its sign convention."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202245330",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Mowlavi et al. 2023 (A&A 674, A16), the DR3 eclipsing-binary catalogue: the G2 controls are DR3 VIM sources in it."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.04623",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Arenou et al. 2026, Gaia DR4 astrometric binary processing (DPACP-216): the DR4 VIM solutions whose vim_d G3 uses."
+  }
+ ]
+}
