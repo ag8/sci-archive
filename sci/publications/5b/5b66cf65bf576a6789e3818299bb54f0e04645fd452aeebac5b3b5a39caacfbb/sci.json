@@ -1,0 +1,152 @@
+{
+ "title": "Pre-registration, own-geometry motion-reach test (OMR): can genuine motion or signal drift on each system's own Gaia DR4 transits cause the scan-angle flags of 13 of 19 counted two-clock detections?",
+ "abstract": "Pre-registration of an exploratory, post hoc, non-binding test (the frozen rule's own words) on the 19 counted Gaia DR4 two-clock detections of the gaia project, 13 of which trip the registered scan-angle sector test. The own-geometry motion-reach test (OMR) computes, on each system's own transits, how often the fastest physically allowed change of the genuine signal could make it flag: Kepler outer orbits (a realistic and an envelope family, 240,000 draws each) and linear eclipse-depth drift. Its primary word, time consistency (h-free), asks whether flags that envelope motion could reach show the change in the registered time split that motion would need. Its secondary word, motion-dark excess (h-based), asks whether systems that motion cannot make flag still flag more than their own-host shares allow. Those shares come from a test whose G-REF gate failed, so the deciding agent swapped the plan's word order. The folder was frozen at 10:15:53 UTC on 17 December 2026 (19 files and 53 pinned files); an independent freeze check read FROZEN OK. No release data of this test were read before the freeze; the final synthetic dry pass gave 170 PASS, 0 FAIL. The record states no outcome. The judge panel's precondition, that the scan-sense parity test SENSE first read NO DETECTOR-FRAME PART, was not met: SENSE read NOT READ. OMR runs anyway because it asks a different question, is cheap (the same 60 files as two earlier tests) and its primary word does not use the failed host shares. Likely words: the plan's toy forecast does not carry over; the secondary word is very likely NOT DECIDABLE; the frozen text gives no likely primary word. Not blind: the flags, their p values, the time split and the toy forecast were known. AI agents (Claude Code) did all of this work; no person reviewed it.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.IM"
+  }
+ ],
+ "keywords": [
+  "pre-registration",
+  "Gaia DR4",
+  "epoch astrometry",
+  "eclipsing binaries",
+  "2+2 quadruple stars",
+  "scan angle",
+  "outer orbits",
+  "Kepler orbit simulation",
+  "time-split test",
+  "exploratory analysis",
+  "frozen analysis plan"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The registered pre-registration; no outcome of this exploratory test changes the registered result or any CLAIM number (rule statement (iii); README lead box and Section 2)."
+  },
+  {
+   "target": "sci:sha256:a45851cd7644d23c421f7d77a2ad25339a36277c64c6546415e1046362127682",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The binding v1.6 result: the 19 counted detections (10 CLAIM, 9 TENTATIVE) and their registered scan-angle flags, the population of this test; unchanged by it (README Section 3)."
+  },
+  {
+   "target": "sci:sha256:6f95f51c55743258b2c7f3abce88721359cc08929376feaea8f61afc8783b647",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The own-host fake-clock v2 pre-registration: its frozen system table and retry-path sector code are pinned inputs of this test, and its 20 file sets are the ones read (README Sections 2-4 and 14)."
+  },
+  {
+   "target": "sci:sha256:4101751cb01a4c4961aa7c68bb3a01d55e439e01155952a9836b663e5b1a999a",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The own-host fake-clock v2 result: its observed sector p values and host-share draws (A_REAL, H_RAW, H_CAL) are pinned inputs; its failed G-REF gate is why the excess word is secondary (README Sections 2 and 7)."
+  },
+  {
+   "target": "sci:sha256:413ede5ad5fe2a7c0e46c534b48d8d1a3875d99ada4f9e3aca11f049c26adfe1",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The term-clearance pre-registration: its clone builder, fit and clock-epoch code are pinned and imported unchanged (README Sections 4 and 14)."
+  },
+  {
+   "target": "sci:sha256:2c539f9d8a19b55a3e92a9f239f440b662d9dad625164601e8de382c80bc78a3",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The term-clearance result: its base jumps (gate G-REPRO) and clone flag rates (gate G-CLONE (b)) are pinned inputs (README Sections 6 and 14)."
+  },
+  {
+   "target": "sci:sha256:565e06fea1ada54c7f169dce682262f3f48620b04e26733630de019b106ff517",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The SENSE pre-registration: the judge precondition of this test named its word; its time-split row code is pinned and imported (README judge box and Section 14)."
+  },
+  {
+   "target": "sci:sha256:28a286fc0cafae368921ef3c1ee7f7bcd492c0219626ea08b81ca119333a6cf5",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The SENSE result, NOT READ: the judge precondition of this test (SENSE reads NO DETECTOR-FRAME PART) was not met; rule statement (vi) says why OMR runs anyway (README judge box)."
+  },
+  {
+   "target": "sci:sha256:a5bf7637076cfc330a175ad9717b938acfc9ea0789b09839af9b2e75ce1d509c",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The planted-signal test d2 result: the genuine-plant flag rate PF = 0.977 in hosts that flag with no signal, used in the null of the secondary word (README Sections 2 and 4)."
+  },
+  {
+   "target": "sci:sha256:d4603e7861a399311a18f43d69e510e76e8a1f083ca992420cd5f00b90e23201",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The twoclock package: its 24 modules are pinned and imported unchanged by this test (README Section 14)."
+  },
+  {
+   "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The hub licence notice: Gaia data stay under CC BY-NC 3.0 IGO, outside this record's CC BY 4.0 grant (README Section 17)."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/201629272",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Gaia Collaboration, Prusti et al. 2016, the Gaia mission paper ESA asks to be cited for Gaia data (README Section 17)."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.06191",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Gaia Collaboration 2026, Gaia Data Release 4, content and properties: the DR4 summary paper for the epoch astrometry the read will use (README Section 17)."
+  },
+  {
+   "target": "https://www.cosmos.esa.int/web/gaia/dr4-papers",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ESA's Gaia DR4 papers page, which lists the DR4 summary paper ESA asks to be cited (README Section 17)."
+  },
+  {
+   "target": "doi:10.1117/1.JATIS.1.1.014003",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Ricker et al. 2015, the TESS mission: the eclipse clocks of the route files were derived from TESS light curves (README Section 17)."
+  },
+  {
+   "target": "doi:10.1088/1538-3873/aaecbe",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Bellm et al. 2019, the Zwicky Transient Facility: ZTF data entered the eclipse clocks of some systems (README Section 17)."
+  },
+  {
+   "target": "doi:10.1088/1538-3873/aae8ac",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Masci et al. 2019, the ZTF data system: ZTF data entered the eclipse clocks of some systems (README Section 17)."
+  }
+ ]
+}
