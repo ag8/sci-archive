@@ -1,0 +1,72 @@
+{
+  "title": "Code release of de487d9a (plan v1.6): part 54, draw table inv_base_U38.csv.gz, piece 2 of 4",
+  "abstract": "Data record 9 of the 12 data records of the code release of pre-registration de487d9a (plan v1.6), which its Section 7 promised by 1 January 2027 and which first-version results record 63d50686 repeats. It holds piece 2 of 4 of part 54 (62,914,560 bytes). The whole part (233,516,531 bytes, sha256 5def9dc893e85949808b08465be125bcbd7a1b75b2a92fb553a83af9a892b94c) holds one file, the draw table wp_tgv62/out/v2/inv_base_U38.csv.gz, a round-1 non-frozen original bound by de487d9a. A piece alone is not a valid gzip file: join the 4 pieces in order (records 8 to 11) and check the whole part's sha256. Every shipped file is an unchanged original whose sha256 is in the frozen manifest or is bound by de487d9a. The index record, published after the 12 data records, cites each of them and holds the full file list (4,790 rows), the held list, the third-party notice and the check script verify_release.py. To check: compare each sha256 with the README table, unpack with tar, and run verify_release.py of the index record on all 64 upload files. Of the release's 4,790 files, 3,034 ship, 1,576 are held (1,560 for the licence reason or because they name the machine's private snapshot repository, 16 for the project lead's decision) and 180 are listed as already published in de487d9a. Third-party data stay under their providers' terms (licence notice a0f19633). AI agents (Claude Code) prepared the release and this record.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4",
+    "pre-registration",
+    "code release",
+    "frozen code",
+    "2+2 quadruple stars",
+    "reproducibility",
+    "TGV-62",
+    "byte pieces"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The pre-registration (plan v1.6) whose Section 7 promised this release of its original files by 1 January 2027; every shipped file is an original whose sha256 is in its frozen manifest or is bound by it."
+    },
+    {
+      "target": "sci:sha256:63d506861c806860868d35ad342e54c5a67ec5a6a066116502734b6365672ed2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The first-version results record, which repeats the promise of de487d9a Section 7 that this release carries out."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: third-party data in the shipped files stay under their providers' terms, outside the CC BY 4.0 grant of this record; files that the grant cannot cover are held."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks for work that uses Gaia data; the frozen code and the project values in the shipped files were built from Gaia data (Acknowledgements)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023, A&A 674, A1), cited for the Gaia DR3 data from which the shipped identifiers and project-computed values come (Acknowledgements)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2612.06191",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia Data Release 4. Content and Properties (Gaia Collaboration, Brown et al.), the Gaia DR4 data release paper; the frozen code of de487d9a that this release ships was written to analyse Gaia DR4 data."
+    }
+  ]
+}
