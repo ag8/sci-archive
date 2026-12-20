@@ -1,0 +1,155 @@
+{
+  "title": "Frozen code and data tree of pre-registration de487d9a (plan v1.6) and the originals it binds: the code release",
+  "abstract": "Index record of the code release that pre-registration de487d9a (plan v1.6) promised in its Section 7 by 1 January 2027, and that first-version results record 63d50686 repeats. The files are in 58 parts (64 upload files, 590,623,121 bytes) published in 12 data records, which this record cites. It holds the 12 index files byte for byte: the full release text (README.md), the list of all 4,790 files with sha256 and status (RELEASE_MANIFEST.csv), the held list (HELD.csv), the frozen manifest (manifest.json), the third-party notice, the licence, the part and record lists and the check script verify_release.py. Of the 4,790 files listed (the 4,368 files of the frozen tree, the frozen manifest and 421 non-frozen originals), 3,034 ship unchanged (3,033 in the parts and the manifest here), 1,576 are held and 180 are listed as already published in de487d9a. Held: 1,554 files whose third-party values the CC BY 4.0 grant cannot cover, 6 that name the machine's private snapshot repository, and 16 for the project lead's decision (account identifiers, the decision log, the current deviation log); HELD.csv gives a route to fetch each again where there is one. So the release does not keep the promise for every file, and the binding pipeline cannot be re-run from these records alone. To check: fetch all 13 records, put the 64 upload files in one folder and run verify_release.py with this record's manifest.json. This record reviews de487d9a and licence notice a0f19633, whose third-party scope it applies; third-party data stay under their providers' terms. AI agents (Claude Code) prepared the release and this record.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4",
+    "pre-registration",
+    "code release",
+    "frozen code",
+    "2+2 quadruple stars",
+    "reproducibility",
+    "TGV-62"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "The pre-registration (plan v1.6) whose Section 7 promised this release; this record publishes its frozen tree and the originals it binds, and states where the release differs from that promise."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "The hub licence notice whose third-party scope this release applies to every file; Section 7 of the release text (files/index/README.md) lists third-party values in de487d9a that the notice does not name."
+    },
+    {
+      "target": "sci:sha256:63d506861c806860868d35ad342e54c5a67ec5a6a066116502734b6365672ed2",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The first-version results record, which repeats the promise of de487d9a Section 7 that this release carries out."
+    },
+    {
+      "target": "sci:sha256:c939c98709b1e7509343aa2e86ef1a04a9093235aaaa9af4cbdc37a95c2ead4e",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Data record 1 of the release: Code release of de487d9a (plan v1.6): parts 01 to 18; it holds 18 of the 64 upload files (36,919,593 bytes), checked by verify_release.py of this record."
+    },
+    {
+      "target": "sci:sha256:91b4e87713e1abd97b40182cd55fb0404607e1ba5e6667d8036d6ce3f16b2b60",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Data record 2 of the release: Code release of de487d9a (plan v1.6): part 19; it holds 1 of the 64 upload files (62,880,258 bytes), checked by verify_release.py of this record."
+    },
+    {
+      "target": "sci:sha256:8814a8f46560ddcdec9b3ef9c837f920867a60b278390600e4e93e2b8016a763",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Data record 3 of the release: Code release of de487d9a (plan v1.6): parts 20 to 52; it holds 33 of the 64 upload files (45,825,070 bytes), checked by verify_release.py of this record."
+    },
+    {
+      "target": "sci:sha256:b066edd7873abe8df5afe5a6e532b94ca5cd9ba794b6e8f0280c217aea1df565",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Data record 4 of the release: Code release of de487d9a (plan v1.6): part 53, draw table inv_base_phot3.csv.gz, piece 1 of 4; it holds 1 of the 64 upload files (62,914,560 bytes), checked by verify_release.py of this record."
+    },
+    {
+      "target": "sci:sha256:cfb89598476e4ffe880abcb494f6290dc8fade3999979f43134f520286da04a4",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Data record 5 of the release: Code release of de487d9a (plan v1.6): part 53, draw table inv_base_phot3.csv.gz, piece 2 of 4; it holds 1 of the 64 upload files (62,914,560 bytes), checked by verify_release.py of this record."
+    },
+    {
+      "target": "sci:sha256:b99c0bca638764fb1e084082eb1a6b7e5ae35cf5089ed0bbf223b10f227b961c",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Data record 6 of the release: Code release of de487d9a (plan v1.6): part 53, draw table inv_base_phot3.csv.gz, piece 3 of 4; it holds 1 of the 64 upload files (62,914,560 bytes), checked by verify_release.py of this record."
+    },
+    {
+      "target": "sci:sha256:2fa8cdb0c2e23a36bf9d6013aa84a1a3edca0d1f0c6f328473f96fe9890008d6",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Data record 7 of the release: Code release of de487d9a (plan v1.6): part 53, draw table inv_base_phot3.csv.gz, piece 4 of 4; it holds 1 of the 64 upload files (21,138,740 bytes), checked by verify_release.py of this record."
+    },
+    {
+      "target": "sci:sha256:9125443769a47f3af2b1bc7240e63762bf7611230971ab6f1b24eef063822283",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Data record 8 of the release: Code release of de487d9a (plan v1.6): part 54, draw table inv_base_U38.csv.gz, piece 1 of 4; it holds 1 of the 64 upload files (62,914,560 bytes), checked by verify_release.py of this record."
+    },
+    {
+      "target": "sci:sha256:e1b55aa49ba404155e4872321ac6657a924d2fc97c4c68318ffdf7e29c16f76c",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Data record 9 of the release: Code release of de487d9a (plan v1.6): part 54, draw table inv_base_U38.csv.gz, piece 2 of 4; it holds 1 of the 64 upload files (62,914,560 bytes), checked by verify_release.py of this record."
+    },
+    {
+      "target": "sci:sha256:d36e081ed5bf42c9251603ad5049cca800a51b349856cbdea6c752e27e2ba6ec",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Data record 10 of the release: Code release of de487d9a (plan v1.6): part 54, draw table inv_base_U38.csv.gz, piece 3 of 4; it holds 1 of the 64 upload files (62,914,560 bytes), checked by verify_release.py of this record."
+    },
+    {
+      "target": "sci:sha256:60afdef14c5795d75b4d237ee1e828e336226554136768b0f28f76a6d158a791",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Data record 11 of the release: Code release of de487d9a (plan v1.6): part 54, draw table inv_base_U38.csv.gz, piece 4 of 4; it holds 1 of the 64 upload files (44,772,851 bytes), checked by verify_release.py of this record."
+    },
+    {
+      "target": "sci:sha256:226985644a328a86e970ee8c8d868a81279c273946c30065843c3b2bd2b49d61",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Data record 12 of the release: Code release of de487d9a (plan v1.6): parts 55 to 58; it holds 4 of the 64 upload files (1,599,249 bytes), checked by verify_release.py of this record."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks for work that uses Gaia data; the frozen code and the project values in the shipped files were built from Gaia data (Acknowledgements)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023, A&A 674, A1), cited for the Gaia DR3 data from which the shipped identifiers and project-computed values come (Acknowledgements)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2612.06191",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia Data Release 4. Content and Properties (Gaia Collaboration, Brown et al.), the Gaia DR4 data release paper; the frozen code of de487d9a that this release ships was written to analyse Gaia DR4 data."
+    }
+  ]
+}
