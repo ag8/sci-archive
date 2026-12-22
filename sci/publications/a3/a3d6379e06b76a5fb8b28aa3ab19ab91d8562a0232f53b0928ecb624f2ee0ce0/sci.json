@@ -1,0 +1,114 @@
+{
+  "title": "POST HOC, NOT OF RECORD: Gaia DR4 two-body orbit solutions cover fewer than 5 of the 19 counted two-clock detections, so a DR4 outer-orbit test cannot be made (CANNOT TELL); word fixed before the hash",
+  "abstract": "POST HOC, NOT OF RECORD. A count gate for the registered Gaia DR4 two-clock test. Question: do the held DR4 two-body orbit rows, a DPAC product that never passed through the project pipeline, give a usable outer orbit for enough of the 19 counted detections (two eclipsing pairs seen as one point) to design a later test of whether the outer orbits align with the eclipsing inner orbits and whether the eclipse timing follows the same orbit? Inputs: the parsed DR4 two-body orbit table from the full tier-1 download, equal by sha256 to its published pin, found by exact path from named files only, and the pinned DR3-to-DR4 id map. Frozen rule: a counted detection is usable if one of its rows has an astrometric or combined astrometric-spectroscopic solution type, significance above 5, flag bits 0 to 2 clear, and an outer period above 20 times the longer eclipse period and above 50 d (a boolean inside hashed code; no period printed or written); 5 or more usable means a full design may come to the hub, else CANNOT TELL. The word was fixed before the hash: the reader pass printed the class of counted detections with any DR4 two-body row of any type, fewer than 5, and the usable count cannot exceed it. The run and the check confirm that class; they are not a blind test of the word. Integrity gate: MATCH, 139 solutions of 127 distinct stars, all among the 402 DR4 ids of the pinned map. Result: CANNOT TELL; usable after the cut, before it, and with any row of any type: fewer than 5 each; every beside class fewer than 5; the proposal's threshold of 7 not met. A fresh checker with its own code hashed its answer first: HOLDS WITH NOTES, 31 of 32 items match, 0 DIFFER, 1 note. Reading [inferred]: DR4 holds two-body solutions for about a third of the 402 project stars but for fewer than 5 of the 19 counted detections, so DR4 cannot support an outer-orbit test of them; it says nothing about whether outer orbits exist or are aligned. It corrects nothing, and no registered word changes.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4",
+    "eclipsing binaries",
+    "2+2 quadruples",
+    "outer orbits",
+    "non-single-star solutions",
+    "count gate",
+    "two-clock test",
+    "post hoc analysis"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:de75467dd8c67dca595dc45d3aff77139cf15e00aa16e447bcc4640228839cc0",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The NEWTON gate record (POST HOC, NOT OF RECORD), a sibling study from the same design-only next-science panel: its counted set of 19 and salted key are used as it built them, and this record is modelled on it (structure, summary with checked quotes, file CSV, agents file, licence at the record root, disclosure handling); nothing in it changes (README lead, Sections 2 and 9)."
+    },
+    {
+      "target": "sci:sha256:33c281a9a866d46bec3eab83c0f84924e6b10cadca561421ac543fa24bee9e43",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The LIGHT record (POST HOC, NOT OF RECORD), a sibling study from the same panel: cited for context and the same counted set of 19; its result is not used here, and nothing in it changes (README lead and Section 1)."
+    },
+    {
+      "target": "sci:sha256:4e1ad565f472b01675c4f6bcc5619d6719c9933ab4453249c4c29774b0f2848c",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The registered lanes completion record: its section 4.4 (B-6a) gives the published figures that the integrity gate reproduces (139 orbit solutions of 127 distinct stars among the 402 project stars that have a DR4 id; the id map holds 403 DR3 ids, one with no DR4 match), and its file hash list cites the B-6a pin list whose line pins the orbit-table csv used here; no verdict uses that table, and nothing in this record changes it (README lead, Sections 1, 2 and 4)."
+    },
+    {
+      "target": "sci:sha256:30f34aafd8fc3e61886c096c953c0bb49b28e9f9c6f4f64f3b37c25b1e459546",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The post hoc route check record of the binding detections: after its route check the project no longer regards one detection as supported, so 19 detections are counted here; this record names no target; nothing in it changes (README Section 1)."
+    },
+    {
+      "target": "sci:sha256:a45851cd7644d23c421f7d77a2ad25339a36277c64c6546415e1046362127682",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The full-list binding v1.6 result: its 20 detections are the gate's set (19 counted after the route check paper v2 reports); its decision and categories stand unchanged and no per-system value of it is given here (README Sections 1 and 2)."
+    },
+    {
+      "target": "sci:sha256:6137b2704b3d61c22e53582862ac5e6d57fd0a517c914b3d67c3f463c9f6dc2d",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Paper v2 of the project: it reports the 20 detections and the route check after which the project no longer regards one of them as a supported detection, which is why 19 are counted here; this record does not change it (README lead and Section 1)."
+    },
+    {
+      "target": "sci:sha256:de487d9ae7d6256d8b88e23fe5eed1ad80eeca897f10613bcfb220514d9823a5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The registered pre-registration (v1.6) whose two-clock test gives the detections this gate counts; no registered word, threshold, category or frozen code changes (README lead and Section 7)."
+    },
+    {
+      "target": "sci:sha256:cf1053056179832366aebc86bfde609b6116e195d65b701e498c8ce99680c8f9",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The tools record: the pin of the DR3-to-DR4 id map (403 DR3 ids) that the B-6a run of record matches; this gate reads that pinned map, equal to the pin by sha256, for its DR4 ids only (README Section 2)."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms, outside the CC BY 4.0 grant of this record; this record follows it and ships only classes, aggregates of invented-row tests, hashes and its own text."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia mission paper (Gaia Collaboration, Prusti et al. 2016, A&A 595, A1), cited as ESA asks (README Acknowledgements)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia DR3 summary paper (Gaia Collaboration, Vallenari et al. 2023, A&A 674, A1), cited as ESA asks; the DR3 ids of the pinned id map map the project stars to DR4, and the DR3 documentation gives the significance threshold of the quality cut (README Section 2 and Acknowledgements)."
+    },
+    {
+      "target": "https://arxiv.org/abs/2612.06191",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia Collaboration 2026, Gaia Data Release 4. Content and Properties: cited as ESA asks for the DR4 two-body orbit table and DR4 ids this gate reads (README Section 2 and Acknowledgements)."
+    }
+  ]
+}
