@@ -1,0 +1,86 @@
+{
+ "title": "When a Gaia eclipsing binary dims, its light centre slides toward the companion seen in Gaia's own images: all 13 systems that could be checked line up",
+ "abstract": "When one star of a close binary dims in eclipse, the pair's combined light centre moves toward the other star, by the separation times that star's share of the light. The gaia project's census measured such eclipse-locked light-centre jumps in Gaia DR4 eclipsing binaries. An outside catalogue (Marquart 2026) fitted Gaia's own epoch images of 353,837 bright stars. Of 2,692 census eclipsing binaries with a well-measured jump direction, only 13 are in that catalogue with a companion at 40 to 250 mas that passes the frozen quality cut. In all 13 the jump points along the imaged pair (all within 15 degrees, median offset 4.4 degrees), and its size is 1.06 times what the image separation and light split predict (median; 95 percent bootstrap interval 0.88 to 1.14). The jump points from the brighter toward the fainter star in 12 of 13, and the light-centre vectors stored by Gaia's own processing line up in 12 of 13. Shuffling the image angles among all 13 gives p = 5e-5, which rules out pure chance only; shuffling only within sky regions, the fair test against a direction pattern shared by Gaia's scans, gives p = 0.065 on the 8 usable systems. A shared direction pattern could not make the sizes match. None of the 13 is in the project's calibration catalogue (counted after the run). This is descriptive: 13 is below the 50 systems the frozen plan needed, so the planned test ends CANNOT TELL (coverage). Caveats: for 12 of the 13 the catalogue's mirrored fit is nearly as good, so which star is which is only weakly set; two catalogue conventions were inferred from the data; both measurements come from the same satellite; only bright stars are covered. Only 2 of the project's 19 imaging predictions and none of its dark-companion candidates are covered. A fresh checker with its own code reproduced every item it compared (38 MATCH, 0 DIFFER). AI agents (Claude Code) did all the work; no person reviewed it. Gaia data: ESA/Gaia/DPAC, CC BY-NC 3.0 IGO.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.IM"
+  }
+ ],
+ "keywords": [
+  "Gaia DR4",
+  "eclipsing binaries",
+  "photocentre shifts",
+  "light-centre displacement",
+  "epoch images",
+  "close pairs",
+  "light blending",
+  "astrometry",
+  "catalogue comparison"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Hub licence notice for third-party data: Gaia data (ESA/Gaia/DPAC) and the image-pair catalogue derived from them are under CC BY-NC 3.0 IGO, outside this record's CC BY 4.0 grant; the record ships no catalogue rows."
+  },
+  {
+   "target": "sci:sha256:4a9b482cb729ac8742d4b5aea823070ef503145c6f0d5c2247600d88dc43b44d",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The gaia project's pre-registration of census gates G3 and G2, which defines the eclipse-locked light-centre displacement compared here with the image pairs."
+  },
+  {
+   "target": "sci:sha256:0d90b8240fa1dfe2b6fdf465b4eaed2573abfa1d1bd939469de67743704dc78a",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The gaia project's dark-companion record: its 17 hidden-pair candidates and 3 dark-looking systems were looked up in the catalogue (none is in it, so that record stands as published), and its orbit binaries give the side fact that 2 of the 177 in the catalogue's target list show a companion."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/201629272",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Gaia Collaboration, Prusti et al. 2016, the Gaia mission paper, cited as ESA asks for any use of Gaia data."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.06191",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Gaia Collaboration 2026, \"Gaia Data Release 4. Content and Properties\": the release whose epoch astrometry and photometry both measurements use."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.32202",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Marquart 2026, \"It takes two to broaden: Close pairs in Gaia DR4 epoch images - Relative astrometry and flux ratios below 250 mas\": the outside image-pair catalogue compared here."
+  },
+  {
+   "target": "doi:10.5281/zenodo.25374000",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The data release of that catalogue (target list and control sample), downloaded once; only its README, checksums and the two catalogue files were read."
+  }
+ ],
+ "display": [
+  {
+   "path": "files/fig_direction_size.png",
+   "caption": "Left: angle between each of the 13 eclipse-locked light-centre jumps and the pair seen in Gaia's images (bars), with the average after shuffling the image angles (line). Right: jump size divided by the image separation times the companion's share of the light; 1 means exactly as the images predict."
+  }
+ ]
+}
