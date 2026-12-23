@@ -1,0 +1,108 @@
+{
+ "title": "TESS caught asteroids passing in front of stars: what appear to be the first stellar occultations by main-belt asteroids and a Jupiter Trojan recorded from space",
+ "abstract": "A short, discovery-first restatement of a published search of archival images of NASA's Transiting Exoplanet Survey Satellite (TESS) for stellar occultations: moments when a known asteroid's shadow swept over the spacecraft and a star briefly dimmed. AI agents predicted the shadow paths of 21,463 small bodies (every Jupiter Trojan, Centaur and trans-Neptunian object with orbit condition code 0-7, and 643 numbered bodies of 50 km or more) as seen from TESS, against Gaia DR3 stars to G 15, and measured the predicted full-frame images of sectors 1-110. In version 2 of the full record, 14 events pass a detection rule frozen on 26 November 2026 (13 main-belt asteroids and the Jupiter Trojan (4489) Dracius), against 15.85 expected from the orbits and injection tests. Two are new: (36) Atalante, found real by an independent re-check, and (506) Marion, whose occultation is geometrically certain but whose depth is unreliable. Each dip lies in the predicted 200-s frame and is deeper than all comparison frames of its light curve; (886) Washingtonia's star, for example, lost 2.33 +- 0.26% of its light in one frame (z -9.10). Each event is a single frame, so no chord or size is claimed; earlier chords carry 10-20% systematics, and the chord of Dracius, longer than its catalogued diameter, confirms what other data already showed. As far as the project's arXiv and NASA ADS searches showed (most broad ADS queries were truncated), these appear to be the first stellar occultations by main-belt asteroids and by a Jupiter Trojan recorded from space. The events are not equally strong, and 10 of the 12 version-1 events were known before the rule was declared. AI agents (Claude Code) did all the work; no person reviewed it. The full records cited hold the methods and data. Gaia DR3 source identifiers only; no Gaia values are shipped.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.EP"
+  }
+ ],
+ "keywords": [
+  "stellar occultation",
+  "TESS",
+  "full-frame images",
+  "archival data",
+  "main-belt asteroids",
+  "Jupiter Trojans",
+  "(4489) Dracius",
+  "(886) Washingtonia",
+  "(36) Atalante",
+  "short restatement"
+ ],
+ "display": [
+  {
+   "path": "files/fig_dips_vs_other_frames.png",
+   "caption": "The 14 occultations that pass the frozen detection rule in version 2. Each dot is how far the star dropped in the 200-s full-frame image predicted for the asteroid's shadow, in units of that light curve's own frame-to-frame scatter (minus z); the grey bar reaches the deepest dip among the same light curve's 89-208 comparison frames (good frames more than 2 frames from the event). Blue: main-belt asteroids; orange: the Jupiter Trojan (4489) Dracius. The dashed line is the rule frozen on 26 November 2026 (z <= -5, with a pixel check, rank 1 and isolation). (36) Atalante and (506) Marion are new in version 2; Marion's depth is unreliable. Drawn from files/occultation_events_v2.csv, a byte copy of the version-2 record's table."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:ad0e0c19b312215b98ff8a71f49f65614dc6ac001466c44b6b6fa556d22c87d0",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Version 2 of the full record, the current one: 14 events pass the frozen full-frame-image rule (2 new), 15.85 expected; methods, checks, caveats and data. This page restates it; the event table and the figure's data are a byte copy of its files/occultation_events_v2.csv."
+  },
+  {
+   "target": "sci:sha256:dc945b61d282e3507c8d1bdc2427e505e5150ff5fedbedda317f3adca226888a",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Version 1 of the full record (superseded by version 2 for the counts): the adversarial check and its grades, the chord of (4489) Dracius, and the arXiv and NASA ADS novelty searches restated here."
+  },
+  {
+   "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The hub licence notice: Gaia data stay under ESA's CC BY-NC 3.0 IGO terms, outside this record's CC BY 4.0 grant. The shipped table carries Gaia DR3 source identifiers and the project's own computed values, no Gaia values."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/201629272",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Gaia Collaboration, Prusti et al. 2016 (the Gaia mission), cited as ESA asks for the Gaia DR3 data used in the predictions (not shipped)."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202243940",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Gaia Collaboration, Vallenari et al. 2023 (Gaia DR3), the star positions and magnitudes used in the predictions (not shipped)."
+  },
+  {
+   "target": "doi:10.1117/1.JATIS.1.1.014003",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Ricker et al. 2015: the TESS mission, data source."
+  },
+  {
+   "target": "doi:10.1117/12.2233418",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Jenkins et al. 2016: the TESS SPOC pipeline that calibrated the full-frame images."
+  },
+  {
+   "target": "https://registry.opendata.aws/tess/",
+   "relations": [
+    "uses"
+   ],
+   "reason": "TESS SPOC data (MAST/STScI), read anonymously from the AWS Open Data copy."
+  },
+  {
+   "target": "https://ssd.jpl.nasa.gov/horizons/",
+   "relations": [
+    "uses"
+   ],
+   "reason": "JPL Horizons with observer TESS (-95): validation of the predicted positions, orbit-uncertainty ellipses, and the cross-check and independent re-check of the 2 new events."
+  },
+  {
+   "target": "https://ssd-api.jpl.nasa.gov/sbdb.api",
+   "relations": [
+    "uses"
+   ],
+   "reason": "JPL Small-Body Database APIs: orbits, covariances and diameters of the bodies searched."
+  },
+  {
+   "target": "doi:10.3847/1538-3881/ae346a",
+   "reason": "Cassese et al. 2026 (AJ 171, 136): predicted occultations for TESS target-asteroid pairs, reported no evidence of any occultations and did not search systematically; they published the concept that the full records extend to field stars in full-frame images."
+  }
+ ]
+}
