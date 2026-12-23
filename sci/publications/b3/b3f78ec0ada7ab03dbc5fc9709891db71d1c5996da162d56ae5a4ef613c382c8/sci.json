@@ -1,0 +1,104 @@
+{
+ "title": "Firefox crash reports from computers with Chinese chips or operating systems keep mainland China's work calendar, even on the weekends the government turns into workdays",
+ "abstract": "Around National Day 2026, China's State Council made two weekend days working days (Sunday 20 September and Saturday 10 October), an arrangement called 调休 (adjusted rest). We counted the distinct Firefox installs that sent Mozilla a crash report each day, 15 June to 6 December 2026, using only aggregate counts from Mozilla's public crash-stats search interface. As a group, machines with Chinese Hygon processors (x86 family 24) or Kylin, UOS or Deepin Linux kernels follow mainland China's working calendar, make-up workdays included. Hygon machines: about 13 installs report on an ordinary weekday and about 2 on an ordinary weekend day, but 14 and 15 did on the two make-up days. Kylin, UOS or Deepin machines: about 41 and 6, against 36 and 53 on the make-up days; the seven quietest of 125 weekdays are exactly the seven mainland holiday weekdays. A pre-registered swap score (1 means the special days fully trade places with ordinary days) is 0.95 (95% interval 0.77 to 1.12) for Hygon and 0.96 (0.85 to 1.06) for Kylin, UOS or Deepin. The real calendar ranks first among 17 week-shifted calendars, an independent re-analysis with its own code reproduced it (no shuffle as extreme in 200,000), and Japanese and zh-TW Firefox score below zero on the mainland's days but about 0.8 on their own holidays. Caveats: all zh-CN Firefox shows the same pattern, so the chip and system tags add specificity rather than a separate effect; the headline days are small counts; it reads the calendar of a population, not the location of any machine; installs over-count machines. Make-up-day effects in Chinese usage data are probably known in industry analytics; the novelty is the data source and the clean test. AI agents (Claude Code) did the analysis, checks and writing; no person reviewed this record. Counts under 5 are not shown.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "4605"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CY"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "stat.AP"
+  }
+ ],
+ "keywords": [
+  "Firefox",
+  "crash reports",
+  "work calendar",
+  "make-up workdays",
+  "调休",
+  "China",
+  "Hygon",
+  "Kylin",
+  "UOS",
+  "Deepin",
+  "holiday effects",
+  "pre-registration"
+ ],
+ "citations": [
+  {
+   "target": "https://crash-stats.mozilla.org/documentation/supersearch/api/",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Mozilla's public crash-stats search interface; all counts are our own aggregates read through it (counts only, no individual report opened)."
+  },
+  {
+   "target": "https://www.news.cn/politics/20251104/88bcffd88ae249e58c699b8772548e3d/c.html",
+   "relations": [
+    "uses"
+   ],
+   "reason": "State Council General Office 2026 holiday notice as released by Xinhua: the mainland calendar, including the make-up workdays of 20 September and 10 October 2026."
+  },
+  {
+   "target": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/420/RelFile/74763/62419/6c02ef80-1757-421c-81a6-16843487b621.pdf",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Taiwan's 2026 calendar as published by the Kaohsiung city government: the control calendar (10 October is National Day; no make-up workdays)."
+  },
+  {
+   "target": "https://www.gov.cn/zhengce/content/202611/content_7085101.htm",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The 2027 holiday notice: its make-up Sundays (31 January and 14 February 2027) are the project's registered follow-up test."
+  },
+  {
+   "target": "https://lwn.net/Articles/764481/",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Hygon's 2018 Linux kernel patch cover letter: Hygon processors report x86 family 18h (24), the marker used for the Hygon group."
+  },
+  {
+   "target": "https://blog.mozilla.org/metrics/?p=20",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Prior work: Mozilla's metrics team modelled Firefox daily users with day-of-week and holiday terms (January 2008)."
+  },
+  {
+   "target": "https://technews.tw/2018/08/29/mozilla-firefox-public-data-report/",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Prior work: report on Mozilla's 2018 Firefox Public Data Report showing Chinese usage falling over the Spring Festival."
+  },
+  {
+   "target": "https://www.infosecurity-magazine.com/news/fireeye-backs-washington-with-new-apt1-data/",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Prior work: a 2014 FireEye follow-up to Mandiant's 2013 APT1 report matched Remote Desktop log-in times and days to a Chinese working week, as this article reported."
+  }
+ ],
+ "display": [
+  {
+   "path": "files/fig1_six_weeks_suppressed.png",
+   "caption": "Firefox installs sending at least one crash report each day, 7 September to 18 October 2026, coloured by the mainland's 2026 calendar. The two make-up workdays (orange) look like weekdays. Days with fewer than 5 installs are drawn as a hatched box."
+  },
+  {
+   "path": "files/fig3_calendars.png",
+   "caption": "Swap scores with 95% intervals for five groups against three calendars. Each group scores high only on its own calendar."
+  },
+  {
+   "path": "files/fig2_hours_suppressed.png",
+   "caption": "Hygon machines, average installs reporting in each hour of the day (Beijing time), on working days (bars) and rest days (line), 15 June to 6 December 2026. Hours with fewer than 5 install-hours in the whole period are drawn as a hatched box."
+  }
+ ]
+}
