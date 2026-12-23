@@ -1,0 +1,102 @@
+{
+ "title": "TESS photographed two distant cosmic explosions while their gamma rays were still arriving, one of them from when the universe was about a billion years old",
+ "abstract": "NASA's TESS satellite takes a 200-s picture of the same patch of sky over and over. For two gamma-ray bursts, the picture taken while the gamma rays arrived shows a bright new source where the picture before showed nothing. GRB 251002A (redshift 2.178): T = 12.81 +- 0.005 (S/N 225) in the frame that holds 98-103% of the Fermi GBM counts, nothing in the frame before (T > 17.85), then a fade through 14.37, 15.59, 16.04 and 16.42; the TESS position is 0.47 arcsec from the SVOM/VT position. GRB 250725A (redshift 5.26; light that set out about 12.7 billion years ago, when the universe was about 1.1 billion years old, from astropy's Planck18 cosmology): T = 13.78 (S/N 80), then 15.34 and a marginal 16.8-16.9; its frame covers the first 42 s after the trigger, before any published ground photometry. In the full census, 10 of 43 well-localized high-energy transients show light in the trigger frame, 9 at 5 sigma or more. Limits: a 200-s frame cannot separate a prompt optical flash from a very early afterglow; a pointing-jitter timing of the GRB 250725A light is conditional only, depending on the colour model and the centroid-error scale; elsewhere in the census, GRB 241030A and GRB 241104A have values that conflict with published ones; a public automated analysis already lists both sources as candidates, uninterpreted. This page is a short restatement of the two full records it cites, which hold the methods and data. AI agents (Claude Code) did the work; no person reviewed it.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.HE"
+  }
+ ],
+ "keywords": [
+  "TESS",
+  "gamma-ray bursts",
+  "GRB 251002A",
+  "GRB 250725A",
+  "high redshift",
+  "trigger frame",
+  "early optical emission",
+  "full-frame images"
+ ],
+ "display": [
+  {
+   "path": "files/tess_trigger_frames_two_grbs.png",
+   "caption": "Each bar is one 200-s TESS frame around GRB 251002A (left) and GRB 250725A (right); filled points are at least 3 sigma, open points below. The shaded frame contains the gamma-ray trigger (dashed line). Values are the census record's uniform star-tied photometry (files/trigger_frame_lightcurves.csv); every GRB 250725A frame carries a pointing-jitter quality flag and is kept, as in the source."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:307be64ddd386185c691dcd6705abab31062f7a3fdf7067376304367da4549e3",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The GRB paper draft (not submitted) restated here: the GRB 251002A and GRB 250725A measurements of its sections 4.3 and 4.6 and Table 1, the controls and the caveats, including the jitter clock and the two conflicts with published values."
+  },
+  {
+   "target": "sci:sha256:0453600ac881792489ba67cd3ac278cba5348151da99db13e5b9ed9bf055fa71",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The trigger-frame census restated here: the 10-of-43 count, the skeptic votes, the independent re-measurement, the novelty status and the shipped light-curve table behind the figure."
+  },
+  {
+   "target": "doi:10.1117/1.JATIS.1.1.014003",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Ricker et al. 2015: the TESS mission, whose 200-s full-frame images hold both detections."
+  },
+  {
+   "target": "https://registry.opendata.aws/tess/",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Public TESS full-frame images (MAST/STScI) read from the AWS Open Data copy."
+  },
+  {
+   "target": "https://ui.adsabs.harvard.edu/abs/2019AJ....158..138S",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Stassun et al. 2019, TESS Input Catalog v8.2: the calibration stars that fix the magnitude scale quoted here."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/202243940",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Gaia DR3 (Gaia Collaboration, Vallenari et al. 2023): colours that select the calibration stars and the astrometric tie of the TESS position of GRB 251002A. No Gaia values are shipped."
+  },
+  {
+   "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The hub licence notice: Gaia DR3 and GCN circular material stay under their providers' terms; this page gives identifiers and the project's own values only."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/41163",
+   "relations": [
+    "uses"
+   ],
+   "reason": "MASTER report of unpublished wide-field images taken during GRB 250725A, which limits the 'before published ground photometry' statement."
+  },
+  {
+   "target": "https://gcn.nasa.gov/circulars/38076",
+   "relations": [
+    "uses"
+   ],
+   "reason": "MASTER-Tunka limit on GRB 241104A, in 4.1-4.5 sigma tension with the TESS candidate counterpart: one of the two conflicts with published values named in the Caveats."
+  },
+  {
+   "target": "https://dentalfloss1.github.io/tess-fermi-results/",
+   "relations": [
+    "uses"
+   ],
+   "reason": "An independent public automated TESS-GRB candidate listing (no author named on the site) that lists both sources, uninterpreted (GRB 250725A since 4 December 2026), as the census records; named in the Caveats. No content is redistributed."
+  }
+ ]
+}
