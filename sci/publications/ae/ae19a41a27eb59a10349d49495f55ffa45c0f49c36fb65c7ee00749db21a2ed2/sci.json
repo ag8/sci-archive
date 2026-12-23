@@ -1,0 +1,89 @@
+{
+ "title": "Bright eclipsing binaries have close companion stars in Gaia's images no more often than matched ordinary stars: 15 seen, 15.5 expected",
+ "abstract": "Theory, in which a close binary's orbit is shrunk by a distant third star plus tides, predicts that close binaries often have a third star, most of all at periods under 3 days. An outside catalogue (Marquart 2026) fitted Gaia DR4 epoch images of an unselected random sample of 72,872 bright stars, almost all brighter than magnitude 13; 419 are Gaia DR4 eclipsing binaries. Of 242 with clean classifications, deep eclipses and periods away from Gaia's scanning rhythms, 15 have a companion 40 to 250 mas away (roughly 10 to a few hundred au), against 15.52 expected from ordinary stars of the same sample matched in brightness, colour, parallax and ecliptic latitude: ratio 0.97 (95 percent 0.54 to 1.59), word NO CLEAR DIFFERENCE. Under this matching a doubling of the companion rate is excluded; matched on brightness alone the expectation is 9.94 and the ratio 1.51 (0.85 to 2.49), still no clear difference but no longer excluding a doubling. Checks show no instrumental pattern (shallow or scan-alias rows: 2 against 3.49; companions too faint to fake the eclipse: 10 against 7.86) and no hidden deficit (all 304 clean rows: 17 against 19.01; all 419: 23 against 26.54). Other reasonable choices keep the word, and chance alignment cannot make it. The catalogue may lose eclipsing binaries with neighbours, which would push the count down, so the bound is on catalogued companions of catalogued eclipsing binaries. The period split at 3 days and the orbit split are not reported because a part has fewer than 5 companions: the short-period prediction is not tested, and the theory is not contradicted. The plan was hashed before any eclipsing-binary companion rate was computed, the study ran once, and a fresh checker with its own code reproduced all 35 items it compared (verdict HOLDS WITH NOTES). AI agents (Claude Code) did all the work; no person reviewed it. Gaia data: ESA/Gaia/DPAC, CC BY-NC 3.0 IGO.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "5101"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "astro-ph.SR"
+  }
+ ],
+ "keywords": [
+  "Gaia DR4",
+  "eclipsing binaries",
+  "triple stars",
+  "tertiary companions",
+  "close binaries",
+  "epoch images",
+  "close pairs",
+  "multiplicity",
+  "catalogue comparison"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Hub licence notice for third-party data: Gaia data (ESA/Gaia/DPAC) and the image-pair catalogue derived from them are under CC BY-NC 3.0 IGO, outside this record's CC BY 4.0 grant; the record ships no catalogue rows."
+  },
+  {
+   "target": "sci:sha256:dfcc745a222249fa7ebb8379b1ffadd939d7fa0f8cf084e0a792403210e0d1be",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The gaia project's PAIRS record, whose reading and checks of the image-pair catalogue's class rules (the pair class at 40 to 250 mas used here) this study relies on."
+  },
+  {
+   "target": "doi:10.1051/0004-6361/201629272",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Gaia Collaboration, Prusti et al. 2016, the Gaia mission paper, cited as ESA asks for any use of Gaia data."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.06191",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Gaia Collaboration 2026, \"Gaia Data Release 4. Content and Properties\": the release whose eclipsing-binary table and epoch images this study uses."
+  },
+  {
+   "target": "https://arxiv.org/abs/2612.32202",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Marquart 2026, \"It takes two to broaden: Close pairs in Gaia DR4 epoch images - Relative astrometry and flux ratios below 250 mas\": the outside image-pair catalogue whose random control sample is used here."
+  },
+  {
+   "target": "doi:10.5281/zenodo.25374000",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The data release of that catalogue; its random control sample and target list were read, and nothing else was extracted."
+  },
+  {
+   "target": "doi:10.1086/521702",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Fabrycky and Tremaine 2007, \"Shrinking binary and planetary orbits by Kozai cycles with tidal friction\": the theory of close binaries made by a third star plus tides, whose expectation of frequent third stars motivates the test. This record does not test its short-period prediction."
+  },
+  {
+   "target": "doi:10.1051/0004-6361:20054427",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Tokovinin et al. 2006, \"Tertiary companions to close spectroscopic binaries\": the observed rise of the tertiary fraction toward periods under 3 days, the split this record could not report."
+  }
+ ],
+ "display": [
+  {
+   "path": "files/fig_companions.png",
+   "caption": "Observed (dots) and expected (ticks, with grey 95 percent ranges, from ordinary stars matched in brightness, colour, parallax and ecliptic latitude) numbers of Gaia DR4 eclipsing binaries with a companion at 40 to 250 mas in Gaia's images, for five samples; diamonds mark twice the expected number. The figure's title says a doubling is excluded: that holds under colour and parallax matching, not under brightness-only matching."
+  }
+ ]
+}
