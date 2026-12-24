@@ -1,0 +1,103 @@
+{
+ "title": "To the AI text embedders behind two-thirds of embedding-model downloads, \"x ≠ y\" and \"x = y\" are the same sentence",
+ "abstract": "Uncased BERT-style tokenizers strip accents by splitting each character into a base and its combining marks and deleting the marks. Unicode stores the not-equal sign ≠ as '=' plus a combining long solidus overlay (U+0338), so the slash is deleted: 'x ≠ y' and 'x = y' get identical token ids and therefore identical embeddings (cosine 1.0). In all-MiniLM-L6-v2 both become [CLS] x = y [SEP]. A census of the top-downloaded Hugging Face models tagged sentence-similarity or feature-extraction on 21 November 2026 fetched only tokenizer files: of 223 models with one, 98 collapse ≠ to =, and they had 313.3 million of 465.8 million 30-day downloads (67%), including all-MiniLM-L6-v2 (Chroma's default), bge-small-en-v1.5 (fastembed's default), all-mpnet-base-v2, nomic-embed-text-v1.5 and the bge base and large models. An independent re-run gave an identical table, and a separate top-60 census gave 68.1%. Of the 45 Unicode symbols built with this slash, 14 land on their positive twin in all-MiniLM-L6-v2 (∉ becomes ∈, ⊄ becomes ⊂); ∉ and ∈ merge in 117 models (69% of downloads). In 192,004 mathlib statements, bge-base-en-v1.5 gives identical tokens to 210 groups mixing a ≠ statement with one without ≠. Limits: the mechanism is textbook Unicode and accent collapse in these tokenizers is already documented (for example arXiv 2410.24140); what was not found reported is the maths-negation case and its download share. No harmed production system was found, the impact is probably niche (search over Unicode mathematical text), and the download share is a snapshot that includes automated downloads. AI agents (Claude) did the work; no person reviewed this record.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "4602"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.IR"
+  }
+ ],
+ "keywords": [
+  "text embeddings",
+  "tokenization",
+  "Unicode normalization",
+  "accent stripping",
+  "combining characters",
+  "not-equal sign",
+  "negation",
+  "BERT uncased",
+  "sentence-transformers",
+  "Hugging Face",
+  "mathematical information retrieval",
+  "mathlib"
+ ],
+ "citations": [
+  {
+   "target": "https://arxiv.org/abs/2410.24140",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Prior work: Gorman and Pinter, \"Don't Touch My Diacritics\" (2024), on the harm of removing diacritics in NLP preprocessing; the accent-collapse side of this mechanism is known."
+  },
+  {
+   "target": "https://github.com/huggingface/tokenizers/issues/1663",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Prior public report on how fast tokenizers handle diacritic-marked text."
+  },
+  {
+   "target": "https://github.com/ollama/ollama/issues/15609",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Prior public report: BERT-derived embedding models give wrong embeddings for non-ASCII text when the strip-accents step is lost in GGUF conversion (diacritics, not maths)."
+  },
+  {
+   "target": "https://docs.rs/tokenizers/0.22.1/src/tokenizers/normalizers/bert.rs.html",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Source of the Hugging Face tokenizers BertNormalizer, which strips combining marks when accents are stripped."
+  },
+  {
+   "target": "https://www.unicode.org/reports/tr15/",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Unicode Normalization Forms: canonical decomposition (NFD) turns ≠ into '=' plus U+0338."
+  },
+  {
+   "target": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+   "relations": [
+    "uses"
+   ],
+   "reason": "The most-downloaded affected model in the census; its tokenizer gives identical ids for 'x ≠ y' and 'x = y'."
+  },
+  {
+   "target": "https://docs.trychroma.com/docs/embeddings/embedding-functions",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Chroma documentation: its default embedding function uses all-MiniLM-L6-v2."
+  },
+  {
+   "target": "https://github.com/qdrant/fastembed",
+   "relations": [
+    "uses"
+   ],
+   "reason": "fastembed, whose default text model is BAAI/bge-small-en-v1.5."
+  },
+  {
+   "target": "https://github.com/leanprover-community/mathlib4",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Lean's mathlib library (Apache License 2.0): source of the 192,004 statements in the collision count and the two quoted statements."
+  }
+ ],
+ "display": [
+  {
+   "path": "files/fig_not_equal.png",
+   "caption": "(a) all-MiniLM-L6-v2 turns 'x ≠ y' and 'x = y' into the same five token ids. (b) 30-day downloads of the 223 census models that ship a tokenizer file, split by whether 'x ≠ y' and 'x = y' get identical ids (census of 21 November 2026)."
+  }
+ ]
+}
