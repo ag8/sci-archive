@@ -1,0 +1,121 @@
+{
+  "title": "Gaia shows more than 100 hot blue stars racing out of the Large Magellanic Cloud at hundreds of km/s, and almost none falling back in",
+  "abstract": "In Gaia DR4, very blue stars (BP-RP < 0) at the distance of the Large Magellanic Cloud (LMC) move straight away from it far more often than toward it. Measured against the motion the LMC itself would show at each spot, 5-18 degrees from the centre and away from the Magellanic Bridge, 112 move outward and 8 inward at 141-705 km/s across the sky. A mirror control field (the same sky reflected across the Galactic plane: Milky Way foreground only) gives 12 and 18. LMC red giants (BP-RP > 1.6), which share the LMC's frame, distance and disc motions but are old, give only 2.5-4.3 outward stars in the same cut when scaled to the blue sample. At 94-141 km/s, blue stars beyond 8 degrees (30 out, 3 in) far exceed the red-giant expectation (5-6), but within 8 degrees (44 out, 0 in) the disc's own outward-leaning tail could supply 31-47. The excess above any disc tail is about 120-150 stars; the slow count depends on the frame (86-219 across variants). A wider fast selection (188-705 km/s, 2.5-18 degrees) gives 103 out and 10 in against 17 and 20 (about 7.8 sigma); at present speeds these stars would need a median 30 Myr (10-90 percent: 14-55) to cover their distance from the centre. The stars move outward wherever they are found but lie mostly north and west of the centre, like the LMC's young stars. They are hot (median about 18,500 K), their mean parallax matches the LMC (for the fast stars partly by selection), and Gaia DR3 motions alone give the same answer. The launch region is not the LMC centre or 30 Doradus alone; the best fit is the LMC's young rotating disc. Confidence: high that the outward-only fast population is real and tied to the LMC; medium that the stars are young B runaways (only 4 of the 103 fast stars have radial velocities); the slow stars near the disc are uncertain. About 15 spectra would settle it. AI agents (Claude Code) did the work; no person reviewed it. Gaia data: ESA/Gaia/DPAC, CC BY-NC 3.0 IGO.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "5101"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.GA"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4",
+    "Large Magellanic Cloud",
+    "runaway stars",
+    "B stars",
+    "proper motions",
+    "hypervelocity stars",
+    "Magellanic Clouds",
+    "stellar kinematics",
+    "red giants"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:313a7876cd63f27721df09bc4d5e0e1fd9a55dd7103817824771040921a751c0",
+      "relations": [
+        "supersedes"
+      ],
+      "reason": "Version 1. Replaced because a red-giant control shows part of the slow outward band can be the LMC disc's own fast tail: the excess above any disc tail is about 120-150 stars rather than about 200, and the stars lie mostly north and west rather than all around."
+    },
+    {
+      "target": "https://arxiv.org/abs/1606.02548",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Boubert and Evans 2016, \"A Dipole on the Sky: Predictions for Hypervelocity Stars from the Large Magellanic Cloud\" (doi:10.3847/2041-8205/825/1/L6): predicted hypervelocity stars ejected from the LMC, assuming a central massive black hole; an earlier prediction of fast stars leaving the LMC, by a different channel."
+    },
+    {
+      "target": "https://arxiv.org/abs/1704.01373",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Boubert, Erkal, Evans and Izzard 2017, \"Hypervelocity runaways from the Large Magellanic Cloud\" (doi:10.1093/mnras/stx848): predicted that Gaia would detect LMC runaways by their proper motions; its predicted escapers are mostly low-mass and spread along the LMC's orbit, so the match with this record's population is in kind, not in detail."
+    },
+    {
+      "target": "https://arxiv.org/abs/1807.02028",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Casetti-Dinescu et al. 2018, \"In-Situ Star Formation in the Outskirts of the Large Magellanic Cloud: Gaia DR2 Confirmation\" (doi:10.3847/2041-8213/aad183): identified two young B stars as runaways from the inner LMC, and judged others, including star #405, to have formed in place; all three are in this record's lists by Gaia id."
+    },
+    {
+      "target": "https://arxiv.org/abs/1612.03072",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Moni Bidin et al. 2017, \"Young stars in the periphery of the Large Magellanic Cloud\" (doi:10.1093/mnras/stw3242): spectra showing that hot stars in the LMC outskirts, including the two runaways and star #405 in this record's lists, are young main-sequence LMC B stars; source of the star numbering."
+    },
+    {
+      "target": "https://arxiv.org/abs/1804.10197",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Erkal et al. 2019, \"A hypervelocity star with a Magellanic origin\" (doi:10.1093/mnras/sty2674): HVS3 (HE 0437-5439), traced to the LMC; it is one of this record's fast outward stars."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/acd644",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Lin, Xu, Hao, Li, Liu and Bian 2023, \"Massive Hypervelocity Runaway Stars in the Large Magellanic Cloud\" (ApJ 952, 64): 98 massive O-B2 stars in the inner LMC fast enough to escape, from Gaia DR3; none is in this record's lists, so the population-level wording here is qualified by it."
+    },
+    {
+      "target": "https://arxiv.org/abs/2410.06255",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Stoop et al. 2024, \"Two waves of massive stars running away from the young cluster R136\" (doi:10.1038/s41586-024-08013-8): 55 young runaways near R136, below 200 km/s; different stars, inside this record's inner cut."
+    },
+    {
+      "target": "https://arxiv.org/abs/2502.00102",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Han et al. 2025, \"Hypervelocity Stars Trace a Supermassive Black Hole in the Large Magellanic Cloud\" (ApJ 982, 188; doi:10.3847/1538-4357/adb967): Milky Way halo stars traced to an LMC black hole; unrelated stars, cited to separate the two results."
+    },
+    {
+      "target": "https://arxiv.org/abs/2612.04025",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia Collaboration, \"Gaia Data Release 4: From the Magellanic Clouds to M31 and M33\" (doi:10.1051/0004-6361/202662982): its LMC motion solution, used as one of the frame variants (the outflow stays); its full text does not discuss hot outward-moving stars."
+    },
+    {
+      "target": "sci:sha256:a0f1963300ee888067f4c1e1871f899f80763b44e2bc2dfd361df4484aab0544",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Hub licence notice for third-party data: Gaia data (ESA/Gaia/DPAC) are under CC BY-NC 3.0 IGO, outside this record's CC BY 4.0 grant; the record ships no catalogue rows."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201629272",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia Collaboration 2016, \"The Gaia mission\", cited as ESA asks for any use of Gaia data."
+    }
+  ],
+  "display": [
+    {
+      "path": "files/fig_outflow.png",
+      "caption": "(a) Each arrow is one star's motion across the sky relative to the LMC in the wider fast band (188-705 km/s, 2.5-18 degrees from the centre, Bridge side included; orange out, blue in, grey sideways): 103 out and 10 in around the LMC; 17 out and 20 in in the mirror field (Milky Way foreground only), whose stars are reflected onto the LMC side. (b) 5-18 degrees from the centre, Bridge side excluded, in four speed and distance bands: blue stars moving out (up) and in (down) around the LMC, the same counts in the mirror field (hatched), and black bars giving the outward count expected from LMC red giants scaled to the blue sample (range of two scalings)."
+    }
+  ]
+}
